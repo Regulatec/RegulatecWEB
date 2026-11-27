@@ -362,7 +362,7 @@
   // Alertas regulatorias de contexto: solo se muestran mientras sean vigentes (mismo texto que el sitio).
   var vigencia21719 = new Date(2026, 11, 1);
   if (hoy < vigencia21719) {
-    alertas.splice(2, 0, { id: 'AL-R1', tipo: 'regulatoria', sev: 'Alta', titulo: 'Ley 21.719: entrada en vigor el 1 de diciembre de 2026', detalle: 'Fecha vigente. La Comisión de Constitución del Senado aprobó en particular el proyecto que propone postergarla al 15 de octubre de 2027; aún falta Hacienda y la aprobación de ambas Cámaras. Revise el avance del programa de adecuación.', fecha: d(-1), link: '#/planes/PM-DP', leida: false });
+    alertas.splice(2, 0, { id: 'AL-R1', tipo: 'regulatoria', sev: 'Alta', titulo: 'Ley 21.719: entrada en vigor el 15 de octubre de 2027', detalle: 'La Ley 21.855 (D.O. 23-nov-2026) postergó la entrada en vigor desde el 1 de diciembre de 2026. Revise el avance del programa de adecuación.', fecha: d(-1), link: '#/planes/PM-DP', leida: false });
   }
 
   window.DEMO = {
