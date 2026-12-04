@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es-CL" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Landing "Canal de denuncias" (Brief Maestro §5, §7, §13). Capacidades confirmadas (§3): flujo por etapas,
+       plazos, bitácora, medidas de resguardo, identidad reservada y alertas de denuncias nuevas.
+       Ley Karin: solo "funcionalidades específicas" (denuncias, documentos, capacitación); no suite autónoma.
+       No se afirman plazos legales específicos. Datos del panel: demo ficticia (demo/data.js). -->
+  <title>Canal de denuncias para empresas | RegulaTec by W-IT</title>
+  <meta name="description" content="Canal de denuncias con flujo por etapas, plazos, bitácora, medidas de resguardo e identidad reservada, dentro de la plataforma Compliance 360°." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.regulatec.cl/canal-denuncias" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RegulaTec by W-IT" />
+  <meta property="og:title" content="Canal de denuncias para empresas | RegulaTec by W-IT" />
+  <meta property="og:description" content="Canal de denuncias con flujo por etapas, plazos, bitácora, medidas de resguardo e identidad reservada, dentro de la plataforma Compliance 360°." />
+  <meta property="og:url" content="https://www.regulatec.cl/canal-denuncias" />
+  <meta property="og:locale" content="es_CL" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.regulatec.cl/"},
+    {"@type":"ListItem","position":2,"name":"Canal de denuncias","item":"https://www.regulatec.cl/canal-denuncias"}]}
+  </script>
+  <script src="/js/medicion.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/paginas.css" />
+  <link rel="stylesheet" href="/css/sitio.css" />
+  <style>
+    .etapas { list-style:none; counter-reset:etapa; }
+    .etapas li { counter-increment:etapa; }
+    .etapas li .num::before { content:counter(etapa,decimal-leading-zero); }
+    .bitacora { list-style:none; display:grid; gap:6px; font-size:11.5px; color:var(--ui-ink2); }
+    .bitacora li { padding-left:12px; border-left:2px solid var(--ui-line); }
+    .bitacora li b { color:var(--ui-ink); font-weight:600; }
+  </style>
+</head>
+<body data-page="canal-denuncias">
+<nav class="rt-nav" aria-label="Menú principal">
+  <a href="/" class="nav-brand">
+    <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" width="140" height="46" />
+    <span class="nav-tagline">Plataforma Compliance 360°</span>
+  </a>
+  <ul class="rt-menu">
+    <li>
+      <button type="button" aria-expanded="false" aria-haspopup="true">Plataforma<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
+      <ul class="rt-sub">
+        <li><a href="/plataforma-compliance-360">Compliance 360°<small>Qué es, capacidades y cómo opera</small></a></li>
+        <li><a href="/demo">Demo interactiva<small>Explora una empresa ficticia, sin registro</small></a></li>
+        <li><a href="/confianza">Confianza y seguridad<small>Información para TI y procurement</small></a></li>
+      </ul>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-haspopup="true">Soluciones<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
+      <ul class="rt-sub">
+        <li class="rt-sub-label">Frentes disponibles</li>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos<small>Ley 20.393 · delitos económicos</small></a></li>
+        <li><a href="/ley-21719-chile.html">Protección de datos personales<small>Ley 21.719</small></a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias<small>Flujo por etapas, plazos e identidad reservada</small></a></li>
+        <li><hr /></li>
+        <li class="rt-sub-label">Servicios continuos</li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
+      </ul>
+    </li>
+    <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+    <li><a href="/recursos">Recursos</a></li>
+    <li><a href="/empresa">Empresa</a></li>
+    <li class="rt-menu-cta is-ghost"><a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu_movil">Explorar la plataforma</a></li>
+    <li class="rt-menu-cta"><a href="/cotizar" data-track="quote_click" data-ubicacion="menu_movil">Cotizar mi solución</a></li>
+  </ul>
+  <div class="rt-actions">
+    <a href="/demo" class="rt-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu">Explorar la plataforma</a>
+    <a href="/cotizar" class="rt-cta" data-track="quote_click" data-ubicacion="menu">Cotizar mi solución<svg viewBox="0 0 14 14" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
+  </div>
+  <button type="button" class="rt-burger" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
+</nav>
+
+<main>
+  <header class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a> · <span aria-current="page">Canal de denuncias</span></nav>
+      <span class="eyebrow">Solución · Canal de denuncias</span>
+      <h1>Canal de denuncias <em>de la Plataforma Compliance 360°</em></h1>
+      <p class="lead" style="margin-top:20px">Recibe, evalúa, investiga y cierra cada denuncia en un flujo por etapas, con plazos, bitácora, medidas de resguardo e identidad reservada. Todo dentro de la misma plataforma Compliance 360° donde gestionas riesgos, controles y reporting.</p>
+      <div class="actions" style="margin-top:28px">
+        <a href="/demo" class="btn btn-explore" data-demo-open data-demo-ruta="?perfil=vr#/denuncias" data-track="hero_explore_platform" data-ubicacion="canal-denuncias_hero">Explorar la plataforma</a>
+        <a href="/cotizar?origen=canal-denuncias" class="btn btn-primary" data-track="quote_click" data-ubicacion="canal-denuncias_hero">Cotizar mi solución</a>
+      </div>
+      <p class="microcopy">No necesitas tener el alcance definido. Te ayudamos a identificar la configuración adecuada para tu organización.</p>
+    </div>
+  </header>
+
+  <!-- Producto visible: panel de la demo -->
+  <section>
+    <div class="container">
+      <div class="split wide-right top">
+        <div class="reveal">
+          <span class="tag">Así se ve</span>
+          <h2>Vista de casos: <em>etapa, plazo y bitácora</em></h2>
+          <p class="lead">El equipo a cargo ve en un solo lugar qué denuncias entraron, en qué etapa está cada una, quién investiga y qué plazo corre. La bitácora deja registro de cada decisión, y las medidas de resguardo quedan documentadas en el mismo caso.</p>
+          <ul class="checklist" style="margin-top:24px">
+            <li>Denuncias anónimas o con identidad reservada.</li>
+            <li>Investigador o investigadora asignada por caso.</li>
+            <li>Plazo por etapa y alerta cuando una etapa se vence.</li>
+            <li>Vínculo del caso con el riesgo correspondiente de la matriz MPD.</li>
+          </ul>
+          <p style="margin-top:24px"><a href="/demo" class="link-arrow" data-demo-open data-demo-ruta="?perfil=vr#/denuncias" data-track="demo_open" data-ubicacion="canal-denuncias_panel">Ver el canal en la demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+        </div>
+
+        <figure class="reveal">
+          <div class="ui" role="img" aria-label="Panel del canal de denuncias de la demo con empresa ficticia: cinco casos abiertos, uno con etapa vencida, y el detalle del caso DEN-2026-008 en etapa de Descargos">
+            <div class="ui-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span><b>Canal de denuncias</b> · Cordillera Logística Demo S.A.</span>
+              <span class="ui-badge">Vista demo · datos ilustrativos · empresa ficticia</span>
+            </div>
+            <div class="ui-body">
+              <div class="ui-row k4">
+                <div class="ui-card"><span class="ui-k">Casos abiertos</span><span class="ui-v">5</span><span class="ui-s">de 7 registrados</span></div>
+                <div class="ui-card"><span class="ui-k">Anónimas</span><span class="ui-v">4</span><span class="ui-s">de 5 abiertas</span></div>
+                <div class="ui-card"><span class="ui-k">Etapa vencida</span><span class="ui-v">1</span><span class="ui-s">DEN-2026-009</span></div>
+                <div class="ui-card"><span class="ui-k">Nuevas</span><span class="ui-v">1</span><span class="ui-s">en admisibilidad pendiente</span></div>
+              </div>
+              <div class="ui-row k2">
+                <div class="ui-card">
+                  <h4>Casos en curso</h4>
+                  <ul class="ui-list">
+                    <li><span><b>DEN-2026-011</b> · Conflicto de interés</span><span class="pill info">Recibida</span></li>
+                    <li><span><b>DEN-2026-010</b> · Acoso laboral o sexual</span><span class="pill info">Investigación</span></li>
+                    <li><span><b>DEN-2026-009</b> · Fraude o apropiación indebida</span><span class="pill bad">Etapa vencida</span></li>
+                    <li><span><b>DEN-2026-008</b> · Cohecho o soborno</span><span class="pill warn">Descargos</span></li>
+                    <li><span><b>DEN-2026-007</b> · Infracción al Código de Ética</span><span class="pill info">Informe final</span></li>
+                  </ul>
+                </div>
+                <div class="ui-card">
+                  <h4>DEN-2026-008 <span class="pill warn">Descargos · etapa 4 de 6</span></h4>
+                  <dl class="ui-dl">
+                    <dt>Categoría</dt><dd>Cohecho o soborno</dd>
+                    <dt>Identidad</dt><dd>Anónima · reservada</dd>
+                    <dt>Investigadora</dt><dd>Ignacia Pizarro · Abogada interna</dd>
+                    <dt>Riesgo vinculado</dt><dd>R-001 · matriz MPD</dd>
+                    <dt>Prioridad</dt><dd>Alta</dd>
+                  </dl>
+                  <h4 style="margin-top:12px">Bitácora</h4>
+                  <ol class="bitacora">
+                    <li><b>Descargos</b> · notificación al denunciado</li>
+                    <li><b>Investigación</b> · revisión de pagos al gestor externo</li>
+                    <li><b>Investigación</b> · investigación iniciada</li>
+                    <li><b>Admisibilidad</b> · admisible; riesgo R-001 vinculado</li>
+                    <li><b>Recibida</b> · denuncia recibida por formulario web</li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </div>
+          <figcaption class="ui-caption">Vista demo · datos ilustrativos · empresa ficticia. Casos y personas no corresponden a ninguna organización real.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Flujo por etapas -->
+  <section class="band">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Flujo por etapas</span>
+        <h2>Etapas del flujo <em>de recepción a cierre</em></h2>
+        <p class="lead">En la demo, cada denuncia recorre seis etapas. En tu implementación, las etapas y los plazos se configuran según el procedimiento interno de tu organización, con revisión de nuestro equipo legal y de compliance.</p>
+      </div>
+      <ol class="grid-3 etapas reveal">
+        <li class="cell"><span class="num" aria-hidden="true"></span><h3>Recibida</h3><p>La denuncia entra por el canal definido y queda registrada con folio. La alerta de denuncia nueva avisa al equipo responsable.</p></li>
+        <li class="cell"><span class="num" aria-hidden="true"></span><h3>Admisibilidad</h3><p>Se evalúa si corresponde investigar, se asigna responsable y, si aplica, se vincula el caso a un riesgo de la matriz.</p></li>
+        <li class="cell"><span class="num" aria-hidden="true"></span><h3>Investigación</h3><p>Diligencias, antecedentes y medidas de resguardo quedan en la bitácora del caso, con su fecha y responsable.</p></li>
+        <li class="cell"><span class="num" aria-hidden="true"></span><h3>Descargos</h3><p>Se registra la notificación a la persona denunciada y el plazo definido para sus descargos.</p></li>
+        <li class="cell"><span class="num" aria-hidden="true"></span><h3>Informe final</h3><p>Conclusiones y propuestas de medidas, preparadas para la instancia que debe resolver.</p></li>
+        <li class="cell"><span class="num" aria-hidden="true"></span><h3>Cerrada</h3><p>El caso se cierra con su resultado y queda disponible para el reporte del canal y el informe al directorio.</p></li>
+      </ol>
+      <p class="note reveal"><strong>Los plazos se definen en tu procedimiento.</strong> La plataforma controla los plazos que tu organización configura y alerta cuando se vencen; no reemplaza el análisis jurídico de cada caso.</p>
+    </div>
+  </section>
+
+  <!-- Capacidades -->
+  <section>
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Qué incluye</span>
+        <h2>Capacidades del canal de denuncias</h2>
+      </div>
+      <div class="grid-3 reveal">
+        <div class="cell"><h3>Identidad reservada</h3><p>Denuncias anónimas o con identidad reservada, registradas como tales desde la recepción del caso.</p></div>
+        <div class="cell"><h3>Medidas de resguardo</h3><p>Registro de las medidas adoptadas en cada caso. Por ejemplo, en la demo, el caso DEN-2026-010 documenta la separación de espacios de trabajo.</p></div>
+        <div class="cell"><h3>Bitácora del caso</h3><p>Cada actuación queda registrada con fecha y responsable, para reconstruir qué se hizo y cuándo.</p></div>
+        <div class="cell"><h3>Plazos y alertas</h3><p>Plazo por etapa, alertas de denuncias nuevas y de etapas vencidas en el panel de alertas de la plataforma.</p></div>
+        <div class="cell"><h3>Conectado a la matriz MPD</h3><p>Un caso puede vincularse al riesgo correspondiente, para que lo que aparece en el canal informe la gestión de riesgos.</p></div>
+        <div class="cell"><h3>Reporte del canal</h3><p>Casos por categoría, etapa, plazos y tiempos de cierre; y su resumen dentro del informe al directorio.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ley Karin: capacidades específicas -->
+  <section class="band">
+    <div class="container">
+      <div class="split top">
+        <div class="reveal">
+          <span class="tag">Ley Karin</span>
+          <h2>Ley Karin: <em>capacidades específicas disponibles</em></h2>
+          <p class="lead">Si tu organización gestiona denuncias de acoso laboral, sexual o violencia en el trabajo, Compliance 360° ofrece funcionalidades específicas para ese frente. No es una suite independiente de Ley Karin: el alcance se define y configura en la implementación.</p>
+        </div>
+        <div class="reveal">
+          <table class="table">
+            <caption class="sr-only">Funcionalidades de la plataforma aplicables a Ley Karin y su estado</caption>
+            <thead><tr><th scope="col">Funcionalidad</th><th scope="col">Estado</th></tr></thead>
+            <tbody>
+              <tr><td>Canal y flujo de denuncias</td><td><span class="status ok">Disponible</span></td></tr>
+              <tr><td>Gestión documental (protocolos, versiones, aprobaciones)</td><td><span class="status ok">Disponible</span></td></tr>
+              <tr><td>Capacitación y avance por persona</td><td><span class="status ok">Disponible</span></td></tr>
+              <tr><td>Suite autónoma de Ley Karin</td><td><span class="status partial">No disponible como suite</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Confianza -->
+  <section>
+    <div class="container narrow">
+      <div class="section-head reveal">
+        <span class="tag">Confidencialidad</span>
+        <h2>Acceso y confidencialidad <em>de las denuncias</em></h2>
+        <p class="lead">Las denuncias contienen información especialmente delicada. Quién puede acceder a ellas, cómo se registran los accesos y cómo se protege la información son preguntas que respondemos en nuestro centro de confianza, con información validada por el equipo técnico de W-IT.</p>
+        <p style="margin-top:20px"><a href="/confianza" class="link-arrow">Ver confianza y seguridad <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+      </div>
+      <div class="grid-3 reveal">
+        <a class="cell" href="/plataforma-compliance-360" style="text-decoration:none"><h3>Plataforma Compliance 360°</h3><p>El canal es parte del ciclo completo: riesgos, controles, evidencia, alertas y reporting.</p></a>
+        <a class="cell" href="/modelo-prevencion-delitos-chile.html" style="text-decoration:none"><h3>Modelo de Prevención de Delitos</h3><p>Matriz de riesgos MPD, controles con prueba de efectividad y planes de mantención.</p></a>
+        <a class="cell" href="/como-trabajamos" style="text-decoration:none"><h3>Cómo trabajamos</h3><p>Configuramos el procedimiento, las etapas y los roles contigo, y lo dejamos funcionando.</p></a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta-box reveal">
+        <h2>No basta con cumplir. <em>Hay que poder demostrarlo.</em></h2>
+        <p class="lead">Recorre el canal con datos ilustrativos o cuéntanos qué necesitas gestionar.</p>
+        <div class="actions">
+          <a href="/demo" class="btn btn-explore" data-demo-open data-demo-ruta="?perfil=vr#/denuncias" data-track="hero_explore_platform" data-ubicacion="canal-denuncias_cta">Explorar la plataforma</a>
+          <a href="/cotizar?origen=canal-denuncias" class="btn btn-primary" data-track="quote_click" data-ubicacion="canal-denuncias_cta">Cotizar mi solución</a>
+        </div>
+        <p class="microcopy" style="margin:16px auto 0">No necesitas tener el alcance definido. Te ayudamos a identificar la configuración adecuada para tu organización.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rt-footer">
+  <div class="rt-footer-grid">
+    <div class="rt-footer-brand">
+      <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" width="92" height="30" loading="lazy" />
+      <p>Plataforma Compliance 360°: controles, responsables, evidencia, planes, alertas y reporting, con implementación legal y tecnológica especializada.</p>
+    </div>
+    <div>
+      <h4>Plataforma</h4>
+      <ul>
+        <li><a href="/plataforma-compliance-360">Compliance 360°</a></li>
+        <li><a href="/demo">Demo interactiva</a></li>
+        <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+        <li><a href="/confianza">Confianza y seguridad</a></li>
+        <li><a href="/cotizar">Cotizar mi solución</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Soluciones</h4>
+      <ul>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos</a></li>
+        <li><a href="/ley-21719-chile.html">Protección de datos personales</a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias</a></li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
+        <li><a href="/recursos">Recursos</a></li>
+        <li><a href="/empresa">Empresa</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto y legal</h4>
+      <ul>
+        <li><a href="mailto:ventas@regulatec.cl">ventas@regulatec.cl</a></li>
+        <li><a href="tel:+56934530393">+56 9 3453 0393</a></li>
+        <li><a href="/politica-privacidad.html">Política de privacidad</a></li>
+        <li><a href="/politica-cookies.html">Política de cookies</a></li>
+        <li><a href="/aviso-legal.html">Aviso legal</a></li>
+        <li><a href="#" data-cookies-config>Gestionar cookies</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="rt-footer-legal">
+    <span>© 2026 RegulaTec by W-IT. RegulaTec by W-IT es una marca operada por W-IT Products SpA.</span>
+    <span>Santiago, Chile</span>
+  </div>
+  <div class="mobile-cta" aria-label="Acciones principales">
+    <a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="barra_movil">Explorar</a>
+    <a href="/cotizar" data-track="quote_click" data-ubicacion="barra_movil">Cotizar mi solución</a>
+  </div>
+</footer>
+
+<!-- Demo en modal (opcional en la página; sin él, "Explorar" lleva a /demo) -->
+<div class="demo-modal" id="demoModal" role="dialog" aria-modal="true" aria-label="Demo de la plataforma Compliance 360°" hidden>
+  <div class="demo-modal__box">
+    <div class="demo-modal__bar"><span><strong>Vista demo · datos ilustrativos</strong> · empresa y personas ficticias; no ingreses información real</span>
+      <a href="/cotizar?origen=demo" data-track="quote_click" data-ubicacion="demo_modal">Cotizar mi solución →</a>
+      <button type="button" class="demo-modal__close" data-demo-close aria-label="Cerrar demo">&times;</button></div>
+    <iframe title="Demo de la plataforma Compliance 360°" loading="lazy"></iframe>
+  </div>
+</div>
+
+<script src="/js/paginas.js" defer></script>
+<script src="/js/sitio.js" defer></script>
+</body>
+</html>

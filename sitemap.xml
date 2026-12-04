@@ -1,110 +1,118 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- Home -->
   <url>
     <loc>https://www.regulatec.cl/</loc>
-    <lastmod>2026-10-16</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-04</lastmod>
     <priority>1.0</priority>
   </url>
-
-  <!-- Primary landing pages (v9) -->
   <url>
-    <loc>https://www.regulatec.cl/diagnostico-ley-21719.html</loc>
-    <lastmod>2026-04-16</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://www.regulatec.cl/assessment-tecnolegal</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.regulatec.cl/canal-denuncias</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.regulatec.cl/cco-as-a-service-chile</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.regulatec.cl/como-trabajamos</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.regulatec.cl/compliance-normativo-chile</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.regulatec.cl/confianza</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.regulatec.cl/cotizar</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.regulatec.cl/demo</loc>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.regulatec.cl/software-compliance-chile.html</loc>
-    <lastmod>2026-04-16</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://www.regulatec.cl/diagnostico-ley-21719</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.regulatec.cl/dpo-as-a-service-chile</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.regulatec.cl/empresa</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.regulatec.cl/iso-37001-37301-chile</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.regulatec.cl/ley-20393-chile</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.regulatec.cl/ley-21719-chile</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.regulatec.cl/modelo-prevencion-delitos-chile</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.regulatec.cl/multas-ley-21719-chile</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.regulatec.cl/plataforma-compliance-360</loc>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.regulatec.cl/sistema-cumplimiento-empresas.html</loc>
-    <lastmod>2026-04-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.regulatec.cl/plataforma-proteccion-datos-chile.html</loc>
-    <lastmod>2026-04-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- SEO content pages -->
-  <url>
-    <loc>https://www.regulatec.cl/ley-21719-chile.html</loc>
-    <lastmod>2026-04-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.regulatec.cl/compliance-normativo-chile.html</loc>
-    <lastmod>2026-04-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.regulatec.cl/modelo-prevencion-delitos-chile.html</loc>
-    <lastmod>2026-04-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.regulatec.cl/dpo-as-a-service-chile.html</loc>
-    <lastmod>2026-04-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.regulatec.cl/assessment-tecnolegal.html</loc>
-    <lastmod>2026-04-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.regulatec.cl/multas-ley-21719-chile.html</loc>
-    <lastmod>2026-04-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.regulatec.cl/compliance-360-microsoft.html</loc>
-    <lastmod>2026-04-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.regulatec.cl/cco-as-a-service-chile.html</loc>
-    <lastmod>2026-04-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.regulatec.cl/ley-20393-chile.html</loc>
-    <lastmod>2026-04-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://www.regulatec.cl/plataforma-proteccion-datos-chile</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.regulatec.cl/prevencion-la-ft-chile.html</loc>
-    <lastmod>2026-10-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.regulatec.cl/iso-37001-37301-chile.html</loc>
-    <lastmod>2026-04-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://www.regulatec.cl/recursos</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
   </url>
-
-  <!-- Legal pages (noindex — excluded intentionally) -->
-  <!-- politica-privacidad.html: noindex -->
-  <!-- politica-cookies.html: noindex -->
-
+  <url>
+    <loc>https://www.regulatec.cl/sistema-cumplimiento-empresas</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.regulatec.cl/software-compliance-chile</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.6</priority>
+  </url>
 </urlset>

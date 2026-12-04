@@ -1,0 +1,22 @@
+# Claim Gate (Brief Maestro §11 y §15): búsqueda global de claims críticos y verificación de
+# datos regulatorios centrales en cada PR y push a main. No despliega nada; solo informa y falla si hay ERROR.
+name: Claim Gate
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  claim_gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Datos regulatorios centralizados
+        run: python tools/datos_regulatorios.py --verificar
+      - name: Claim Gate
+        run: python tools/claim_gate.py

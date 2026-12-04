@@ -360,7 +360,9 @@
     { id: 'AL-10', tipo: 'regulatoria', sev: 'Media', titulo: 'Revisión anual de la matriz en curso', detalle: 'La matriz de riesgos debe actualizarse al menos una vez al año o ante cambios normativos o del negocio.', fecha: d(-40), link: '#/planes/PM-MPD?act=A-04', leida: true }
   ];
   // Alertas regulatorias de contexto: solo se muestran mientras sean vigentes (mismo texto que el sitio).
-  var vigencia21719 = new Date(2026, 11, 1);
+  // Fecha central: tools/regulatorio.json (se sincroniza con tools/datos_regulatorios.py).
+  var vigencia21719 = new Date('2027-10-15' // data-reg:ley21719.vigencia_iso
+    + 'T00:00:00');
   if (hoy < vigencia21719) {
     alertas.splice(2, 0, { id: 'AL-R1', tipo: 'regulatoria', sev: 'Alta', titulo: 'Ley 21.719: entrada en vigor el 15 de octubre de 2027', detalle: 'La Ley 21.855 (D.O. 23-nov-2026) postergó la entrada en vigor desde el 1 de diciembre de 2026. Revise el avance del programa de adecuación.', fecha: d(-1), link: '#/planes/PM-DP', leida: false });
   }
@@ -368,7 +370,7 @@
   window.DEMO = {
     hoy: hoy,
     logo: 'https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png',
-    ctaUrl: '/#diagnostico',
+    ctaUrl: '/cotizar?origen=demo',
     org: { nombre: 'Cordillera Logística Demo S.A.', rut: '99.999.999-9', rubro: 'Logística y distribución' },
     personas: personas,
     usuariosDemo: [

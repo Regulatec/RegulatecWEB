@@ -5,8 +5,11 @@
   "routes": [
     { "route": "/*.php", "statusCode": 404 },
     { "route": "/tools/*", "statusCode": 404 },
-    { "route": "/contacto.html", "redirect": "/#diagnostico", "statusCode": 301 },
-    { "route": "/contacto", "redirect": "/#diagnostico", "statusCode": 301 }
+    { "route": "/compliance-360-microsoft", "redirect": "/plataforma-compliance-360", "statusCode": 301 },
+    { "route": "/compliance-360-microsoft.html", "redirect": "/plataforma-compliance-360", "statusCode": 301 },
+    { "route": "/contacto.html", "redirect": "/cotizar", "statusCode": 301 },
+    { "route": "/contacto", "redirect": "/cotizar", "statusCode": 301 },
+    { "route": "/demo/app.html", "headers": { "X-Robots-Tag": "noindex, nofollow" } }
   ],
   "globalHeaders": {
     "Strict-Transport-Security": "max-age=31536000; includeSubDomains",

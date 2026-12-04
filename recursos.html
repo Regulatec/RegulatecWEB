@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es-CL" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Hub "Centro de conocimiento y actualidad regulatoria" (Brief Maestro §5, §11).
+       Datos regulatorios SOLO vía marcas data-reg (fuente: tools/regulatorio.json).
+       Separar HECHO / interpretación / recomendación. Enlazado: contenido → solución → plataforma → demo/cotización.
+       LA/FT e ISO: guías, no módulos de la plataforma (§3, §13). -->
+  <title>Recursos: conocimiento y actualidad regulatoria | RegulaTec</title>
+  <meta name="description" content="Guías sobre protección de datos, prevención de delitos y compliance en Chile, con el estado regulatorio vigente y su fecha de revisión." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.regulatec.cl/recursos" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RegulaTec by W-IT" />
+  <meta property="og:title" content="Recursos: conocimiento y actualidad regulatoria | RegulaTec" />
+  <meta property="og:description" content="Guías sobre protección de datos, prevención de delitos y compliance en Chile, con el estado regulatorio vigente y su fecha de revisión." />
+  <meta property="og:url" content="https://www.regulatec.cl/recursos" />
+  <meta property="og:locale" content="es_CL" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.regulatec.cl/"},
+    {"@type":"ListItem","position":2,"name":"Recursos","item":"https://www.regulatec.cl/recursos"}]}
+  </script>
+  <script src="/js/medicion.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/paginas.css" />
+  <link rel="stylesheet" href="/css/sitio.css" />
+  <style>
+    a.cell.recurso { text-decoration:none; display:flex; flex-direction:column; gap:6px; transition:background .2s; }
+    a.cell.recurso:hover { background:var(--navy2); }
+    a.cell.recurso h4 { margin-bottom:2px; }
+    a.cell.recurso .link-arrow { margin-top:auto; padding-top:10px; }
+    .recurso-tipo { font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); font-weight:600; }
+    .grupo { margin-top:44px; } .grupo:first-of-type { margin-top:0; }
+    .grupo > h3 { margin-bottom:16px; }
+    .lectura h3 { font-family:var(--ff-body); font-size:.7rem; letter-spacing:.16em; text-transform:uppercase; color:var(--gold); margin-bottom:10px; }
+  </style>
+</head>
+<body data-page="recursos">
+<nav class="rt-nav" aria-label="Menú principal">
+  <a href="/" class="nav-brand">
+    <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" width="140" height="46" />
+    <span class="nav-tagline">Plataforma Compliance 360°</span>
+  </a>
+  <ul class="rt-menu">
+    <li>
+      <button type="button" aria-expanded="false" aria-haspopup="true">Plataforma<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
+      <ul class="rt-sub">
+        <li><a href="/plataforma-compliance-360">Compliance 360°<small>Qué es, capacidades y cómo opera</small></a></li>
+        <li><a href="/demo">Demo interactiva<small>Explora una empresa ficticia, sin registro</small></a></li>
+        <li><a href="/confianza">Confianza y seguridad<small>Información para TI y procurement</small></a></li>
+      </ul>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-haspopup="true">Soluciones<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
+      <ul class="rt-sub">
+        <li class="rt-sub-label">Frentes disponibles</li>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos<small>Ley 20.393 · delitos económicos</small></a></li>
+        <li><a href="/ley-21719-chile.html">Protección de datos personales<small>Ley 21.719</small></a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias<small>Flujo por etapas, plazos e identidad reservada</small></a></li>
+        <li><hr /></li>
+        <li class="rt-sub-label">Servicios continuos</li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
+      </ul>
+    </li>
+    <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+    <li><a href="/recursos">Recursos</a></li>
+    <li><a href="/empresa">Empresa</a></li>
+    <li class="rt-menu-cta is-ghost"><a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu_movil">Explorar la plataforma</a></li>
+    <li class="rt-menu-cta"><a href="/cotizar" data-track="quote_click" data-ubicacion="menu_movil">Cotizar mi solución</a></li>
+  </ul>
+  <div class="rt-actions">
+    <a href="/demo" class="rt-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu">Explorar la plataforma</a>
+    <a href="/cotizar" class="rt-cta" data-track="quote_click" data-ubicacion="menu">Cotizar mi solución<svg viewBox="0 0 14 14" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
+  </div>
+  <button type="button" class="rt-burger" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
+</nav>
+
+<main>
+  <header class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a> · <span aria-current="page">Recursos</span></nav>
+      <span class="eyebrow">Recursos</span>
+      <h1>Centro de conocimiento y <em>actualidad regulatoria.</em></h1>
+      <p class="lead" style="margin-top:20px">Guías prácticas sobre protección de datos, prevención de delitos y compliance en Chile, con fecha de revisión y separando qué dice la norma, cómo la leemos y qué recomendamos hacer.</p>
+      <div class="actions" style="margin-top:28px">
+        <a href="/demo" class="btn btn-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="recursos_hero">Explorar la plataforma</a>
+        <a href="/cotizar?origen=recursos" class="btn btn-primary" data-track="quote_click" data-ubicacion="recursos_hero">Cotizar mi solución</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Actualidad regulatoria -->
+  <section>
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Actualidad regulatoria</span>
+        <h2>Ley 21.719: <em>nueva fecha de entrada en vigencia.</em></h2>
+        <p class="lead">Revisado el <span data-reg="sitio.revision_regulatoria">3 de diciembre de 2026</span> por la Dirección Legal y de Compliance de RegulaTec by W-IT.</p>
+      </div>
+      <div class="grid-3 lectura reveal">
+        <div class="cell">
+          <h3>Hecho</h3>
+          <p>La <span data-reg="ley21719.ley_postergacion">Ley 21.855</span>, publicada en el Diario Oficial el <span data-reg="ley21719.publicacion_postergacion">23 de noviembre de 2026</span>, posterga la entrada en vigencia de la Ley 21.719 de protección de datos personales al <span data-reg="ley21719.vigencia">15 de octubre de 2027</span>.</p>
+          <p class="small" style="margin-top:12px">Fuente: <span data-reg="ley21719.fuente">Diario Oficial, Ley 21.855 publicada el 23 de noviembre de 2026</span>.</p>
+        </div>
+        <div class="cell">
+          <h3>Interpretación</h3>
+          <p>Nuestra lectura: el cambio de fecha entrega más tiempo para preparar la adecuación. Conviene revisar con asesoría legal si la ley de postergación incluye otros ajustes relevantes para cada organización.</p>
+        </div>
+        <div class="cell">
+          <h3>Recomendación</h3>
+          <p>Usar el plazo para dejar operando lo que la adecuación exige en la práctica: registro de tratamientos, responsables, procedimiento de solicitudes de derechos y gestión de incidentes, con evidencia de cada paso.</p>
+        </div>
+      </div>
+      <div class="actions reveal" style="margin-top:28px">
+        <a href="/ley-21719-chile.html" class="link-arrow" data-track="resource_click" data-ubicacion="recursos_actualidad">Leer la guía de la Ley 21.719 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="/demo" class="link-arrow" data-demo-open data-demo-ruta="?perfil=cs#/datos" data-track="demo_open" data-ubicacion="recursos_actualidad">Ver protección de datos en la demo <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guías -->
+  <section class="band">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Guías</span>
+        <h2>Guías por tema</h2>
+      </div>
+
+      <div class="grupo reveal">
+        <h3>Protección de datos personales</h3>
+        <div class="grid-2">
+          <a class="cell recurso" href="/ley-21719-chile.html" data-track="resource_click" data-ubicacion="recursos_guias"><span class="recurso-tipo">Guía</span><h4 class="h3">Ley 21.719 en Chile</h4><p>Qué cambia con la nueva ley de protección de datos y cómo preparar la adecuación.</p><span class="link-arrow">Leer guía</span></a>
+          <a class="cell recurso" href="/multas-ley-21719-chile" data-track="resource_click" data-ubicacion="recursos_guias"><span class="recurso-tipo">Guía</span><h4 class="h3">Sanciones de la Ley 21.719</h4><p>Cómo funciona el régimen de infracciones y sanciones de la ley.</p><span class="link-arrow">Leer guía</span></a>
+        </div>
+      </div>
+
+      <div class="grupo reveal">
+        <h3>Prevención de delitos</h3>
+        <div class="grid-2">
+          <a class="cell recurso" href="/ley-20393-chile" data-track="resource_click" data-ubicacion="recursos_guias"><span class="recurso-tipo">Guía</span><h4 class="h3">Ley 20.393</h4><p>Responsabilidad penal de las personas jurídicas y el rol del Modelo de Prevención de Delitos.</p><span class="link-arrow">Leer guía</span></a>
+          <a class="cell recurso" href="/modelo-prevencion-delitos-chile.html" data-track="resource_click" data-ubicacion="recursos_guias"><span class="recurso-tipo">Solución</span><h4 class="h3">Modelo de Prevención de Delitos</h4><p>Cómo se opera el MPD en la plataforma: matriz de riesgos, controles, pruebas y planes.</p><span class="link-arrow">Ver solución</span></a>
+        </div>
+      </div>
+
+      <div class="grupo reveal">
+        <h3>Compliance y gestión del cumplimiento</h3>
+        <div class="grid-3">
+          <a class="cell recurso" href="/compliance-normativo-chile" data-track="resource_click" data-ubicacion="recursos_guias"><span class="recurso-tipo">Guía</span><h4 class="h3">Compliance normativo en Chile</h4><p>Qué es el compliance normativo y cómo se organiza en una empresa.</p><span class="link-arrow">Leer guía</span></a>
+          <a class="cell recurso" href="/sistema-cumplimiento-empresas" data-track="resource_click" data-ubicacion="recursos_guias"><span class="recurso-tipo">Guía</span><h4 class="h3">Sistema de cumplimiento para empresas</h4><p>Qué debe resolver un sistema de cumplimiento más allá de los documentos.</p><span class="link-arrow">Leer guía</span></a>
+          <a class="cell recurso" href="/software-compliance-chile" data-track="resource_click" data-ubicacion="recursos_guias"><span class="recurso-tipo">Guía</span><h4 class="h3">Software de compliance</h4><p>Qué evaluar al elegir una herramienta para gestionar el cumplimiento.</p><span class="link-arrow">Leer guía</span></a>
+        </div>
+      </div>
+
+      <div class="grupo reveal">
+        <h3>Otros marcos</h3>
+        <div class="grid-2">
+          <a class="cell recurso" href="/prevencion-la-ft-chile.html" data-track="resource_click" data-ubicacion="recursos_guias"><span class="recurso-tipo">Guía · no es un módulo de la plataforma</span><h4 class="h3">Prevención de LA/FT</h4><p>Conceptos clave de prevención del lavado de activos y del financiamiento del terrorismo.</p><span class="link-arrow">Leer guía</span></a>
+          <a class="cell recurso" href="/iso-37001-37301-chile.html" data-track="resource_click" data-ubicacion="recursos_guias"><span class="recurso-tipo">Guía · no es un módulo de la plataforma</span><h4 class="h3">ISO 37001 e ISO 37301</h4><p>Qué son las normas de gestión antisoborno y de compliance.</p><span class="link-arrow">Leer guía</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Del contenido a la operación -->
+  <section>
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Siguiente paso</span>
+        <h2>Relación entre guías, soluciones y plataforma</h2>
+        <p class="lead">Entender la norma es el primer paso. Lo que sigue es ver cómo se opera y qué necesitaría tu organización.</p>
+      </div>
+      <ol class="grid-4 reveal" style="list-style:none">
+        <li class="cell"><span class="num" aria-hidden="true">01</span><h3>Entender</h3><p>Las guías de este centro.</p></li>
+        <li class="cell"><span class="num" aria-hidden="true">02</span><h3>Elegir el frente</h3><p><a href="/modelo-prevencion-delitos-chile.html">MPD</a>, <a href="/ley-21719-chile.html">protección de datos</a> o <a href="/canal-denuncias">canal de denuncias</a>.</p></li>
+        <li class="cell"><span class="num" aria-hidden="true">03</span><h3>Ver la plataforma</h3><p><a href="/plataforma-compliance-360">Compliance 360°</a> y la <a href="/demo" data-track="demo_open" data-ubicacion="recursos_pasos">demo con datos ilustrativos</a>.</p></li>
+        <li class="cell"><span class="num" aria-hidden="true">04</span><h3>Cotizar</h3><p><a href="/cotizar?origen=recursos">Cotiza tu solución</a> con el alcance que necesitas.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta-box reveal">
+        <h2>No basta con cumplir. <em>Hay que poder demostrarlo.</em></h2>
+        <p class="lead">Explora la plataforma con datos ilustrativos o cuéntanos qué necesitas gestionar.</p>
+        <div class="actions">
+          <a href="/demo" class="btn btn-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="recursos_cta">Explorar la plataforma</a>
+          <a href="/cotizar?origen=recursos" class="btn btn-primary" data-track="quote_click" data-ubicacion="recursos_cta">Cotizar mi solución</a>
+        </div>
+        <p class="microcopy" style="margin:16px auto 0">No necesitas tener el alcance definido. Te ayudamos a identificar la configuración adecuada para tu organización.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rt-footer">
+  <div class="rt-footer-grid">
+    <div class="rt-footer-brand">
+      <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" width="92" height="30" loading="lazy" />
+      <p>Plataforma Compliance 360°: controles, responsables, evidencia, planes, alertas y reporting, con implementación legal y tecnológica especializada.</p>
+    </div>
+    <div>
+      <h4>Plataforma</h4>
+      <ul>
+        <li><a href="/plataforma-compliance-360">Compliance 360°</a></li>
+        <li><a href="/demo">Demo interactiva</a></li>
+        <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+        <li><a href="/confianza">Confianza y seguridad</a></li>
+        <li><a href="/cotizar">Cotizar mi solución</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Soluciones</h4>
+      <ul>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos</a></li>
+        <li><a href="/ley-21719-chile.html">Protección de datos personales</a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias</a></li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
+        <li><a href="/recursos">Recursos</a></li>
+        <li><a href="/empresa">Empresa</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto y legal</h4>
+      <ul>
+        <li><a href="mailto:ventas@regulatec.cl">ventas@regulatec.cl</a></li>
+        <li><a href="tel:+56934530393">+56 9 3453 0393</a></li>
+        <li><a href="/politica-privacidad.html">Política de privacidad</a></li>
+        <li><a href="/politica-cookies.html">Política de cookies</a></li>
+        <li><a href="/aviso-legal.html">Aviso legal</a></li>
+        <li><a href="#" data-cookies-config>Gestionar cookies</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="rt-footer-legal">
+    <span>© 2026 RegulaTec by W-IT. RegulaTec by W-IT es una marca operada por W-IT Products SpA.</span>
+    <span>Santiago, Chile</span>
+  </div>
+  <div class="mobile-cta" aria-label="Acciones principales">
+    <a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="barra_movil">Explorar</a>
+    <a href="/cotizar" data-track="quote_click" data-ubicacion="barra_movil">Cotizar mi solución</a>
+  </div>
+</footer>
+
+<!-- Demo en modal (opcional en la página; sin él, "Explorar" lleva a /demo) -->
+<div class="demo-modal" id="demoModal" role="dialog" aria-modal="true" aria-label="Demo de la plataforma Compliance 360°" hidden>
+  <div class="demo-modal__box">
+    <div class="demo-modal__bar"><span><strong>Vista demo · datos ilustrativos</strong> · empresa y personas ficticias; no ingreses información real</span>
+      <a href="/cotizar?origen=demo" data-track="quote_click" data-ubicacion="demo_modal">Cotizar mi solución →</a>
+      <button type="button" class="demo-modal__close" data-demo-close aria-label="Cerrar demo">&times;</button></div>
+    <iframe title="Demo de la plataforma Compliance 360°" loading="lazy"></iframe>
+  </div>
+</div>
+
+<script src="/js/paginas.js" defer></script>
+<script src="/js/sitio.js" defer></script>
+</body>
+</html>

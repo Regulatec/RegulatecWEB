@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gracias por contactarnos | RegulaTec</title>
+  <title>Recibimos tu solicitud | RegulaTec by W-IT</title>
   <meta name="robots" content="noindex, nofollow" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,7 +15,7 @@
     try {
       if (sessionStorage.getItem('rtLeadEnviado') === '1') {
         sessionStorage.removeItem('rtLeadEnviado');
-        rtTrack('conversion', { formulario: 'diagnostico_home' });
+        rtTrack('conversion', { formulario: 'cotizar' });
       }
     } catch (e) {}
   </script>
@@ -167,50 +167,48 @@
 <body>
 <nav class="rt-nav" aria-label="Menú principal">
   <a href="/" class="nav-brand">
-    <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" />
-    <span class="nav-tagline">Gestión de riesgos legales y regulatorios</span>
+    <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" width="140" height="46" />
+    <span class="nav-tagline">Plataforma Compliance 360°</span>
   </a>
   <ul class="rt-menu">
     <li>
+      <button type="button" aria-expanded="false" aria-haspopup="true">Plataforma<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
+      <ul class="rt-sub">
+        <li><a href="/plataforma-compliance-360">Compliance 360°<small>Qué es, capacidades y cómo opera</small></a></li>
+        <li><a href="/demo">Demo interactiva<small>Explora una empresa ficticia, sin registro</small></a></li>
+        <li><a href="/confianza">Confianza y seguridad<small>Información para TI y procurement</small></a></li>
+      </ul>
+    </li>
+    <li>
       <button type="button" aria-expanded="false" aria-haspopup="true">Soluciones<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
       <ul class="rt-sub">
-        <li class="rt-sub-label">Frentes regulatorios</li>
+        <li class="rt-sub-label">Frentes disponibles</li>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos<small>Ley 20.393 · delitos económicos</small></a></li>
         <li><a href="/ley-21719-chile.html">Protección de datos personales<small>Ley 21.719</small></a></li>
-        <li><a href="/modelo-prevencion-delitos-chile.html">Prevención de delitos<small>Ley 20.393 · Modelo de Prevención de Delitos</small></a></li>
-        <li><a href="/prevencion-la-ft-chile.html">Prevención LA/FT<small>Debida diligencia, listas y monitoreo</small></a></li>
-        <li><a href="/iso-37001-37301-chile.html">Antisoborno y sistemas de compliance<small>ISO 37001 · ISO 37301</small></a></li>
-        <li><a href="/compliance-normativo-chile.html">Compliance normativo y GRC<small>Obligaciones, riesgos y controles</small></a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias<small>Flujo por etapas, plazos e identidad reservada</small></a></li>
         <li><hr /></li>
         <li class="rt-sub-label">Servicios continuos</li>
-        <li><a href="/dpo-as-a-service-chile.html">DPO as a Service</a></li>
-        <li><a href="/cco-as-a-service-chile.html">Compliance Officer as a Service</a></li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
       </ul>
     </li>
-    <li><a href="/#plataforma">Plataforma</a></li>
-    <li><a href="/demo/" class="rt-demo-link" data-demo-open>Explora la plataforma</a></li>
-    <li><a href="/#como-trabajamos">Cómo trabajamos</a></li>
-    <li>
-      <button type="button" aria-expanded="false" aria-haspopup="true">Recursos<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
-      <ul class="rt-sub">
-        <li><a href="/ley-21719-chile.html">Ley 21.719: qué exige y cómo implementarla</a></li>
-        <li><a href="/ley-20393-chile.html">Ley 20.393: responsabilidad penal de las personas jurídicas</a></li>
-        <li><a href="/compliance-normativo-chile.html">Compliance normativo en Chile</a></li>
-        <li><a href="/sistema-cumplimiento-empresas.html">Sistema de cumplimiento para empresas</a></li>
-        <li><a href="/compliance-360-microsoft.html">Compliance sobre Microsoft 365 y Power Platform</a></li>
-        <li><a href="/#faq">Preguntas frecuentes</a></li>
-      </ul>
-    </li>
-    <li><a href="/#empresa">Empresa</a></li>
-    <li class="rt-menu-cta"><a href="/#diagnostico">Solicitar diagnóstico sin costo</a></li>
+    <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+    <li><a href="/recursos">Recursos</a></li>
+    <li><a href="/empresa">Empresa</a></li>
+    <li class="rt-menu-cta is-ghost"><a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu_movil">Explorar la plataforma</a></li>
+    <li class="rt-menu-cta"><a href="/cotizar" data-track="quote_click" data-ubicacion="menu_movil">Cotizar mi solución</a></li>
   </ul>
-  <a href="/#diagnostico" class="rt-cta"><span class="rt-cta-long">Solicitar diagnóstico sin costo</span><span class="rt-cta-short">Diagnóstico sin costo</span><svg viewBox="0 0 14 14" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
+  <div class="rt-actions">
+    <a href="/demo" class="rt-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu">Explorar la plataforma</a>
+    <a href="/cotizar" class="rt-cta" data-track="quote_click" data-ubicacion="menu">Cotizar mi solución<svg viewBox="0 0 14 14" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
+  </div>
   <button type="button" class="rt-burger" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
 </nav>
 <header>
   <a href="/" class="nav-brand">
-    <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec" />
+    <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" />
   </a>
-  <a href="https://wa.me/56934530393?text=Hola%2C%20quiero%20información%20sobre%20mi%20diagnóstico" target="_blank" rel="noopener" class="nav-wa">
+  <a href="https://wa.me/56934530393?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20mi%20solicitud" target="_blank" rel="noopener" class="nav-wa" data-track="whatsapp_click" data-ubicacion="gracias_header">
     <svg viewBox="0 0 24 24" width="18" height="18" fill="#25D366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.112.554 4.1 1.523 5.824L.057 23.776a.5.5 0 00.609.676l6.337-1.662A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
     WhatsApp
   </a>
@@ -218,29 +216,37 @@
 
 <main>
   <div class="thanks-box">
-    <div class="check-icon">✓</div>
-    <h1>¡Gracias por contactarnos!</h1>
-    <p class="subtitle">Hemos recibido tu solicitud de diagnóstico.</p>
-    <p class="highlight">Un especialista de RegulaTec te contactará dentro de 24–48 horas hábiles.</p>
+    <div class="check-icon" aria-hidden="true">✓</div>
+    <h1>Recibimos tu solicitud</h1>
+    <p class="subtitle" style="margin-bottom:32px;">Revisaremos el contexto para conversar sobre la configuración adecuada.</p>
     <div class="privacy-note">
-      🔒 Sus datos están protegidos y no serán compartidos con terceros.
+      Tratamos tus datos según nuestra <a href="/politica-privacidad.html" style="color:var(--gold);">Política de privacidad</a>.
     </div>
-    <a href="/" class="btn-home">Volver al inicio →</a>
+    <a href="/demo" class="btn-home" data-demo-open data-track="hero_explore_platform" data-ubicacion="gracias">Seguir explorando la plataforma →</a>
+    <a href="/" style="display:inline-block;background:transparent;color:var(--cream);padding:13px 30px;border-radius:4px;text-decoration:none;font-weight:600;font-size:1rem;border:1px solid rgba(255,255,255,.2);margin:4px;">Volver al inicio</a>
 
     <div class="next-steps">
       <h3>¿Qué pasa ahora?</h3>
       <div class="step">
         <div class="step-num">1</div>
-        <div>Un especialista revisará tu solicitud y te contactará por email o WhatsApp dentro de 24–48 horas hábiles.</div>
+        <div>Revisamos tu solicitud y el contexto que nos compartiste.</div>
       </div>
       <div class="step">
         <div class="step-num">2</div>
-        <div>Agendaremos una reunión ejecutiva de 30 minutos para evaluar tu situación actual.</div>
+        <div>Te contactamos para conversar sobre lo que necesitas gestionar y la configuración adecuada para tu organización.</div>
       </div>
       <div class="step">
         <div class="step-num">3</div>
-        <div>Recibirás un informe con el mapa de riesgos y los próximos pasos, presentable al directorio.</div>
+        <div>Preparamos una propuesta según el alcance que definamos juntos.</div>
       </div>
+    </div>
+
+    <div class="next-steps" style="margin-top:20px;">
+      <h3>Mientras tanto, explora la demo</h3>
+      <p style="font-size:.82rem;color:var(--gray);line-height:1.6;margin-bottom:14px;">Empresa, personas y datos ficticios (datos ilustrativos). No ingreses información real.</p>
+      <div class="step"><div class="step-num">→</div><div><a href="/demo/app.html?perfil=vr#/controles/C-PR-03" style="color:var(--gold);" data-track="demo_open" data-ubicacion="gracias_control">Un control con su prueba de efectividad y evidencia</a></div></div>
+      <div class="step"><div class="step-num">→</div><div><a href="/demo/app.html?perfil=vr#/riesgos" style="color:var(--gold);" data-track="demo_open" data-ubicacion="gracias_matriz">La matriz de riesgos del Modelo de Prevención de Delitos</a></div></div>
+      <div class="step"><div class="step-num">→</div><div><a href="/demo/app.html?perfil=mf#/reportes" style="color:var(--gold);" data-track="demo_open" data-ubicacion="gracias_reportes">El informe al directorio</a></div></div>
     </div>
   </div>
 </main>
@@ -248,30 +254,29 @@
 <footer class="rt-footer">
   <div class="rt-footer-grid">
     <div class="rt-footer-brand">
-      <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" />
-      <p>Gestión de riesgos legales y regulatorios: convertimos obligaciones en controles, responsables y evidencia que se puede demostrar.</p>
+      <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" width="92" height="30" loading="lazy" />
+      <p>Plataforma Compliance 360°: controles, responsables, evidencia, planes, alertas y reporting, con implementación legal y tecnológica especializada.</p>
+    </div>
+    <div>
+      <h4>Plataforma</h4>
+      <ul>
+        <li><a href="/plataforma-compliance-360">Compliance 360°</a></li>
+        <li><a href="/demo">Demo interactiva</a></li>
+        <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+        <li><a href="/confianza">Confianza y seguridad</a></li>
+        <li><a href="/cotizar">Cotizar mi solución</a></li>
+      </ul>
     </div>
     <div>
       <h4>Soluciones</h4>
       <ul>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos</a></li>
         <li><a href="/ley-21719-chile.html">Protección de datos personales</a></li>
-        <li><a href="/modelo-prevencion-delitos-chile.html">Prevención de delitos</a></li>
-        <li><a href="/prevencion-la-ft-chile.html">Prevención LA/FT</a></li>
-        <li><a href="/iso-37001-37301-chile.html">ISO 37001 · ISO 37301</a></li>
-        <li><a href="/compliance-normativo-chile.html">Compliance normativo y GRC</a></li>
-        <li><a href="/dpo-as-a-service-chile.html">DPO as a Service</a></li>
-        <li><a href="/cco-as-a-service-chile.html">Compliance Officer as a Service</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>RegulaTec</h4>
-      <ul>
-        <li><a href="/#plataforma">Plataforma</a></li>
-        <li><a href="/#demo">Explora la plataforma</a></li>
-        <li><a href="/#como-trabajamos">Cómo trabajamos</a></li>
-        <li><a href="/#empresa">Empresa</a></li>
-        <li><a href="/#faq">Preguntas frecuentes</a></li>
-        <li><a href="/#diagnostico">Solicitar diagnóstico</a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias</a></li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
+        <li><a href="/recursos">Recursos</a></li>
+        <li><a href="/empresa">Empresa</a></li>
       </ul>
     </div>
     <div>
@@ -290,7 +295,12 @@
     <span>© 2026 RegulaTec by W-IT. RegulaTec by W-IT es una marca operada por W-IT Products SpA.</span>
     <span>Santiago, Chile</span>
   </div>
+  <div class="mobile-cta" aria-label="Acciones principales">
+    <a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="barra_movil">Explorar</a>
+    <a href="/cotizar" data-track="quote_click" data-ubicacion="barra_movil">Cotizar mi solución</a>
+  </div>
 </footer>
+<script src="/js/paginas.js" defer></script>
 <script src="/js/sitio.js" defer></script>
 </body>
 </html>

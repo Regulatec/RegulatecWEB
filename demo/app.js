@@ -175,7 +175,7 @@
       }).join('') + '</nav>' +
       '<div class="side__foot">Demo con datos ficticios.<br/>Fecha simulada: ' + fecha(D.hoy) + '</div></aside>' +
       '<div class="main">' +
-      '<div class="ribbon">' + ic('info', 14) + '<span><b>Vista demo · datos ilustrativos</b><span class="long"> · Empresa y datos ficticios. Los cambios que hagas se pierden al cerrar.</span></span><a href="' + D.ctaUrl + '" target="_top">Solicitar diagnóstico →</a></div>' +
+      '<div class="ribbon">' + ic('info', 14) + '<span><b>Vista demo · datos ilustrativos</b><span class="long"> · Empresa y datos ficticios. Los cambios que hagas se pierden al cerrar.</span></span><a href="' + D.ctaUrl + '" target="_top" data-cta="cotizar">Cotizar mi solución →</a></div>' +
       '<header class="top">' +
       '<button class="icon-btn top__menu" id="menuBtn" aria-label="Abrir menú">' + ic('menu') + '</button>' +
       '<form class="top__search" id="searchForm" role="search">' + ic('search', 16) + '<input id="q" placeholder="Buscar riesgo, control, denuncia, tratamiento…" aria-label="Buscar" /></form>' +
@@ -665,7 +665,17 @@
   function render() {
     closeModal();
     if (!state.user) { var s = store('rt-demo-user'); if (s && D.personas[s]) state.user = s; }
+    // Enlaces profundos desde el sitio (?perfil=vr#/controles/C-PR-03): entra directo con un perfil ficticio.
+    if (!state.user) {
+      var pf = (location.search.match(/[?&]perfil=(\w+)/) || [])[1];
+      if (pf && D.personas[pf] && D.usuariosDemo.some(function (u) { return u.id === pf; })) { state.user = pf; store('rt-demo-user', pf); }
+    }
     var r = parse(), p = r.parts;
+    // Medición (Brief §12): qué módulo se navega. Mismo origen: se reporta al sitio que contiene la demo.
+    try {
+      var rt = (window.parent && window.parent.rtTrack) || window.rtTrack;
+      if (rt && p[0]) rt(p[0] === 'reportes' ? 'board_report_view' : 'demo_section_view', { seccion: p[0], detalle: p[1] || '' });
+    } catch (x) {}
     if (!state.user || p[0] === 'login' || !p.length) { if (state.user && p[0] !== 'login') { location.replace('#/inicio'); return; } if (!state.user) return renderLogin(); }
     document.title = 'Demo RegulaTec — ' + D.org.nombre;
     switch (p[0]) {

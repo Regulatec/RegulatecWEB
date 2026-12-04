@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es-CL" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Plantilla de página RegulaTec by W-IT (Brief Maestro §10–§12). Copiar y completar.
+       - Un H1 único; title ≤ 60 caracteres; description ≤ 155.
+       - Canonical sin extensión (/nombre). Breadcrumbs coherentes (BreadcrumbList solo con contenido real).
+       - Nada de FAQPage/ratings/reviews ficticios. Fechas legales con <span data-reg="clave">.
+       - Ejecutar: python tools/aplicar_menu.py · python tools/datos_regulatorios.py --sincronizar · python tools/claim_gate.py -->
+  <title>TÍTULO | RegulaTec by W-IT</title>
+  <meta name="description" content="DESCRIPCIÓN" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.regulatec.cl/RUTA" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RegulaTec by W-IT" />
+  <meta property="og:title" content="TÍTULO" />
+  <meta property="og:description" content="DESCRIPCIÓN" />
+  <meta property="og:url" content="https://www.regulatec.cl/RUTA" />
+  <meta property="og:locale" content="es_CL" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.regulatec.cl/"},
+    {"@type":"ListItem","position":2,"name":"NOMBRE","item":"https://www.regulatec.cl/RUTA"}]}
+  </script>
+  <script src="/js/medicion.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/paginas.css" />
+  <link rel="stylesheet" href="/css/sitio.css" />
+</head>
+<body data-page="RUTA">
+<nav></nav>
+
+<main>
+  <header class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a> · <span aria-current="page">NOMBRE</span></nav>
+      <span class="eyebrow">ETIQUETA</span>
+      <h1>H1</h1>
+      <p class="lead" style="margin-top:20px">BAJADA</p>
+      <div class="actions" style="margin-top:28px">
+        <a href="/demo" class="btn btn-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="RUTA_hero">Explorar la plataforma</a>
+        <a href="/cotizar" class="btn btn-primary" data-track="quote_click" data-ubicacion="RUTA_hero">Cotizar mi solución</a>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">TAG</span>
+        <h2>TÍTULO DE SECCIÓN</h2>
+        <p class="lead">TEXTO</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta-box reveal">
+        <h2>No basta con cumplir. <em>Hay que poder demostrarlo.</em></h2>
+        <p class="lead">Explora la plataforma con datos ilustrativos o cuéntanos qué necesitas gestionar.</p>
+        <div class="actions">
+          <a href="/demo" class="btn btn-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="RUTA_cta">Explorar la plataforma</a>
+          <a href="/cotizar" class="btn btn-primary" data-track="quote_click" data-ubicacion="RUTA_cta">Cotizar mi solución</a>
+        </div>
+        <p class="microcopy" style="margin:16px auto 0">No necesitas tener el alcance definido. Te ayudamos a identificar la configuración adecuada para tu organización.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer></footer>
+
+<!-- Demo en modal (opcional en la página; sin él, "Explorar" lleva a /demo) -->
+<div class="demo-modal" id="demoModal" role="dialog" aria-modal="true" aria-label="Demo de la plataforma Compliance 360°" hidden>
+  <div class="demo-modal__box">
+    <div class="demo-modal__bar"><span><strong>Vista demo · datos ilustrativos</strong> · empresa y personas ficticias; no ingreses información real</span>
+      <a href="/cotizar?origen=demo" data-track="quote_click" data-ubicacion="demo_modal">Cotizar mi solución →</a>
+      <button type="button" class="demo-modal__close" data-demo-close aria-label="Cerrar demo">&times;</button></div>
+    <iframe title="Demo de la plataforma Compliance 360°" loading="lazy"></iframe>
+  </div>
+</div>
+
+<script src="/js/paginas.js" defer></script>
+<script src="/js/sitio.js" defer></script>
+</body>
+</html>
