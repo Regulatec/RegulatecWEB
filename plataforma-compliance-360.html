@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="es-CL" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Página madre de producto (Brief Maestro §7). Reemplaza conceptualmente /compliance-360-microsoft (301 en staticwebapp.config.json).
+       Solo capacidades confirmadas por Producto (§3). Sin arquitectura Microsoft, sin pricing, sin plazos. -->
+  <title>Plataforma Compliance 360° | RegulaTec by W-IT</title>
+  <meta name="description" content="Compliance 360°: controles, responsables, pruebas de efectividad, evidencia, planes, alertas y reporting para MPD, protección de datos y canal de denuncias, con implementación especializada." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.regulatec.cl/plataforma-compliance-360" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RegulaTec by W-IT" />
+  <meta property="og:title" content="Plataforma Compliance 360° | RegulaTec by W-IT" />
+  <meta property="og:description" content="Tu cumplimiento, operando en un solo sistema. Capacidades, frentes disponibles y cómo se implementa." />
+  <meta property="og:url" content="https://www.regulatec.cl/plataforma-compliance-360" />
+  <meta property="og:locale" content="es_CL" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"BreadcrumbList","itemListElement":[
+      {"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.regulatec.cl/"},
+      {"@type":"ListItem","position":2,"name":"Plataforma Compliance 360°","item":"https://www.regulatec.cl/plataforma-compliance-360"}]},
+    {"@type":"SoftwareApplication","@id":"https://www.regulatec.cl/#compliance360","name":"Plataforma Compliance 360°","applicationCategory":"BusinessApplication","operatingSystem":"Web",
+     "description":"Gestión de controles, responsables, pruebas de efectividad, evidencia, planes de mantención, alertas y reporting para el Modelo de Prevención de Delitos (Ley 20.393), la protección de datos personales (Ley 21.719) y el canal de denuncias.",
+     "publisher":{"@type":"Organization","name":"RegulaTec by W-IT","url":"https://www.regulatec.cl/"}}]}
+  </script>
+  <script src="/js/medicion.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/paginas.css" />
+  <link rel="stylesheet" href="/css/sitio.css" />
+  <style>
+    .toc { display:flex; flex-wrap:wrap; gap:8px 18px; margin-top:34px; padding-top:20px; border-top:1px solid var(--line); font-size:.8rem; }
+    .toc a { color:var(--gray); text-decoration:none; } .toc a:hover { color:var(--gold2); }
+    .caps .cell h3 { font-size:1.15rem; }
+    .flow { display:flex; flex-wrap:wrap; gap:6px; margin:14px 0 4px; }
+    .flow span { font-size:10.5px; font-weight:600; padding:4px 9px; border-radius:999px; background:#eceef5; color:var(--ui-ink2); }
+    .flow span.on { background:#0b1629; color:#fff; }
+    .flow span.done { background:var(--ok-bg); color:var(--ok); }
+  </style>
+</head>
+<body data-page="plataforma">
+<nav class="rt-nav" aria-label="Menú principal">
+  <a href="/" class="nav-brand">
+    <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" width="140" height="46" />
+    <span class="nav-tagline">Plataforma Compliance 360°</span>
+  </a>
+  <ul class="rt-menu">
+    <li>
+      <button type="button" aria-expanded="false" aria-haspopup="true">Plataforma<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
+      <ul class="rt-sub">
+        <li><a href="/plataforma-compliance-360">Compliance 360°<small>Qué es, capacidades y cómo opera</small></a></li>
+        <li><a href="/demo">Demo interactiva<small>Explora una empresa ficticia, sin registro</small></a></li>
+        <li><a href="/confianza">Confianza y seguridad<small>Información para TI y procurement</small></a></li>
+      </ul>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-haspopup="true">Soluciones<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
+      <ul class="rt-sub">
+        <li class="rt-sub-label">Frentes disponibles</li>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos<small>Ley 20.393 · delitos económicos</small></a></li>
+        <li><a href="/ley-21719-chile.html">Protección de datos personales<small>Ley 21.719</small></a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias<small>Flujo por etapas, plazos e identidad reservada</small></a></li>
+        <li><hr /></li>
+        <li class="rt-sub-label">Servicios continuos</li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
+      </ul>
+    </li>
+    <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+    <li><a href="/recursos">Recursos</a></li>
+    <li><a href="/empresa">Empresa</a></li>
+    <li class="rt-menu-cta is-ghost"><a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu_movil">Explorar la plataforma</a></li>
+    <li class="rt-menu-cta"><a href="/cotizar" data-track="quote_click" data-ubicacion="menu_movil">Cotizar mi solución</a></li>
+  </ul>
+  <div class="rt-actions">
+    <a href="/demo" class="rt-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu">Explorar la plataforma</a>
+    <a href="/cotizar" class="rt-cta" data-track="quote_click" data-ubicacion="menu">Cotizar mi solución<svg viewBox="0 0 14 14" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
+  </div>
+  <button type="button" class="rt-burger" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
+</nav>
+
+<main>
+  <!-- Hero: qué es + UI + CTAs -->
+  <header class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a> · <span aria-current="page">Plataforma Compliance 360°</span></nav>
+      <div class="split">
+        <div>
+          <span class="eyebrow">Plataforma Compliance 360°</span>
+          <h1>Tu cumplimiento, operando en <em>un solo sistema.</em></h1>
+          <p class="lead" style="margin-top:20px">Compliance 360° es la plataforma de RegulaTec by W-IT para gestionar controles, responsables, evidencia, planes, alertas y reporting de distintos frentes regulatorios. La implementa un equipo legal, de compliance y de tecnología, y queda operando en tu organización.</p>
+          <div class="actions" style="margin-top:28px">
+            <a href="/demo" class="btn btn-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="plataforma_hero">Explorar la plataforma</a>
+            <a href="/cotizar" class="btn btn-primary" data-track="quote_click" data-ubicacion="plataforma_hero">Cotizar mi solución</a>
+          </div>
+          <p class="microcopy">No necesitas tener el alcance definido. Te ayudamos a identificar la configuración adecuada para tu organización.</p>
+          <nav class="toc" aria-label="En esta página">
+            <a href="#ciclo">Qué significa 360°</a><a href="#capacidades">Capacidades</a><a href="#frentes">Frentes</a><a href="#prueba">Prueba de efectividad</a><a href="#denuncias">Denuncias</a><a href="#datos">Datos</a><a href="#reporting">Reporting</a><a href="#roles">Roles</a><a href="#implementacion">Implementación</a><a href="#alcance">Alcance</a>
+          </nav>
+        </div>
+        <figure>
+          <div class="ui" role="img" aria-label="Panel ejecutivo con datos ilustrativos: cumplimiento por ámbito, riesgo residual y alertas de una empresa ficticia.">
+            <div class="ui-bar"><span class="dots"><i></i><i></i><i></i></span><b>Panel ejecutivo</b><span class="ui-badge">Datos ilustrativos</span></div>
+            <div class="ui-body">
+              <div class="ui-row k3">
+                <div class="ui-card"><span class="ui-k">Cumplimiento</span><span class="ui-v">74%</span><span class="ui-s">global</span></div>
+                <div class="ui-card"><span class="ui-k">Riesgo residual alto</span><span class="ui-v">3</span><span class="ui-s">de 16</span></div>
+                <div class="ui-card"><span class="ui-k">Actividades</span><span class="ui-v">6</span><span class="ui-s">próximos 30 días</span></div>
+              </div>
+              <div class="ui-card"><h4>Cumplimiento por ámbito</h4><div class="ui-bars">
+                <div class="ui-bar-row"><span>Prevención de delitos</span><span class="ui-track"><span class="ui-fill" style="display:block;width:81%"></span></span><b>81%</b></div>
+                <div class="ui-bar-row"><span>Protección de datos</span><span class="ui-track"><span class="ui-fill" style="display:block;width:58%;background:#c98a12"></span></span><b>58%</b></div>
+                <div class="ui-bar-row"><span>Canal de denuncias</span><span class="ui-track"><span class="ui-fill" style="display:block;width:92%;background:#2f9e5b"></span></span><b>92%</b></div></div></div>
+            </div>
+          </div>
+          <figcaption class="ui-caption">Vista de la demo · Cordillera Logística Demo S.A., empresa ficticia.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </header>
+
+  <!-- Qué significa 360° -->
+  <section id="ciclo" class="band">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Qué significa 360°</span>
+        <h2>360° es el ciclo completo de cumplimiento</h2>
+        <p class="lead">El 360° describe profundidad operacional: cada obligación recorre el ciclo completo hasta llegar, con evidencia, al directorio.</p>
+      </div>
+      <ol class="grid-4 reveal" style="list-style:none">
+        <li class="cell"><span class="num">01</span><h3>Obligación → riesgo</h3><p>La obligación se identifica con su fuente y se evalúa su riesgo inherente.</p></li>
+        <li class="cell"><span class="num">02</span><h3>Control → responsable</h3><p>Cada riesgo tiene controles con frecuencia y una persona a cargo.</p></li>
+        <li class="cell"><span class="num">03</span><h3>Prueba → evidencia</h3><p>La efectividad se prueba y la evidencia queda adjunta al control.</p></li>
+        <li class="cell"><span class="num">04</span><h3>Plan → alerta → reporte → directorio</h3><p>La mantención se planifica, las desviaciones alertan y el directorio recibe el estado real.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Capacidades transversales -->
+  <section id="capacidades">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Capacidades transversales</span>
+        <h2>Capacidades comunes a todos los frentes</h2>
+      </div>
+      <div class="grid-4 caps reveal">
+        <div class="cell"><h3>Panel ejecutivo</h3><p>Cumplimiento global y por ámbito, riesgo residual, actividades próximas y alertas.</p></div>
+        <div class="cell"><h3>Controles</h3><p>Responsable, frecuencia, estado, prueba de efectividad, revisor, resultado y evidencias.</p></div>
+        <div class="cell"><h3>Planes de mantención</h3><p>Calendario anual con responsable, plazo y evidencia de cada actividad.</p></div>
+        <div class="cell"><h3>Alertas automáticas</h3><p>Vencimientos, evidencia faltante, denuncias nuevas y cambios normativos.</p></div>
+        <div class="cell"><h3>Gestión documental</h3><p>Políticas con versiones, aprobaciones y fecha de próxima revisión.</p></div>
+        <div class="cell"><h3>Capacitación</h3><p>Cursos y avance por persona.</p></div>
+        <div class="cell"><h3>Reporting</h3><p>Seis reportes, incluido el informe al directorio y el paquete de evidencia para auditoría.</p></div>
+        <div class="cell"><h3>Perfiles por rol</h3><p>Prevención de delitos, protección de datos y gerencia general.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Frentes disponibles con estados claros -->
+  <section id="frentes" class="band">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Frentes</span>
+        <h2>Una misma plataforma. <em>Distintos frentes de cumplimiento.</em></h2>
+        <p class="lead">Estado de cada frente en la plataforma. Lo que no aparece aquí no se ofrece como módulo disponible.</p>
+      </div>
+      <div class="reveal" style="overflow-x:auto">
+        <table class="table">
+          <caption class="sr-only">Frentes de cumplimiento y su estado en la plataforma</caption>
+          <thead><tr><th scope="col">Frente</th><th scope="col">Estado</th><th scope="col">Qué incluye</th></tr></thead>
+          <tbody>
+            <tr><td><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos · Ley 20.393</a></td><td><span class="status ok">Disponible</span></td><td>Matriz de riesgos (delitos × procesos), controles, planes de mantención, canal de denuncias, capacitación y reporte al directorio.</td></tr>
+            <tr><td>Delitos económicos</td><td><span class="status ok">Dentro de la matriz MPD</span></td><td>Se gestionan en la misma matriz de riesgos del Modelo de Prevención de Delitos.</td></tr>
+            <tr><td><a href="/ley-21719-chile.html">Protección de datos personales · Ley 21.719</a></td><td><span class="status ok">Disponible</span></td><td>Registro de tratamientos, solicitudes de derechos, obligaciones, incidentes y brechas.</td></tr>
+            <tr><td><a href="/canal-denuncias">Canal de denuncias</a></td><td><span class="status ok">Disponible</span></td><td>Flujo por etapas, plazos, bitácora, medidas de resguardo e identidad reservada.</td></tr>
+            <tr><td>Ley Karin</td><td><span class="status partial">Capacidades específicas</span></td><td>Canal de denuncias, gestión documental y capacitación.</td></tr>
+            <tr><td>Preparación para auditoría</td><td><span class="status partial">Capacidad transversal</span></td><td>Pruebas de efectividad y paquete de evidencia para auditoría.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note reveal">¿Necesitas otro marco? <a href="/cotizar?origen=otro_frente" data-track="quote_click" data-ubicacion="plataforma_frentes">Cuéntanos</a> y revisamos contigo cómo abordarlo, sin comprometer funcionalidades que hoy no están disponibles.</p>
+    </div>
+  </section>
+
+  <!-- Prueba de efectividad -->
+  <section id="prueba">
+    <div class="container">
+      <div class="split wide-right">
+        <div class="reveal">
+          <span class="tag">Prueba de efectividad</span>
+          <h2>Prueba de efectividad <em>por control</em></h2>
+          <p class="lead">Cada control registra quién lo prueba, cuándo, con qué resultado y qué evidencia lo respalda. Al registrar una prueba, la siguiente queda programada según la frecuencia del control.</p>
+          <div class="actions" style="margin-top:26px"><a href="/demo" class="btn btn-secondary" data-demo-open data-demo-ruta="?perfil=vr#/controles/C-PR-03" data-track="demo_open" data-ubicacion="plataforma_prueba">Ver el control en la demo</a></div>
+        </div>
+        <figure class="reveal">
+          <div class="ui" role="img" aria-label="Ficha del control C-PR-03 con prueba de efectividad, revisora, resultado y evidencia, con datos ilustrativos.">
+            <div class="ui-bar"><b>C-PR-03 · Canal de denuncias e investigación</b><span class="ui-badge">Datos ilustrativos</span></div>
+            <div class="ui-body">
+              <div class="ui-row k2">
+                <div class="ui-card"><h4>Ficha del control <span class="pill ok">Efectivo</span></h4><dl class="ui-dl">
+                  <dt>Naturaleza</dt><dd>Detectivo</dd><dt>Frecuencia</dt><dd>Permanente</dd><dt>Responsable</dt><dd>Valentina Riquelme</dd>
+                  <dt>Evidencia esperada</dt><dd>Registro de denuncias, actas de admisibilidad e informes de cierre.</dd></dl></div>
+                <div class="ui-card"><h4>Pruebas de efectividad</h4><dl class="ui-dl">
+                  <dt>Revisora</dt><dd>Paula Cifuentes</dd><dt>Resultado</dt><dd><span class="pill ok">Efectivo</span></dd>
+                  <dt>Observación</dt><dd>Plazos de acuse y admisibilidad cumplidos en todos los casos.</dd></dl></div>
+              </div>
+              <div class="ui-file">Reporte_canal_denuncias_semestre.pdf · adjuntado por V. Riquelme</div>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Canal de denuncias: capacidad fuerte -->
+  <section id="denuncias" class="band">
+    <div class="container">
+      <div class="split">
+        <figure class="reveal">
+          <div class="ui" role="img" aria-label="Denuncia ficticia en etapa de descargos, con flujo por etapas, plazo y bitácora.">
+            <div class="ui-bar"><b>Denuncia DEN-2026-008</b> · Cohecho o soborno<span class="ui-badge">Datos ilustrativos</span></div>
+            <div class="ui-body">
+              <div class="flow" aria-label="Etapas"><span class="done">Recibida</span><span class="done">Admisibilidad</span><span class="done">Investigación</span><span class="on">Descargos</span><span>Informe final</span><span>Cerrada</span></div>
+              <div class="ui-card"><dl class="ui-dl"><dt>Identidad</dt><dd>Reservada (anónima)</dd><dt>Investigadora</dt><dd>Ignacia Pizarro</dd><dt>Plazo de etapa</dt><dd>en 6 días</dd><dt>Riesgo vinculado</dt><dd>R-001 · Cohecho a funcionario público</dd></dl></div>
+              <div class="ui-card"><h4>Bitácora</h4><ul class="ui-list">
+                <li><span>Notificación al denunciado; plazo de descargos</span><span>hace 4 días</span></li>
+                <li><span>Revisión de pagos al gestor externo</span><span>hace 18 días</span></li>
+                <li><span>Admisible. Riesgo R-001 vinculado</span><span>hace 31 días</span></li></ul></div>
+            </div>
+          </div>
+        </figure>
+        <div class="reveal">
+          <span class="tag">Canal de denuncias</span>
+          <h2>Canal de denuncias <em>con flujo por etapas</em></h2>
+          <p class="lead">Flujo por etapas con plazos, bitácora, medidas de resguardo e identidad reservada. Las denuncias nuevas generan alertas y pueden vincularse al riesgo correspondiente de la matriz.</p>
+          <div class="actions" style="margin-top:26px"><a href="/canal-denuncias" class="link-arrow">Conocer el canal de denuncias<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Protección de datos -->
+  <section id="datos">
+    <div class="container">
+      <div class="split">
+        <div class="reveal">
+          <span class="tag">Protección de datos</span>
+          <h2>Protección de datos personales <em>(Ley 21.719)</em></h2>
+          <p class="lead">Registro de actividades de tratamiento, solicitudes de derechos de los titulares, obligaciones, incidentes y brechas, con responsables y evidencia.</p>
+          <p class="small muted" style="margin-top:14px">Entrada en vigencia de la Ley 21.719: <span data-reg="ley21719.vigencia">15 de octubre de 2027</span>.</p>
+          <div class="actions" style="margin-top:26px"><a href="/demo" class="btn btn-secondary" data-demo-open data-demo-ruta="?perfil=cs#/datos" data-track="demo_open" data-ubicacion="plataforma_datos">Ver protección de datos en la demo</a></div>
+        </div>
+        <figure class="reveal">
+          <div class="ui" role="img" aria-label="Registro de actividades de tratamiento con datos ilustrativos.">
+            <div class="ui-bar"><b>Registro de actividades de tratamiento</b><span class="ui-badge">Datos ilustrativos</span></div>
+            <div class="ui-body"><ul class="ui-list">
+              <li><span><b>TR-01</b> · Gestión de clientes y facturación</span><span class="pill ok">Riesgo bajo</span></li>
+              <li><span><b>TR-03</b> · Telemetría y geolocalización de conductores</span><span class="pill bad">Riesgo alto</span></li>
+              <li><span><b>TR-04</b> · Control de asistencia con huella digital</span><span class="pill bad">Datos sensibles</span></li>
+              <li><span><b>TR-06</b> · Videovigilancia de bodegas y patios</span><span class="pill warn">Riesgo medio</span></li></ul></div>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reporting -->
+  <section id="reporting" class="band">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Reporting</span>
+        <h2>Seis reportes, <em>incluido el informe al directorio</em></h2>
+        <p class="lead">Seis reportes generados desde la misma información que se gestiona en la plataforma.</p>
+      </div>
+      <div class="grid-3 reveal">
+        <div class="cell"><h3>Informe al directorio</h3><p>Estado del modelo: matriz, controles, denuncias, planes y recomendaciones.</p></div>
+        <div class="cell"><h3>Paquete de evidencia para auditoría</h3><p>Índice de evidencias por control y período.</p></div>
+        <div class="cell"><h3>Resumen ejecutivo</h3><p>Indicadores clave por ámbito para gerencia general.</p></div>
+        <div class="cell"><h3>Estado de adecuación Ley 21.719</h3><p>Obligaciones, registro de tratamientos, derechos e incidentes.</p></div>
+        <div class="cell"><h3>Reporte del canal de denuncias</h3><p>Casos por categoría, etapa, plazos y tiempos de cierre.</p></div>
+        <div class="cell"><h3>Matriz de riesgos y controles</h3><p>Matriz completa con evaluación inherente y residual.</p></div>
+      </div>
+      <div class="actions reveal" style="margin-top:28px"><a href="/demo" class="btn btn-secondary" data-demo-open data-demo-ruta="?perfil=mf#/reportes" data-track="board_report_view" data-ubicacion="plataforma_reporting">Ver reporte demo</a></div>
+    </div>
+  </section>
+
+  <!-- Roles -->
+  <section id="roles">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Roles</span>
+        <h2>Perfiles por rol</h2>
+      </div>
+      <div class="grid-3 reveal">
+        <div class="cell"><h3>Prevención de delitos</h3><p>Matriz, controles, pruebas, planes de mantención y denuncias del Modelo de Prevención.</p><p style="margin-top:12px"><a href="/demo" class="link-arrow" data-demo-open data-demo-ruta="?perfil=vr#/inicio" data-track="demo_open" data-ubicacion="plataforma_rol_epd">Entrar con este perfil<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></p></div>
+        <div class="cell"><h3>Protección de datos</h3><p>Registro de tratamientos, solicitudes de derechos, obligaciones, incidentes y brechas.</p><p style="margin-top:12px"><a href="/demo" class="link-arrow" data-demo-open data-demo-ruta="?perfil=cs#/datos" data-track="demo_open" data-ubicacion="plataforma_rol_dpo">Entrar con este perfil<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></p></div>
+        <div class="cell"><h3>Gerencia general</h3><p>Vista ejecutiva: cumplimiento por ámbito, riesgos, alertas y reportes.</p><p style="margin-top:12px"><a href="/demo" class="link-arrow" data-demo-open data-demo-ruta="?perfil=mf#/inicio" data-track="demo_open" data-ubicacion="plataforma_rol_gg">Entrar con este perfil<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Implementación -->
+  <section id="implementacion" class="band">
+    <div class="container">
+      <div class="split top">
+        <div class="reveal">
+          <span class="tag">Implementación</span>
+          <h2>Cómo se configura <em>y se pone en operación</em></h2>
+          <p class="lead">La plataforma no se entrega vacía. Un equipo legal, de compliance y de tecnología la configura con tu realidad y la pone a prueba con tus responsables.</p>
+          <div class="actions" style="margin-top:26px"><a href="/como-trabajamos" class="link-arrow">Ver cómo trabajamos<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></div>
+        </div>
+        <ol class="grid-2 reveal" style="list-style:none">
+          <li class="cell"><span class="num">01</span><h3>Entender</h3><p>Frentes, procesos, responsables y lo que existe hoy.</p></li>
+          <li class="cell"><span class="num">02</span><h3>Configurar</h3><p>Matriz, controles, planes, documentos, perfiles y alertas.</p></li>
+          <li class="cell"><span class="num">03</span><h3>Implementar y probar</h3><p>Carga de información y pruebas con los responsables.</p></li>
+          <li class="cell"><span class="num">04</span><h3>Acompañar</h3><p>Operación continua y mantención del modelo.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Confianza -->
+  <section id="confianza-resumen">
+    <div class="container narrow">
+      <div class="reveal">
+        <span class="tag">Confianza</span>
+        <h2>Resumen técnico</h2>
+        <p class="lead">Compliance 360° es una aplicación web propia, multi-cliente, desarrollada, implementada y operada por W-IT. La información de hosting, seguridad, accesos, continuidad y término del servicio se publica en el centro de confianza a medida que el equipo técnico la valida.</p>
+        <div class="actions" style="margin-top:24px"><a href="/confianza" class="btn btn-secondary">Ver confianza y seguridad</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cotización: variables de alcance, sin precios públicos -->
+  <section id="alcance" class="band">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Cotización</span>
+        <h2>Empieza con el alcance <em>que necesitas.</em></h2>
+        <p class="lead">El alcance se configura y puede crecer. Estas variables lo determinan:</p>
+      </div>
+      <div class="grid-4 reveal">
+        <div class="cell"><h3>Frentes</h3><p>MPD, protección de datos, canal de denuncias u otros frentes que indiques.</p></div>
+        <div class="cell"><h3>Capacidades y perfiles</h3><p>Qué módulos y qué roles participan del sistema.</p></div>
+        <div class="cell"><h3>Tamaño y estructura</h3><p>Personas, áreas, procesos y responsables.</p></div>
+        <div class="cell"><h3>Implementación y acompañamiento</h3><p>Configuración, carga, pruebas y operación continua.</p></div>
+      </div>
+      <div class="actions reveal" style="margin-top:32px">
+        <a href="/cotizar" class="btn btn-primary" data-track="quote_click" data-ubicacion="plataforma_alcance">Cotizar mi solución</a>
+        <a href="/demo" class="btn btn-secondary" data-demo-open data-track="hero_explore_platform" data-ubicacion="plataforma_alcance">Explorar la plataforma</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rt-footer">
+  <div class="rt-footer-grid">
+    <div class="rt-footer-brand">
+      <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" width="92" height="30" loading="lazy" />
+      <p>Plataforma Compliance 360°: controles, responsables, evidencia, planes, alertas y reporting, con implementación legal y tecnológica especializada.</p>
+    </div>
+    <div>
+      <h4>Plataforma</h4>
+      <ul>
+        <li><a href="/plataforma-compliance-360">Compliance 360°</a></li>
+        <li><a href="/demo">Demo interactiva</a></li>
+        <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+        <li><a href="/confianza">Confianza y seguridad</a></li>
+        <li><a href="/cotizar">Cotizar mi solución</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Soluciones</h4>
+      <ul>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos</a></li>
+        <li><a href="/ley-21719-chile.html">Protección de datos personales</a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias</a></li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
+        <li><a href="/recursos">Recursos</a></li>
+        <li><a href="/empresa">Empresa</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto y legal</h4>
+      <ul>
+        <li><a href="mailto:ventas@regulatec.cl">ventas@regulatec.cl</a></li>
+        <li><a href="tel:+56934530393">+56 9 3453 0393</a></li>
+        <li><a href="/politica-privacidad.html">Política de privacidad</a></li>
+        <li><a href="/politica-cookies.html">Política de cookies</a></li>
+        <li><a href="/aviso-legal.html">Aviso legal</a></li>
+        <li><a href="#" data-cookies-config>Gestionar cookies</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="rt-footer-legal">
+    <span>© 2026 RegulaTec by W-IT. RegulaTec by W-IT es una marca operada por W-IT Products SpA.</span>
+    <span>Santiago, Chile</span>
+  </div>
+  <div class="mobile-cta" aria-label="Acciones principales">
+    <a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="barra_movil">Explorar</a>
+    <a href="/cotizar" data-track="quote_click" data-ubicacion="barra_movil">Cotizar mi solución</a>
+  </div>
+</footer>
+
+<div class="demo-modal" id="demoModal" role="dialog" aria-modal="true" aria-label="Demo de la plataforma Compliance 360°" hidden>
+  <div class="demo-modal__box">
+    <div class="demo-modal__bar"><span><strong>Vista demo · datos ilustrativos</strong> · empresa y personas ficticias; no ingreses información real</span>
+      <a href="/cotizar?origen=demo" data-track="quote_click" data-ubicacion="demo_modal">Cotizar mi solución →</a>
+      <button type="button" class="demo-modal__close" data-demo-close aria-label="Cerrar demo">&times;</button></div>
+    <iframe title="Demo de la plataforma Compliance 360°" loading="lazy"></iframe>
+  </div>
+</div>
+
+<script src="/js/paginas.js" defer></script>
+<script src="/js/sitio.js" defer></script>
+</body>
+</html>

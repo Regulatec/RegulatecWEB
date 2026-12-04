@@ -25,13 +25,18 @@ const CAMPOS_TEXTO = {
   contacto: 120, organizacion: 160, email: 160, cargo: 80, frente_interes: 80, telefono: 40,
   version_texto_consentimiento: 120, texto_consentimiento_respuesta: 600, texto_consentimiento_marketing: 600,
   fuente: 40, canal: 60, pagina_origen: 200, pagina_entrada: 200, referrer: 300,
-  utm_source: 100, utm_medium: 100, utm_campaign: 150, utm_content: 150, utm_term: 150
+  utm_source: 100, utm_medium: 100, utm_campaign: 150, utm_content: 150, utm_term: 150,
+  // Formulario "Cotizar mi solución" (Brief Maestro §8): rango de tamaño, necesidades y comentario opcional.
+  tipo_solicitud: 40, necesidades: 200, tamano_organizacion: 60, comentario: 600
 };
 
 function correoInterno(reg) {
   const filas = [
     ['Fecha/hora', reg.fecha_hora], ['Organización', reg.organizacion], ['Contacto', reg.contacto],
-    ['Cargo', reg.cargo || '—'], ['Frente de interés', reg.frente_interes || '—'], ['Email', reg.email], ['Teléfono', reg.telefono || '—'],
+    ['Tipo de solicitud', reg.tipo_solicitud || 'contacto'],
+    ['Cargo', reg.cargo || '—'], ['Qué necesita gestionar', reg.necesidades || reg.frente_interes || '—'],
+    ['Tamaño aproximado', reg.tamano_organizacion || '—'], ['Comentario', reg.comentario || '—'],
+    ['Email', reg.email], ['Teléfono', reg.telefono || '—'],
     ['Consentimiento respuesta', reg.consentimiento_respuesta ? 'Sí' : 'No'],
     ['Consentimiento comercial', reg.consentimiento_marketing ? 'Sí' : 'No'],
     ['Versión textos', reg.version_texto_consentimiento], ['Canal', reg.canal],
@@ -39,9 +44,10 @@ function correoInterno(reg) {
     ['UTM', [reg.utm_source, reg.utm_medium, reg.utm_campaign, reg.utm_content, reg.utm_term].filter(Boolean).join(' / ') || '—'],
     ['ID registro', reg.RowKey]
   ];
-  const html = tablaHtml('Nueva solicitud de diagnóstico — www.regulatec.cl', filas);
+  const tipo = reg.tipo_solicitud === 'cotizacion' ? 'cotización' : 'contacto';
+  const html = tablaHtml('Nueva solicitud de ' + tipo + ' — www.regulatec.cl', filas);
   const mensaje = {
-    subject: 'Nueva solicitud de diagnóstico — ' + reg.organizacion,
+    subject: 'Nueva solicitud de ' + tipo + ' — ' + reg.organizacion,
     body: { contentType: 'HTML', content: html },
     toRecipients: [{ emailAddress: { address: process.env.MAIL_TO || 'ventas@regulatec.cl' } }],
     replyTo: [{ emailAddress: { address: reg.email, name: reg.contacto } }]
@@ -58,8 +64,9 @@ function autorespuesta(reg) {
     subject: 'Recibimos su solicitud — RegulaTec by W-IT',
     body: {
       contentType: 'Text',
-      content: `Hola ${reg.contacto}:\n\nRecibimos su solicitud de diagnóstico para ${reg.organizacion}. ` +
-        'Un especialista de RegulaTec se comunicará con usted dentro de 24–48 horas hábiles.\n\nRegulaTec by W-IT'
+      // Sin compromiso de plazo de respuesta hasta validar el SLA comercial (Brief Maestro §8).
+      content: `Hola ${reg.contacto}:\n\nRecibimos tu solicitud para ${reg.organizacion}. ` +
+        'Revisaremos el contexto para conversar sobre la configuración adecuada.\n\nRegulaTec by W-IT'
     },
     toRecipients: [{ emailAddress: { address: reg.email, name: reg.contacto } }]
   };

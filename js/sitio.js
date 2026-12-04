@@ -53,8 +53,6 @@
     });
   });
 
-  // En páginas internas el enlace de la demo lleva a la home, donde se abre el popup.
-  if (!document.getElementById('demoModal')) {
-    nav.querySelectorAll('[data-demo-open]').forEach(function (a) { a.setAttribute('href', '/#demo'); });
-  }
+  // Sin modal de demo en la página, "Explorar la plataforma" lleva a la landing /demo (indexable),
+  // desde donde se abre la aplicación de demo (noindex).
 })();

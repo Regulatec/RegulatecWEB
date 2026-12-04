@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es-CL" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Trust Center básico (Brief Maestro §9 y §16). REGLA CRÍTICA: Marketing no inventa datos técnicos.
+       Solo se afirma: RegulaTec es una web app propia multi-cliente; la demo pública usa solo datos ficticios.
+       Todo punto obligatorio de §9 queda "En validación" con su PENDIENTE para Sebastián/W-IT.
+       Microsoft (§9): no afirmar que RegulaTec corre sobre productos Microsoft; credenciales de W-IT solo si están vigentes y bien atribuidas. -->
+  <title>Confianza y seguridad | RegulaTec by W-IT</title>
+  <meta name="description" content="Centro de confianza de RegulaTec by W-IT: cómo respondemos a TI, seguridad y procurement sobre la plataforma Compliance 360°." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.regulatec.cl/confianza" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RegulaTec by W-IT" />
+  <meta property="og:title" content="Confianza y seguridad | RegulaTec by W-IT" />
+  <meta property="og:description" content="Centro de confianza de RegulaTec by W-IT: cómo respondemos a TI, seguridad y procurement sobre la plataforma Compliance 360°." />
+  <meta property="og:url" content="https://www.regulatec.cl/confianza" />
+  <meta property="og:locale" content="es_CL" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.regulatec.cl/"},
+    {"@type":"ListItem","position":2,"name":"Confianza","item":"https://www.regulatec.cl/confianza"}]}
+  </script>
+  <script src="/js/medicion.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/paginas.css" />
+  <link rel="stylesheet" href="/css/sitio.css" />
+  <style>
+    /* Tabla de confianza: en mobile cada fila se apila (sin scroll horizontal) */
+    @media (max-width:640px) {
+      .table.apilar thead { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+      .table.apilar tr { display:block; border-bottom:1px solid var(--line); padding:10px 0; }
+      .table.apilar td { display:block; border:0; padding:4px 0; }
+      .table.apilar td::before { content:attr(data-label); display:block; font-size:.62rem; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); margin-bottom:2px; }
+    }
+  </style>
+</head>
+<body data-page="confianza">
+<nav class="rt-nav" aria-label="Menú principal">
+  <a href="/" class="nav-brand">
+    <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" width="140" height="46" />
+    <span class="nav-tagline">Plataforma Compliance 360°</span>
+  </a>
+  <ul class="rt-menu">
+    <li>
+      <button type="button" aria-expanded="false" aria-haspopup="true">Plataforma<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
+      <ul class="rt-sub">
+        <li><a href="/plataforma-compliance-360">Compliance 360°<small>Qué es, capacidades y cómo opera</small></a></li>
+        <li><a href="/demo">Demo interactiva<small>Explora una empresa ficticia, sin registro</small></a></li>
+        <li><a href="/confianza">Confianza y seguridad<small>Información para TI y procurement</small></a></li>
+      </ul>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-haspopup="true">Soluciones<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
+      <ul class="rt-sub">
+        <li class="rt-sub-label">Frentes disponibles</li>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos<small>Ley 20.393 · delitos económicos</small></a></li>
+        <li><a href="/ley-21719-chile.html">Protección de datos personales<small>Ley 21.719</small></a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias<small>Flujo por etapas, plazos e identidad reservada</small></a></li>
+        <li><hr /></li>
+        <li class="rt-sub-label">Servicios continuos</li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
+      </ul>
+    </li>
+    <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+    <li><a href="/recursos">Recursos</a></li>
+    <li><a href="/empresa">Empresa</a></li>
+    <li class="rt-menu-cta is-ghost"><a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu_movil">Explorar la plataforma</a></li>
+    <li class="rt-menu-cta"><a href="/cotizar" data-track="quote_click" data-ubicacion="menu_movil">Cotizar mi solución</a></li>
+  </ul>
+  <div class="rt-actions">
+    <a href="/demo" class="rt-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu">Explorar la plataforma</a>
+    <a href="/cotizar" class="rt-cta" data-track="quote_click" data-ubicacion="menu">Cotizar mi solución<svg viewBox="0 0 14 14" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
+  </div>
+  <button type="button" class="rt-burger" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
+</nav>
+
+<main>
+  <header class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a> · <span aria-current="page">Confianza</span></nav>
+      <span class="eyebrow">Confianza y seguridad</span>
+      <h1>Confianza y seguridad <em>de la Plataforma Compliance 360°</em></h1>
+      <p class="lead" style="margin-top:20px">Este centro de confianza reúne lo que TI, seguridad y procurement necesitan saber sobre la plataforma Compliance 360°. Publicamos cada punto solo cuando el equipo técnico de W-IT lo ha validado; mientras tanto, lo indicamos como información en validación.</p>
+      <div class="actions" style="margin-top:28px">
+        <a href="/cotizar?origen=confianza" class="btn btn-primary" data-track="quote_click" data-ubicacion="confianza_hero">Solicitar documentación de seguridad</a>
+        <a href="/demo" class="btn btn-secondary" data-demo-open data-track="hero_explore_platform" data-ubicacion="confianza_hero">Explorar la plataforma</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Lo que sí se puede afirmar -->
+  <section>
+    <div class="container">
+      <div class="split top">
+        <div class="reveal">
+          <span class="tag">Lo que podemos afirmar hoy</span>
+          <h2>Qué es la plataforma <em>desde el punto de vista técnico</em></h2>
+          <p class="lead">Preferimos publicar menos y que cada dato sea correcto. Estos puntos están confirmados.</p>
+        </div>
+        <div class="reveal">
+          <ul class="checklist">
+            <li>RegulaTec es una aplicación web propia y multi-cliente, desarrollada por W-IT.</li>
+            <li>La demo pública usa solo datos ficticios: una empresa, personas y casos inventados. No ingreses información real en ella.</li>
+            <li>La información técnica de esta página se publica solo después de su validación por el equipo técnico de W-IT.</li>
+            <li>Las credenciales de W-IT no se extrapolan automáticamente a RegulaTec: cada una se informará con su alcance exacto.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Puntos obligatorios §9 -->
+  <section class="band">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Seguridad, datos y operación</span>
+        <h2>Lo que vas a encontrar aquí</h2>
+        <p class="lead">Estos son los temas que este centro de confianza responde. Mientras un punto está en validación, puedes solicitar la documentación correspondiente al equipo comercial.</p>
+      </div>
+      <div class="reveal">
+        <table class="table apilar">
+          <caption class="sr-only">Temas del centro de confianza y estado de su información</caption>
+          <thead><tr><th scope="col">Tema</th><th scope="col">Qué responderemos</th><th scope="col">Estado</th></tr></thead>
+          <tbody>
+            <!-- PENDIENTE Sebastián/W-IT: proveedor de hosting/infraestructura y región de alojamiento (§9, §16 Arquitectura de hosting). [placeholder] -->
+            <tr><td data-label="Tema">Hosting y región</td><td data-label="Qué responderemos">Proveedor de infraestructura y región donde se aloja la plataforma.</td><td data-label="Estado"><span class="status service">En validación</span><br /><span class="small">Información en validación por el equipo técnico de W-IT</span></td></tr>
+            <!-- PENDIENTE Sebastián/W-IT: residencia de datos y transferencias internacionales, si aplican (§9). [placeholder] -->
+            <tr><td data-label="Tema">Residencia de datos y transferencias</td><td data-label="Qué responderemos">Dónde residen los datos y si existen transferencias fuera del país.</td><td data-label="Estado"><span class="status service">En validación</span><br /><span class="small">Información en validación por el equipo técnico de W-IT</span></td></tr>
+            <!-- PENDIENTE Sebastián/W-IT: modelo de tenancy y segregación lógica entre clientes (§9, §16). [placeholder] -->
+            <tr><td data-label="Tema">Segregación entre clientes</td><td data-label="Qué responderemos">Cómo se separa la información de cada organización dentro de la plataforma multi-cliente.</td><td data-label="Estado"><span class="status service">En validación</span><br /><span class="small">Información en validación por el equipo técnico de W-IT</span></td></tr>
+            <!-- PENDIENTE Sebastián/W-IT: cifrado en tránsito y en reposo (protocolos/algoritmos) (§9, §16 Seguridad). [placeholder] -->
+            <tr><td data-label="Tema">Cifrado</td><td data-label="Qué responderemos">Cifrado de la información en tránsito y en reposo.</td><td data-label="Estado"><span class="status service">En validación</span><br /><span class="small">Información en validación por el equipo técnico de W-IT</span></td></tr>
+            <!-- PENDIENTE Sebastián/W-IT: MFA/SSO y gestión de identidades, si existen (§9). [placeholder] -->
+            <tr><td data-label="Tema">Autenticación e identidades</td><td data-label="Qué responderemos">Opciones de autenticación multifactor, inicio de sesión único y gestión de usuarios.</td><td data-label="Estado"><span class="status service">En validación</span><br /><span class="small">Información en validación por el equipo técnico de W-IT</span></td></tr>
+            <!-- PENDIENTE Sebastián/W-IT: registro y control de accesos administrativos, logs y procedimiento (§9, §16 Accesos administrativos). [placeholder] -->
+            <tr><td data-label="Tema">Accesos administrativos</td><td data-label="Qué responderemos">Quién administra la plataforma, cómo se registran y controlan esos accesos.</td><td data-label="Estado"><span class="status service">En validación</span><br /><span class="small">Información en validación por el equipo técnico de W-IT</span></td></tr>
+            <!-- PENDIENTE Sebastián/W-IT: quién puede acceder a denuncias de clientes y bajo qué procedimiento (§9, §16). [placeholder] -->
+            <tr><td data-label="Tema">Acceso a denuncias</td><td data-label="Qué responderemos">Quién puede acceder a las denuncias de cada organización y bajo qué procedimiento.</td><td data-label="Estado"><span class="status service">En validación</span><br /><span class="small">Información en validación por el equipo técnico de W-IT</span></td></tr>
+            <!-- PENDIENTE Sebastián/W-IT: backups, restauración, continuidad y recuperación ante desastres (§9, §16 Seguridad). [placeholder] -->
+            <tr><td data-label="Tema">Respaldos y continuidad</td><td data-label="Qué responderemos">Respaldos, restauración, continuidad operacional y recuperación ante desastres.</td><td data-label="Estado"><span class="status service">En validación</span><br /><span class="small">Información en validación por el equipo técnico de W-IT</span></td></tr>
+            <!-- PENDIENTE Sebastián/W-IT: proceso de incidentes de seguridad y comunicación a clientes (§9, §16 Seguridad). [placeholder] -->
+            <tr><td data-label="Tema">Incidentes de seguridad</td><td data-label="Qué responderemos">Cómo se gestionan los incidentes de seguridad y cómo se comunican a cada organización.</td><td data-label="Estado"><span class="status service">En validación</span><br /><span class="small">Información en validación por el equipo técnico de W-IT</span></td></tr>
+            <!-- PENDIENTE Sebastián/W-IT: exportación/portabilidad de datos, eliminación y proceso de término del servicio (§9, §16 Datos y término). [placeholder] -->
+            <tr><td data-label="Tema">Exportación y término del servicio</td><td data-label="Qué responderemos">Cómo exportar tu información y qué ocurre con ella al terminar el servicio.</td><td data-label="Estado"><span class="status service">En validación</span><br /><span class="small">Información en validación por el equipo técnico de W-IT</span></td></tr>
+            <!-- PENDIENTE Sebastián/W-IT: DPA/contrato de encargo de tratamiento y lista de subencargados, si corresponde (§9, §16 Datos y término). [placeholder] -->
+            <tr><td data-label="Tema">Encargo de tratamiento y subencargados</td><td data-label="Qué responderemos">Contrato de encargo de tratamiento de datos y subencargados, si corresponde.</td><td data-label="Estado"><span class="status service">En validación</span><br /><span class="small">Información en validación por el equipo técnico de W-IT</span></td></tr>
+            <!-- PENDIENTE Sebastián/W-IT: SLA, canales de soporte y tiempos de respuesta, si se publicarán (§9, §16 SLA). No publicar tiempos hasta validar. [placeholder] -->
+            <tr><td data-label="Tema">Niveles de servicio y soporte</td><td data-label="Qué responderemos">Canales de soporte y niveles de servicio, si aplican.</td><td data-label="Estado"><span class="status service">En validación</span><br /><span class="small">Información en validación por el equipo técnico de W-IT</span></td></tr>
+            <!-- PENDIENTE Sebastián/W-IT: certificaciones de W-IT (p. ej. normas ISO de gestión) y alcance exacto de cada una respecto de RegulaTec; credencial de partner tecnológico solo si está vigente y bien atribuida (§9, §14, §16 Certificaciones y Microsoft). [placeholder] -->
+            <tr><td data-label="Tema">Certificaciones y credenciales de W-IT</td><td data-label="Qué responderemos">Certificaciones y credenciales vigentes de W-IT y el alcance exacto de cada una respecto de RegulaTec.</td><td data-label="Estado"><span class="status service">En validación</span><br /><span class="small">Información en validación por el equipo técnico de W-IT</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note reveal"><strong>Estado “En validación”:</strong> el tema está identificado y su respuesta se encuentra en revisión técnica y legal. La publicaremos aquí una vez validada.</p>
+    </div>
+  </section>
+
+  <!-- Tecnología: credenciales vs arquitectura -->
+  <section>
+    <div class="container narrow">
+      <div class="section-head reveal">
+        <span class="tag">Tecnología</span>
+        <h2>Credenciales de W-IT <em>y arquitectura de RegulaTec</em></h2>
+        <p class="lead">W-IT aporta el desarrollo, la implementación y la tecnología de RegulaTec. Cuando publiquemos credenciales o certificaciones de W-IT, indicaremos su vigencia y a qué alcance aplican, sin presentarlas como certificaciones de la plataforma si no la cubren. La arquitectura de la plataforma se describirá aquí una vez validada.</p>
+      </div>
+      <!-- PENDIENTE Sebastián/W-IT (§16 Microsoft): qué usa RegulaTec realmente. No afirmar que RegulaTec corre sobre productos Microsoft ni impacto de licenciamiento hasta validación de Producto/TI. -->
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta-box reveal">
+        <h2>Solicitar documentación de seguridad</h2>
+        <p class="lead">Solicita la documentación de seguridad y te contactaremos con la información disponible para tu proceso de evaluación.</p>
+        <div class="actions">
+          <a href="/cotizar?origen=confianza" class="btn btn-primary" data-track="quote_click" data-ubicacion="confianza_cta">Solicitar documentación de seguridad</a>
+          <a href="/demo" class="btn btn-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="confianza_cta">Explorar la plataforma</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rt-footer">
+  <div class="rt-footer-grid">
+    <div class="rt-footer-brand">
+      <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" width="92" height="30" loading="lazy" />
+      <p>Plataforma Compliance 360°: controles, responsables, evidencia, planes, alertas y reporting, con implementación legal y tecnológica especializada.</p>
+    </div>
+    <div>
+      <h4>Plataforma</h4>
+      <ul>
+        <li><a href="/plataforma-compliance-360">Compliance 360°</a></li>
+        <li><a href="/demo">Demo interactiva</a></li>
+        <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+        <li><a href="/confianza">Confianza y seguridad</a></li>
+        <li><a href="/cotizar">Cotizar mi solución</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Soluciones</h4>
+      <ul>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos</a></li>
+        <li><a href="/ley-21719-chile.html">Protección de datos personales</a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias</a></li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
+        <li><a href="/recursos">Recursos</a></li>
+        <li><a href="/empresa">Empresa</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto y legal</h4>
+      <ul>
+        <li><a href="mailto:ventas@regulatec.cl">ventas@regulatec.cl</a></li>
+        <li><a href="tel:+56934530393">+56 9 3453 0393</a></li>
+        <li><a href="/politica-privacidad.html">Política de privacidad</a></li>
+        <li><a href="/politica-cookies.html">Política de cookies</a></li>
+        <li><a href="/aviso-legal.html">Aviso legal</a></li>
+        <li><a href="#" data-cookies-config>Gestionar cookies</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="rt-footer-legal">
+    <span>© 2026 RegulaTec by W-IT. RegulaTec by W-IT es una marca operada por W-IT Products SpA.</span>
+    <span>Santiago, Chile</span>
+  </div>
+  <div class="mobile-cta" aria-label="Acciones principales">
+    <a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="barra_movil">Explorar</a>
+    <a href="/cotizar" data-track="quote_click" data-ubicacion="barra_movil">Cotizar mi solución</a>
+  </div>
+</footer>
+
+<!-- Demo en modal (opcional en la página; sin él, "Explorar" lleva a /demo) -->
+<div class="demo-modal" id="demoModal" role="dialog" aria-modal="true" aria-label="Demo de la plataforma Compliance 360°" hidden>
+  <div class="demo-modal__box">
+    <div class="demo-modal__bar"><span><strong>Vista demo · datos ilustrativos</strong> · empresa y personas ficticias; no ingreses información real</span>
+      <a href="/cotizar?origen=demo" data-track="quote_click" data-ubicacion="demo_modal">Cotizar mi solución →</a>
+      <button type="button" class="demo-modal__close" data-demo-close aria-label="Cerrar demo">&times;</button></div>
+    <iframe title="Demo de la plataforma Compliance 360°" loading="lazy"></iframe>
+  </div>
+</div>
+
+<script src="/js/paginas.js" defer></script>
+<script src="/js/sitio.js" defer></script>
+</body>
+</html>

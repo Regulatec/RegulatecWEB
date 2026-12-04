@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es-CL" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- "Cómo trabajamos" (Brief Maestro §5 y §6 bloque 3/7). Cuatro pasos: entender / configurar / implementar y probar / acompañar.
+       Sin plazos de implementación (§14). Expansión: se mantienen usuarios, responsables, panel, alertas, documentos,
+       capacitación y reporting; NO se afirma reutilización de controles entre normas (§3).
+       Servicios continuos (DPO/CCO as a Service) "sujeto a alcance validado". -->
+  <title>Cómo trabajamos: implementación y operación | RegulaTec by W-IT</title>
+  <meta name="description" content="Entendemos tu organización, configuramos la plataforma, la probamos contigo y te acompañamos en la operación. Equipo legal, de compliance y tecnología." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.regulatec.cl/como-trabajamos" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RegulaTec by W-IT" />
+  <meta property="og:title" content="Cómo trabajamos: implementación y operación | RegulaTec by W-IT" />
+  <meta property="og:description" content="Entendemos tu organización, configuramos la plataforma, la probamos contigo y te acompañamos en la operación. Equipo legal, de compliance y tecnología." />
+  <meta property="og:url" content="https://www.regulatec.cl/como-trabajamos" />
+  <meta property="og:locale" content="es_CL" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.regulatec.cl/"},
+    {"@type":"ListItem","position":2,"name":"Cómo trabajamos","item":"https://www.regulatec.cl/como-trabajamos"}]}
+  </script>
+  <script src="/js/medicion.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/paginas.css" />
+  <link rel="stylesheet" href="/css/sitio.css" />
+  <style>
+    .pasos { list-style:none; }
+    .pasos .cell h4 { font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); margin:18px 0 8px; font-weight:600; }
+    .pasos .cell ul { list-style:none; display:grid; gap:6px; }
+    .pasos .cell li { font-size:.86rem; color:var(--gray); line-height:1.55; padding-left:14px; position:relative; }
+    .pasos .cell li::before { content:'–'; position:absolute; left:0; color:var(--gold); }
+  </style>
+</head>
+<body data-page="como-trabajamos">
+<nav class="rt-nav" aria-label="Menú principal">
+  <a href="/" class="nav-brand">
+    <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" width="140" height="46" />
+    <span class="nav-tagline">Plataforma Compliance 360°</span>
+  </a>
+  <ul class="rt-menu">
+    <li>
+      <button type="button" aria-expanded="false" aria-haspopup="true">Plataforma<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
+      <ul class="rt-sub">
+        <li><a href="/plataforma-compliance-360">Compliance 360°<small>Qué es, capacidades y cómo opera</small></a></li>
+        <li><a href="/demo">Demo interactiva<small>Explora una empresa ficticia, sin registro</small></a></li>
+        <li><a href="/confianza">Confianza y seguridad<small>Información para TI y procurement</small></a></li>
+      </ul>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-haspopup="true">Soluciones<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
+      <ul class="rt-sub">
+        <li class="rt-sub-label">Frentes disponibles</li>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos<small>Ley 20.393 · delitos económicos</small></a></li>
+        <li><a href="/ley-21719-chile.html">Protección de datos personales<small>Ley 21.719</small></a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias<small>Flujo por etapas, plazos e identidad reservada</small></a></li>
+        <li><hr /></li>
+        <li class="rt-sub-label">Servicios continuos</li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
+      </ul>
+    </li>
+    <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+    <li><a href="/recursos">Recursos</a></li>
+    <li><a href="/empresa">Empresa</a></li>
+    <li class="rt-menu-cta is-ghost"><a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu_movil">Explorar la plataforma</a></li>
+    <li class="rt-menu-cta"><a href="/cotizar" data-track="quote_click" data-ubicacion="menu_movil">Cotizar mi solución</a></li>
+  </ul>
+  <div class="rt-actions">
+    <a href="/demo" class="rt-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu">Explorar la plataforma</a>
+    <a href="/cotizar" class="rt-cta" data-track="quote_click" data-ubicacion="menu">Cotizar mi solución<svg viewBox="0 0 14 14" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
+  </div>
+  <button type="button" class="rt-burger" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
+</nav>
+
+<main>
+  <header class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a> · <span aria-current="page">Cómo trabajamos</span></nav>
+      <span class="eyebrow">Implementación y operación</span>
+      <h1>Cómo implementamos <em>y operamos Compliance 360°</em></h1>
+      <p class="lead" style="margin-top:20px">Un equipo legal, de compliance y de tecnología entiende tu organización, configura la plataforma Compliance 360°, la prueba contigo y te acompaña en la operación. El alcance se define contigo y puede crecer.</p>
+      <div class="actions" style="margin-top:28px">
+        <a href="/demo" class="btn btn-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="como-trabajamos_hero">Explorar la plataforma</a>
+        <a href="/cotizar?origen=como-trabajamos" class="btn btn-primary" data-track="quote_click" data-ubicacion="como-trabajamos_hero">Cotizar mi solución</a>
+      </div>
+      <p class="microcopy">No necesitas tener el alcance definido. Te ayudamos a identificar la configuración adecuada para tu organización.</p>
+    </div>
+  </header>
+
+  <!-- Equipo -->
+  <section>
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Un solo equipo</span>
+        <h2>Equipo: <em>legal, compliance y tecnología</em></h2>
+        <p class="lead">Ni software solo, ni consultoría sola. La plataforma ordena el cumplimiento; el equipo se asegura de que refleje tus obligaciones reales y de que tu organización la use.</p>
+      </div>
+      <div class="grid-3 reveal">
+        <div class="cell"><h3>Legal</h3><p>Revisa el criterio jurídico: qué obligaciones aplican, cómo se traducen en procedimientos y qué debe quedar documentado.</p></div>
+        <div class="cell"><h3>Compliance</h3><p>Traduce obligaciones en riesgos, controles, responsables, pruebas de efectividad y planes de mantención.</p></div>
+        <div class="cell"><h3>Tecnología</h3><p>Configura la plataforma, los perfiles por rol, las alertas y los reportes, y acompaña la adopción por parte de los usuarios.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 pasos -->
+  <section class="band">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Cuatro pasos</span>
+        <h2>Cuatro etapas: <em>entender, configurar, implementar y probar, acompañar</em></h2>
+        <p class="lead">Cada paso tiene un resultado concreto. La duración depende del alcance, por eso la acordamos en la propuesta y no publicamos plazos estándar.</p>
+      </div>
+      <ol class="grid-4 pasos reveal">
+        <li class="cell">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>Entender</h3>
+          <p>Conversamos sobre tus frentes regulatorios, tu estructura y lo que ya tienes: políticas, matrices, procedimientos y responsables.</p>
+          <h4>Resultado</h4>
+          <ul><li>Alcance inicial acordado</li><li>Frentes y roles priorizados</li></ul>
+        </li>
+        <li class="cell">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>Configurar</h3>
+          <p>Llevamos tus obligaciones a la plataforma: riesgos, controles, responsables, frecuencias, documentos y perfiles por rol.</p>
+          <h4>Resultado</h4>
+          <ul><li>Plataforma configurada para tu organización</li><li>Usuarios y responsables definidos</li></ul>
+        </li>
+        <li class="cell">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>Implementar y probar</h3>
+          <p>Probamos con tu equipo los flujos reales: un control con su prueba de efectividad, una alerta, una denuncia, un reporte.</p>
+          <h4>Resultado</h4>
+          <ul><li>Flujos validados con usuarios</li><li>Equipo capacitado en su rol</li></ul>
+        </li>
+        <li class="cell">
+          <span class="num" aria-hidden="true">04</span>
+          <h3>Acompañar</h3>
+          <p>Seguimos contigo en la operación: ajustes, nuevos frentes y, si lo necesitas, servicios continuos de DPO o CCO.</p>
+          <h4>Resultado</h4>
+          <ul><li>Cumplimiento operando con evidencia</li><li>Reporting para gerencia y directorio</li></ul>
+        </li>
+      </ol>
+      <!-- PENDIENTE Sebastián/W-IT: si se modelan rangos de duración por alcance (§14 "Implementación en X semanas/meses: NO PUBLICAR"), validar antes de agregarlos. -->
+    </div>
+  </section>
+
+  <!-- Alcance que crece -->
+  <section>
+    <div class="container">
+      <div class="split top">
+        <div class="reveal">
+          <span class="tag">Empieza con el alcance que necesitas</span>
+          <h2>Una misma plataforma. <em>Distintos frentes de cumplimiento.</em></h2>
+          <p class="lead">Puedes comenzar por el Modelo de Prevención de Delitos, protección de datos u otro frente disponible y ampliar después dentro de la misma plataforma. Cada frente nuevo se configura con sus propias obligaciones, riesgos y controles.</p>
+          <p class="note"><strong>360° es el ciclo completo, no la cantidad de normas:</strong> obligación, riesgo, control, responsable, prueba, evidencia, plan, alerta, reporte y directorio.</p>
+        </div>
+        <div class="reveal">
+          <h3>Qué se mantiene al ampliar</h3>
+          <ul class="checklist" style="margin-top:14px">
+            <li>Usuarios y responsables</li>
+            <li>Panel ejecutivo</li>
+            <li>Alertas</li>
+            <li>Gestión documental</li>
+            <li>Capacitación</li>
+            <li>Reporting</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Qué define el alcance -->
+  <section class="band">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Cotización</span>
+        <h2>Variables que definen el alcance</h2>
+        <p class="lead">No publicamos precios todavía. La propuesta se arma con estas variables, que revisamos contigo.</p>
+      </div>
+      <div class="grid-4 reveal">
+        <div class="cell"><h3>Frentes</h3><p>MPD, protección de datos, canal de denuncias u otro frente disponible.</p></div>
+        <div class="cell"><h3>Organización</h3><p>Tamaño aproximado, unidades, procesos y responsables involucrados.</p></div>
+        <div class="cell"><h3>Punto de partida</h3><p>Matrices, políticas y procedimientos que ya existen y cuánto hay que construir.</p></div>
+        <div class="cell"><h3>Acompañamiento</h3><p>Implementación y, si corresponde, operación continua con servicios especializados.</p></div>
+      </div>
+      <!-- PENDIENTE Sebastián/W-IT (§16 Modelo comercial): setup/implementación, suscripción, soporte/mantención, personalizaciones, DPO/CCO. No publicar pricing hasta cerrar economics. -->
+    </div>
+  </section>
+
+  <!-- Servicios continuos -->
+  <section>
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Servicios continuos</span>
+        <h2>Servicios continuos: <em>DPO y CCO as a Service</em></h2>
+        <p class="lead">Servicios de acompañamiento continuo, sujetos a un alcance validado en cada caso.</p>
+      </div>
+      <div class="grid-2 reveal">
+        <a class="cell" href="/dpo-as-a-service-chile" style="text-decoration:none">
+          <span class="status service">Sujeto a alcance validado</span>
+          <h3 style="margin-top:14px">DPO as a Service</h3>
+          <p>Acompañamiento en la gestión de protección de datos personales, apoyado en la plataforma.</p>
+        </a>
+        <a class="cell" href="/cco-as-a-service-chile" style="text-decoration:none">
+          <span class="status service">Sujeto a alcance validado</span>
+          <h3 style="margin-top:14px">CCO as a Service</h3>
+          <p>Acompañamiento continuo del programa de cumplimiento, apoyado en la plataforma.</p>
+        </a>
+      </div>
+      <!-- PENDIENTE Sebastián/W-IT (§16 Operación continua): qué incluye exactamente cada servicio y qué es adicional. -->
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta-box reveal">
+        <h2>No basta con cumplir. <em>Hay que poder demostrarlo.</em></h2>
+        <p class="lead">Explora la plataforma con datos ilustrativos o cuéntanos qué necesitas gestionar.</p>
+        <div class="actions">
+          <a href="/demo" class="btn btn-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="como-trabajamos_cta">Explorar la plataforma</a>
+          <a href="/cotizar?origen=como-trabajamos" class="btn btn-primary" data-track="quote_click" data-ubicacion="como-trabajamos_cta">Cotizar mi solución</a>
+        </div>
+        <p class="microcopy" style="margin:16px auto 0">No necesitas tener el alcance definido. Te ayudamos a identificar la configuración adecuada para tu organización.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rt-footer">
+  <div class="rt-footer-grid">
+    <div class="rt-footer-brand">
+      <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" width="92" height="30" loading="lazy" />
+      <p>Plataforma Compliance 360°: controles, responsables, evidencia, planes, alertas y reporting, con implementación legal y tecnológica especializada.</p>
+    </div>
+    <div>
+      <h4>Plataforma</h4>
+      <ul>
+        <li><a href="/plataforma-compliance-360">Compliance 360°</a></li>
+        <li><a href="/demo">Demo interactiva</a></li>
+        <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+        <li><a href="/confianza">Confianza y seguridad</a></li>
+        <li><a href="/cotizar">Cotizar mi solución</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Soluciones</h4>
+      <ul>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos</a></li>
+        <li><a href="/ley-21719-chile.html">Protección de datos personales</a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias</a></li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
+        <li><a href="/recursos">Recursos</a></li>
+        <li><a href="/empresa">Empresa</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto y legal</h4>
+      <ul>
+        <li><a href="mailto:ventas@regulatec.cl">ventas@regulatec.cl</a></li>
+        <li><a href="tel:+56934530393">+56 9 3453 0393</a></li>
+        <li><a href="/politica-privacidad.html">Política de privacidad</a></li>
+        <li><a href="/politica-cookies.html">Política de cookies</a></li>
+        <li><a href="/aviso-legal.html">Aviso legal</a></li>
+        <li><a href="#" data-cookies-config>Gestionar cookies</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="rt-footer-legal">
+    <span>© 2026 RegulaTec by W-IT. RegulaTec by W-IT es una marca operada por W-IT Products SpA.</span>
+    <span>Santiago, Chile</span>
+  </div>
+  <div class="mobile-cta" aria-label="Acciones principales">
+    <a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="barra_movil">Explorar</a>
+    <a href="/cotizar" data-track="quote_click" data-ubicacion="barra_movil">Cotizar mi solución</a>
+  </div>
+</footer>
+
+<!-- Demo en modal (opcional en la página; sin él, "Explorar" lleva a /demo) -->
+<div class="demo-modal" id="demoModal" role="dialog" aria-modal="true" aria-label="Demo de la plataforma Compliance 360°" hidden>
+  <div class="demo-modal__box">
+    <div class="demo-modal__bar"><span><strong>Vista demo · datos ilustrativos</strong> · empresa y personas ficticias; no ingreses información real</span>
+      <a href="/cotizar?origen=demo" data-track="quote_click" data-ubicacion="demo_modal">Cotizar mi solución →</a>
+      <button type="button" class="demo-modal__close" data-demo-close aria-label="Cerrar demo">&times;</button></div>
+    <iframe title="Demo de la plataforma Compliance 360°" loading="lazy"></iframe>
+  </div>
+</div>
+
+<script src="/js/paginas.js" defer></script>
+<script src="/js/sitio.js" defer></script>
+</body>
+</html>

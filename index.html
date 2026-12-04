@@ -1,894 +1,502 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-CL" class="no-js">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- PENDIENTE aprobación de copy (Celeste) y Dirección Legal: title y description del reposicionamiento
-       "gestión de riesgos legales y regulatorios". Reemplazan los aprobados para "Cumplimiento operativo de la Ley 21.719". -->
-  <title>RegulaTec by W-IT — Gestión de riesgos legales y regulatorios</title>
-  <meta name="description" content="Convertimos obligaciones legales y regulatorias en controles, responsables, evidencia y reporting verificable. Protección de datos, prevención de delitos, LA/FT y compliance. Diagnóstico sin costo para organizaciones calificadas." />
+  <!-- Home product-led (Brief Maestro v1.0, 03.12.2026, §6). Principio: 1 scroll para entender, 1 clic para explorar,
+       3 minutos para imaginarlo funcionando. Cada sección demuestra: qué hace la plataforma, cómo opera, por qué
+       RegulaTec by W-IT la implementa mejor que software solo o consultoría sola, o el siguiente paso comercial.
+       Datos de interfaz: empresa ficticia de la demo (Cordillera Logística Demo S.A.), siempre rotulados. -->
+  <title>RegulaTec by W-IT — Plataforma Compliance 360°</title>
+  <meta name="description" content="Tu cumplimiento, operando en un solo sistema: controles, responsables, evidencia, planes, alertas y reporting para distintos frentes regulatorios, con implementación especializada." />
   <meta name="author" content="RegulaTec by W-IT" />
   <meta name="robots" content="index, follow" />
-  <meta name="geo.region" content="CL" />
-  <meta name="geo.placename" content="Chile" />
   <link rel="canonical" href="https://www.regulatec.cl/" />
-
-  <!-- Open Graph / LinkedIn -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.regulatec.cl/" />
   <meta property="og:site_name" content="RegulaTec by W-IT" />
-  <meta property="og:title" content="RegulaTec by W-IT — Gestión de riesgos legales y regulatorios" />
-  <meta property="og:description" content="Convertimos obligaciones legales y regulatorias en controles, responsables, evidencia y reporting verificable." />
+  <meta property="og:title" content="RegulaTec by W-IT — Plataforma Compliance 360°" />
+  <meta property="og:description" content="Tu cumplimiento, operando en un solo sistema. Explora la plataforma con datos ilustrativos." />
   <meta property="og:image" content="https://www.regulatec.cl/og-image.jpg" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="RegulaTec by W-IT — Gestión de riesgos legales y regulatorios" />
   <meta property="og:locale" content="es_CL" />
-
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="RegulaTec by W-IT — Gestión de riesgos legales y regulatorios" />
-  <meta name="twitter:description" content="Convertimos obligaciones legales y regulatorias en controles, responsables, evidencia y reporting verificable." />
-  <meta name="twitter:image" content="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" />
-
-  <!-- JSON-LD: sin personas identificables (nota técnica §7) ni FAQPage con textos jurídicos pendientes. -->
+  <meta name="twitter:title" content="RegulaTec by W-IT — Plataforma Compliance 360°" />
+  <meta name="twitter:description" content="Tu cumplimiento, operando en un solo sistema." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "ProfessionalService",
+        "@type": "Organization",
         "@id": "https://www.regulatec.cl/#org",
         "name": "RegulaTec by W-IT",
         "legalName": "W-IT Products SpA",
-        "description": "RegulaTec by W-IT identifica obligaciones legales y regulatorias, evalúa su riesgo, implementa controles y centraliza la evidencia para que el cumplimiento funcione dentro de la operación.",
         "url": "https://www.regulatec.cl/",
         "telephone": "+56934530393",
         "email": "ventas@regulatec.cl",
         "address": {"@type": "PostalAddress", "addressCountry": "CL", "addressLocality": "Santiago"},
-        "knowsAbout": ["Gestión de riesgos legales y regulatorios", "Compliance", "GRC", "Ley 21.719", "Protección de datos personales", "Ley 20.393", "Modelo de Prevención de Delitos", "Prevención de lavado de activos y financiamiento del terrorismo", "ISO 37001", "ISO 37301"],
         "sameAs": ["https://linkedin.com/company/regulatec"]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://www.regulatec.cl/#compliance360",
+        "name": "Plataforma Compliance 360°",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "description": "Plataforma para gestionar controles, responsables, evidencia, planes de mantención, alertas y reporting de cumplimiento: Modelo de Prevención de Delitos (Ley 20.393), protección de datos personales (Ley 21.719) y canal de denuncias.",
+        "publisher": {"@id": "https://www.regulatec.cl/#org"},
+        "url": "https://www.regulatec.cl/plataforma-compliance-360"
       }
     ]
   }
   </script>
-
-  <!-- Medición: ninguna etiqueta no esencial se carga antes del consentimiento (nota técnica §4.6). -->
   <script src="/js/medicion.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/paginas.css" />
   <link rel="stylesheet" href="/css/sitio.css" />
   <style>
-    *, *::before, *::after { box-sizing:border-box; margin:0; padding:0; }
-    :root {
-      --navy:#0b1629; --navy2:#112040; --navy3:#0e1c36; --gold:#b89a5a; --gold2:#d4b97a;
-      --cream:#f5f1ea; --white:#ffffff; --gray:#8a9ab5; --border:rgba(184,154,90,0.25);
-      --line:rgba(255,255,255,.07);
-      --ff-head:'Cormorant Garamond',Georgia,serif; --ff-body:'DM Sans',sans-serif;
-      --ease:cubic-bezier(0.16,1,0.3,1);
-    }
-    html { scroll-behavior:smooth; scroll-padding-top:84px; }
-    body { font-family:var(--ff-body); background:var(--navy); color:var(--cream); overflow-x:hidden; }
-    img { max-width:100%; }
-    .container { max-width:1160px; margin:0 auto; padding:0 32px; }
-    .tag { display:inline-block; font-size:.68rem; font-weight:500; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); border:1px solid var(--border); padding:5px 14px; border-radius:2px; margin-bottom:20px; }
-    .section-title { font-family:var(--ff-head); font-size:clamp(2rem,4vw,3.1rem); font-weight:600; line-height:1.1; color:var(--white); margin-bottom:16px; }
-    .section-title em { font-style:italic; color:var(--gold2); }
-    .section-sub { font-size:1rem; line-height:1.75; color:var(--gray); }
-    .section-head { max-width:720px; }
-    .section-head.center { text-align:center; margin:0 auto; }
-    .divider { width:48px; height:1px; background:var(--gold); margin:20px 0; opacity:.7; }
-    .reveal { opacity:0; transform:translateY(24px); transition:opacity .6s var(--ease),transform .6s var(--ease); }
-    .reveal.visible { opacity:1; transform:none; }
-    @media (prefers-reduced-motion:reduce) { .reveal { opacity:1; transform:none; transition:none; } html { scroll-behavior:auto; } }
-    section { padding:96px 0; }
-    .band { background:rgba(255,255,255,.015); border-top:1px solid rgba(255,255,255,.05); border-bottom:1px solid rgba(255,255,255,.05); }
-    .check { width:14px; height:14px; stroke:var(--gold); fill:none; stroke-width:2.5; flex-shrink:0; margin-top:3px; }
-
-    /* MENÚ: sticky bajo la barra de estado */
-    nav.rt-nav { position:sticky; top:0; }
-
-    /* BARRA DE ESTADO REGULATORIO — neutral, informativa (sin contador ni urgencia) */
-    .top-bar { background:#0e1c36; color:var(--cream); border-bottom:1px solid var(--border); padding:9px 32px; font-size:.76rem; line-height:1.5; display:flex; align-items:center; justify-content:center; gap:14px; flex-wrap:wrap; text-align:center; }
-    .top-bar b { font-weight:600; letter-spacing:.12em; text-transform:uppercase; font-size:.62rem; color:var(--gold2); border:1px solid var(--border); padding:2px 8px; border-radius:2px; white-space:nowrap; }
-    .top-bar a { color:var(--gold2); white-space:nowrap; text-underline-offset:3px; }
-
-    /* BOTONES */
-    .btn-primary { display:inline-flex; align-items:center; gap:8px; background:var(--gold); color:var(--navy); font-family:var(--ff-body); font-size:.8rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase; padding:13px 24px; border-radius:2px; text-decoration:none; border:none; cursor:pointer; transition:background .2s,transform .2s; }
-    .btn-primary:hover { background:var(--gold2); transform:translateY(-1px); }
-    .btn-primary svg { width:13px; height:13px; stroke:currentColor; fill:none; stroke-width:2; }
-    .btn-secondary { display:inline-flex; align-items:center; gap:8px; background:transparent; color:var(--cream); font-family:var(--ff-body); font-size:.8rem; letter-spacing:.1em; text-transform:uppercase; padding:13px 24px; border-radius:2px; border:1px solid rgba(255,255,255,.18); text-decoration:none; cursor:pointer; transition:border-color .2s,color .2s; }
-    .btn-secondary:hover { border-color:var(--gold); color:var(--gold); }
-    .link-arrow { display:inline-flex; align-items:center; gap:7px; color:var(--gold); font-size:.74rem; font-weight:500; letter-spacing:.08em; text-transform:uppercase; text-decoration:none; border-bottom:1px solid transparent; transition:border-color .2s; }
-    .link-arrow:hover { border-color:var(--gold); }
-    .link-arrow svg { width:11px; height:11px; stroke:currentColor; fill:none; stroke-width:2; }
-
-    /* HERO */
-    #hero { padding:72px 0 88px; position:relative; overflow:hidden; }
-    .hero-bg { position:absolute; inset:0; background:radial-gradient(ellipse 80% 60% at 70% 40%,rgba(184,154,90,.09) 0%,transparent 60%), linear-gradient(135deg,#0b1629 0%,#0e1e38 50%,#0b1629 100%); }
-    .hero-grid { position:absolute; inset:0; background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px); background-size:80px 80px; mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,black 30%,transparent 100%); -webkit-mask-image:radial-gradient(ellipse 80% 80% at 50% 50%,black 30%,transparent 100%); }
-    .hero-layout { position:relative; z-index:1; display:grid; grid-template-columns:1fr 410px; gap:64px; align-items:center; }
-    .hero-eyebrow { display:block; font-size:.72rem; font-weight:500; letter-spacing:.22em; text-transform:uppercase; color:var(--gold); margin-bottom:16px; }
-    .hero-title { font-family:var(--ff-head); font-size:clamp(2.5rem,4.8vw,4.2rem); font-weight:600; line-height:1.05; color:var(--white); }
-    .hero-title em { font-style:italic; color:var(--gold2); }
-    .hero-sub { font-size:1.02rem; color:var(--gray); line-height:1.8; margin-top:20px; max-width:560px; }
-    .hero-proof { font-size:.8rem; color:var(--cream); line-height:1.7; margin-top:18px; letter-spacing:.02em; }
-    .hero-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
-    .hero-fronts { display:flex; flex-wrap:wrap; gap:8px; margin-top:32px; padding-top:24px; border-top:1px solid var(--line); }
-    .hero-fronts span:first-child { width:100%; font-size:.62rem; letter-spacing:.16em; text-transform:uppercase; color:var(--gray); margin-bottom:4px; }
-    .chip { font-size:.72rem; color:var(--cream); border:1px solid rgba(255,255,255,.12); padding:5px 12px; border-radius:50px; letter-spacing:.03em; text-decoration:none; transition:border-color .2s,color .2s; }
-    a.chip:hover { border-color:var(--gold); color:var(--gold2); }
-
-    /* FORMULARIO */
-    .hero-form-card { background:var(--navy2); border:1px solid var(--border); padding:30px 26px; position:relative; }
-    .hero-form-card::before { content:''; position:absolute; top:0; left:0; right:0; height:2px; background:linear-gradient(90deg,var(--gold),var(--gold2)); }
-    .form-heading { font-family:var(--ff-head); font-size:1.4rem; font-weight:600; color:var(--white); margin-bottom:4px; }
-    .form-sub { font-size:.8rem; color:var(--gray); margin-bottom:16px; line-height:1.55; }
-    .form-promises { display:flex; flex-direction:column; gap:6px; margin-bottom:18px; padding:12px 14px; background:rgba(184,154,90,.06); border:1px solid rgba(184,154,90,.15); }
-    .form-promise { display:flex; align-items:center; gap:8px; font-size:.77rem; color:var(--cream); }
-    .form-promise svg { width:12px; height:12px; stroke:var(--gold); fill:none; stroke-width:2.5; flex-shrink:0; }
-    .form-group { margin-bottom:11px; }
-    .form-group label { display:block; font-size:.68rem; font-weight:500; letter-spacing:.1em; text-transform:uppercase; color:var(--gray); margin-bottom:5px; }
-    .form-group label small { text-transform:none; letter-spacing:0; color:rgba(138,154,181,.6); font-size:.68rem; }
-    .form-group input, .form-group select { width:100%; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.12); color:var(--cream); font-family:var(--ff-body); font-size:.88rem; padding:10px 13px; border-radius:2px; outline:none; transition:border-color .2s,background .2s; }
-    .form-group select option { background:var(--navy2); color:var(--cream); }
-    .form-group input::placeholder { color:rgba(138,154,181,.55); }
-    .form-group input:focus, .form-group select:focus { border-color:var(--gold); background:rgba(184,154,90,.05); }
-    .consent-row { display:flex; align-items:flex-start; gap:8px; margin:6px 0; }
-    .consent-row input { margin-top:3px; accent-color:var(--gold); flex-shrink:0; }
-    .consent-row label { font-size:.74rem; color:var(--gray); line-height:1.5; cursor:pointer; }
-    .consent-row a { color:var(--gold); }
-    .btn-form { width:100%; display:flex; align-items:center; justify-content:center; gap:8px; background:var(--gold); color:var(--navy); font-family:var(--ff-body); font-size:.8rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase; padding:13px 18px; border-radius:2px; border:none; cursor:pointer; transition:background .2s; margin-top:10px; }
-    .btn-form:hover { background:var(--gold2); }
-    .btn-form:disabled { opacity:.6; cursor:not-allowed; }
-    .btn-form svg { width:15px; height:15px; stroke:currentColor; fill:none; stroke-width:2; }
-    .form-error { display:none; color:#f08a80; font-size:.8rem; margin-top:12px; text-align:center; line-height:1.5; }
-    .form-error a, .form-error button { color:var(--gold2); }
-    .form-privacy { font-size:.68rem; color:rgba(138,154,181,.7); text-align:center; margin-top:10px; }
-    .form-secondary { display:flex; align-items:center; justify-content:center; gap:10px; flex-wrap:wrap; margin-top:12px; padding-top:12px; border-top:1px solid rgba(255,255,255,.06); }
-    .form-secondary a { font-size:.74rem; color:var(--gold); text-decoration:none; }
-    .form-secondary span { font-size:.68rem; color:rgba(138,154,181,.4); }
-
-    /* CADENA DE POSICIONAMIENTO */
-    #enfoque { padding:80px 0; }
-    .chain { display:grid; grid-template-columns:repeat(5,1fr); gap:1px; background:var(--line); border:1px solid var(--line); margin-top:48px; counter-reset:paso; }
-    .chain-step { background:var(--navy); padding:28px 22px 30px; position:relative; }
-    .chain-step::after { content:'→'; position:absolute; right:-9px; top:30px; z-index:1; width:18px; height:18px; display:grid; place-items:center; font-size:.7rem; color:var(--navy); background:var(--gold); border-radius:50%; }
-    .chain-step:last-child::after { display:none; }
-    .chain-name { font-size:.72rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--gold2); margin-bottom:12px; }
-    .chain-text { font-size:.84rem; line-height:1.65; color:var(--gray); }
-    .chain-quote { margin-top:40px; text-align:center; font-family:var(--ff-head); font-size:clamp(1.3rem,2.6vw,1.9rem); color:var(--white); line-height:1.3; }
-    .chain-quote em { color:var(--gold2); }
-
-    /* SITUACIONES */
-    .situ-layout { display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:start; margin-top:48px; }
-    .situ-list { display:flex; flex-direction:column; gap:10px; }
-    .situ-item { display:flex; gap:14px; padding:16px 18px; border:1px solid rgba(255,255,255,.07); background:rgba(255,255,255,.02); }
-    .situ-num { font-family:var(--ff-head); font-size:1.15rem; color:var(--gold); opacity:.7; min-width:22px; line-height:1.35; }
-    .situ-text { font-size:.9rem; color:var(--cream); line-height:1.55; }
-    .situ-sub { font-size:.8rem; color:var(--gray); margin-top:4px; line-height:1.6; }
-    .aside-box { border:1px solid var(--border); padding:36px; background:rgba(184,154,90,.04); position:sticky; top:96px; }
-    .aside-box h3 { font-family:var(--ff-head); font-size:1.6rem; font-weight:600; color:var(--white); line-height:1.2; margin-bottom:12px; }
-    .aside-box p { font-size:.88rem; color:var(--gray); line-height:1.75; margin-bottom:18px; }
-    .aside-list { display:flex; flex-direction:column; gap:9px; margin-bottom:26px; }
-    .aside-list div { display:flex; gap:10px; font-size:.86rem; color:var(--cream); line-height:1.5; }
-
-    /* FRENTES REGULATORIOS */
-    .fronts-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line); margin-top:48px; }
-    .front-card { background:var(--navy); padding:34px 28px; display:flex; flex-direction:column; position:relative; transition:background .3s; }
-    .front-card::before { content:''; position:absolute; top:0; left:0; right:0; height:2px; background:var(--gold); transform:scaleX(0); transform-origin:left; transition:transform .35s var(--ease); }
-    .front-card:hover { background:rgba(17,32,64,.9); }
-    .front-card:hover::before { transform:scaleX(1); }
-    .front-norm { font-size:.62rem; font-weight:500; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); margin-bottom:10px; }
-    .front-title { font-family:var(--ff-head); font-size:1.35rem; font-weight:600; color:var(--white); line-height:1.2; margin-bottom:10px; }
-    .front-text { font-size:.84rem; line-height:1.7; color:var(--gray); margin-bottom:16px; }
-    .front-tags { display:flex; flex-wrap:wrap; gap:5px; margin-bottom:20px; }
-    .front-tags span { font-size:.6rem; letter-spacing:.06em; text-transform:uppercase; color:var(--gray); border:1px solid rgba(255,255,255,.1); padding:3px 8px; border-radius:50px; }
-    .front-card .link-arrow { margin-top:auto; align-self:flex-start; }
-    .front-card.is-wide { grid-column:span 3; flex-direction:row; align-items:center; gap:40px; background:rgba(184,154,90,.04); }
-    .front-card.is-wide > div { flex:1; }
-    .front-card.is-wide .front-text { margin-bottom:0; }
-
-    /* PLATAFORMA / QUÉ QUEDA FUNCIONANDO */
-    .plat-layout { display:grid; grid-template-columns:1.05fr .95fr; gap:56px; align-items:start; margin-top:48px; }
-    .modules { display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line); border:1px solid var(--line); }
-    .module { background:var(--navy); padding:22px 20px; }
-    .module-icon { width:32px; height:32px; border:1px solid var(--border); display:flex; align-items:center; justify-content:center; margin-bottom:12px; }
-    .module-icon svg { width:15px; height:15px; stroke:var(--gold); fill:none; stroke-width:1.5; }
-    .module-title { font-size:.86rem; font-weight:500; color:var(--white); margin-bottom:5px; }
-    .module-desc { font-size:.78rem; color:var(--gray); line-height:1.6; }
-    .plat-note { font-size:.84rem; color:var(--gray); line-height:1.75; margin-top:22px; padding-left:16px; border-left:2px solid var(--gold); }
-    .screens { display:flex; flex-direction:column; gap:14px; position:sticky; top:96px; }
-    .screen-box { border:1px solid rgba(255,255,255,.08); background:var(--navy2); overflow:hidden; position:relative; }
-    .screen-box::before { content:''; position:absolute; top:0; left:0; right:0; height:1px; background:linear-gradient(90deg,transparent,var(--gold),transparent); }
-    .screen-label { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; font-size:.62rem; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); padding:9px 14px; border-bottom:1px solid rgba(255,255,255,.06); background:rgba(0,0,0,.2); }
-    .demo-badge { font-size:.6rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--navy); background:var(--gold2); padding:3px 8px; border-radius:2px; white-space:nowrap; }
-    .screen-content { padding:14px; display:grid; grid-template-columns:repeat(3,1fr); gap:7px; }
-    .screen-stat { background:rgba(255,255,255,.04); padding:10px 11px; border-radius:2px; }
-    .screen-stat-val { font-family:var(--ff-head); font-size:1.35rem; font-weight:600; color:var(--white); line-height:1; }
-    .screen-stat-val.green { color:#4ade80; } .screen-stat-val.amber { color:#fbbf24; } .screen-stat-val.red { color:#f87171; }
-    .screen-stat-label { font-size:.62rem; color:var(--gray); margin-top:3px; }
-    .screen-bars { display:flex; flex-direction:column; gap:7px; padding:10px 14px 14px; }
-    .bar-item { display:flex; align-items:center; gap:10px; }
-    .bar-label { font-size:.7rem; color:var(--gray); min-width:140px; }
-    .bar-track { flex:1; height:4px; background:rgba(255,255,255,.08); border-radius:50px; overflow:hidden; }
-    .bar-fill { height:100%; border-radius:50px; }
-    .bar-pct { font-size:.66rem; color:var(--cream); min-width:32px; text-align:right; }
-    .demo-cta { display:flex; flex-wrap:wrap; align-items:center; gap:14px 20px; margin-top:40px; padding:20px 24px; border:1px solid var(--border); background:rgba(184,154,90,.06); }
-    .demo-cta p { font-size:.88rem; color:var(--gray); line-height:1.6; flex:1; min-width:240px; }
-    .demo-cta p b { color:var(--white); font-weight:500; }
-
-    /* RUTA COMERCIAL */
-    .route { display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line); border:1px solid var(--line); margin-top:48px; }
-    .route-step { background:var(--navy); padding:32px 26px; display:flex; flex-direction:column; }
-    .route-step.is-key { background:linear-gradient(180deg,rgba(184,154,90,.09),rgba(184,154,90,.02)); }
-    .route-num { font-family:var(--ff-head); font-size:2.6rem; font-weight:600; color:rgba(184,154,90,.25); line-height:1; margin-bottom:14px; }
-    .route-title { font-family:var(--ff-head); font-size:1.3rem; font-weight:600; color:var(--white); margin-bottom:6px; }
-    .route-price { display:inline-block; align-self:flex-start; font-size:.62rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:var(--gold2); border:1px solid var(--border); padding:3px 8px; border-radius:2px; margin-bottom:14px; }
-    .route-text { font-size:.84rem; line-height:1.7; color:var(--gray); }
-    .route-foot { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; margin-top:24px; }
-    .route-foot p { font-size:.8rem; color:var(--gray); line-height:1.6; max-width:640px; }
-
-    /* METODOLOGÍA */
-    .method-layout { display:grid; grid-template-columns:1fr 1fr; gap:72px; align-items:start; }
-    .method-steps { margin-top:12px; }
-    .method-step { display:flex; gap:22px; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.06); }
-    .method-step:last-child { border-bottom:none; }
-    .method-idx { font-family:var(--ff-head); font-size:1.4rem; font-weight:500; color:var(--gold); min-width:32px; line-height:1.2; }
-    .method-name { font-size:.92rem; font-weight:500; color:var(--white); margin-bottom:4px; }
-    .method-text { font-size:.84rem; line-height:1.65; color:var(--gray); }
-
-    /* SERVICIOS CONTINUOS */
-    .cont-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line); margin-top:44px; }
-    .cont-card { background:var(--navy); padding:32px 28px; display:flex; flex-direction:column; }
-    .cont-card h3 { font-family:var(--ff-head); font-size:1.25rem; font-weight:600; color:var(--white); margin-bottom:10px; }
-    .cont-card p { font-size:.84rem; line-height:1.7; color:var(--gray); margin-bottom:18px; }
-    .cont-card .link-arrow { margin-top:auto; align-self:flex-start; }
-
-    /* EMPRESA */
-    .company-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--line); border:1px solid var(--line); margin-top:40px; }
-    .company-grid > div { background:var(--navy); padding:34px 30px; }
-    .company-label { font-size:.66rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); margin-bottom:12px; }
-    .company-grid p { font-size:.88rem; color:var(--cream); line-height:1.75; }
-    .company-grid p + p { color:var(--gray); font-size:.84rem; margin-top:12px; }
-    .company-grid .company-label + p + .company-label { margin-top:24px; }
-
-    /* SECTORES */
-    .sectors { display:grid; grid-template-columns:repeat(5,1fr); gap:1px; background:var(--line); border:1px solid var(--line); margin-top:40px; }
-    .sector { background:var(--navy); padding:26px 18px; text-align:center; display:flex; flex-direction:column; align-items:center; gap:12px; }
-    .sector-icon { width:40px; height:40px; display:flex; align-items:center; justify-content:center; border:1px solid var(--border); border-radius:2px; }
-    .sector-icon svg { width:20px; height:20px; stroke:var(--gold); fill:none; stroke-width:1.5; }
-    .sector-name { font-size:.74rem; font-weight:500; letter-spacing:.06em; text-transform:uppercase; color:var(--cream); line-height:1.35; }
-    .sector-frentes { font-size:.72rem; color:var(--gray); line-height:1.5; }
-
-    /* RECURSOS */
-    .res-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:40px; }
-    .res-card { display:flex; flex-direction:column; gap:10px; padding:26px 24px; border:1px solid rgba(255,255,255,.08); background:rgba(255,255,255,.02); text-decoration:none; transition:border-color .25s,background .25s; }
-    .res-card:hover { border-color:var(--border); background:rgba(184,154,90,.04); }
-    .res-kind { font-size:.6rem; letter-spacing:.16em; text-transform:uppercase; color:var(--gold); }
-    .res-title { font-family:var(--ff-head); font-size:1.15rem; font-weight:600; color:var(--white); line-height:1.25; }
-    .res-text { font-size:.8rem; color:var(--gray); line-height:1.6; }
-
-    /* FAQ */
-    .faq { max-width:820px; margin:44px auto 0; border-top:1px solid var(--line); }
+    #hero { padding:64px 0 88px; position:relative; overflow:hidden; }
+    #hero .split { grid-template-columns:1fr 1.05fr; gap:56px; }
+    .hero-sub { font-size:1.08rem; color:var(--gray); line-height:1.75; margin-top:22px; max-width:560px; }
+    .hero-cta { margin-top:30px; }
+    .hero-proof { margin-top:34px; padding-top:22px; border-top:1px solid var(--line); display:flex; flex-wrap:wrap; gap:8px 18px; font-size:.78rem; color:var(--gray); }
+    .hero-proof span::before { content:'—'; color:var(--gold); margin-right:8px; }
+    .hero-proof span:first-child::before { content:none; }
+    .steps4 .cell h3 { font-size:1.25rem; }
+    .fronts .cell { display:flex; flex-direction:column; gap:10px; }
+    .fronts .cell .link-arrow { margin-top:auto; align-self:flex-start; }
+    .report { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    .report h5 { font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--ui-ink3); margin-bottom:6px; }
+    .report ol { margin-left:16px; font-size:12px; color:var(--ui-ink2); display:grid; gap:5px; }
+    .keep { display:flex; flex-wrap:wrap; gap:8px; margin-top:22px; }
+    .keep span { font-size:.82rem; color:var(--cream); border:1px solid rgba(255,255,255,.16); padding:6px 12px; border-radius:999px; }
+    .faq { max-width:820px; margin:0 auto; border-top:1px solid var(--line); }
     .faq details { border-bottom:1px solid var(--line); }
-    .faq summary { list-style:none; cursor:pointer; padding:22px 40px 22px 0; position:relative; font-size:.98rem; font-weight:500; color:var(--white); line-height:1.45; }
+    .faq summary { list-style:none; cursor:pointer; padding:22px 40px 22px 0; position:relative; font-size:1rem; font-weight:500; color:var(--white); }
     .faq summary::-webkit-details-marker { display:none; }
-    .faq summary::after { content:'+'; position:absolute; right:4px; top:18px; font-family:var(--ff-head); font-size:1.6rem; color:var(--gold); transition:transform .2s; }
-    .faq details[open] summary::after { transform:rotate(45deg); }
-    .faq .faq-a { padding:0 0 22px; font-size:.88rem; color:var(--gray); line-height:1.75; }
+    .faq summary::after { content:'+'; position:absolute; right:4px; top:16px; font-family:var(--ff-head); font-size:1.6rem; color:var(--gold); }
+    .faq details[open] summary::after { content:'–'; }
+    .faq .faq-a { padding:0 0 22px; color:var(--gray); font-size:.92rem; line-height:1.75; }
     .faq .faq-a p + p { margin-top:10px; }
-
-    /* CTA FINAL */
-    .cta-box { border:1px solid var(--border); padding:72px 64px; text-align:center; background:radial-gradient(ellipse 80% 60% at 50% 100%,rgba(184,154,90,.08) 0%,transparent 60%); position:relative; }
-    .cta-box::before { content:''; position:absolute; top:0; left:50%; transform:translateX(-50%); width:160px; height:1px; background:linear-gradient(90deg,transparent,var(--gold),transparent); }
-    .cta-eyebrow { font-family:var(--ff-head); font-size:clamp(1.1rem,2vw,1.55rem); font-style:italic; color:var(--gold2); margin-bottom:10px; }
-    .cta-title { font-family:var(--ff-head); font-size:clamp(1.9rem,4vw,3rem); font-weight:600; color:var(--white); line-height:1.1; margin-bottom:14px; }
-    .cta-sub { font-size:.96rem; color:var(--gray); margin:0 auto 36px; max-width:540px; line-height:1.75; }
-    .cta-actions { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
-    .contact-chips { display:flex; gap:22px; justify-content:center; flex-wrap:wrap; margin-top:30px; }
-    .contact-chips a { font-size:.82rem; color:var(--gray); text-decoration:none; }
-    .contact-chips a:hover { color:var(--gold); }
-
-    /* COOKIES, WHATSAPP, CTA MÓVIL */
-    #cookie-banner { position:fixed; bottom:0; left:0; right:0; z-index:10000; background:#0A1F44; border-top:1px solid rgba(184,154,90,.3); padding:20px 32px; transform:translateY(100%); transition:transform .4s; }
-    #cookie-banner.visible { transform:translateY(0); }
-    .cookie-inner { max-width:1160px; margin:0 auto; display:grid; grid-template-columns:1fr auto; gap:24px; align-items:center; }
-    .cookie-text h4 { font-size:.88rem; font-weight:600; color:var(--white); margin-bottom:6px; }
-    .cookie-text p { font-size:.78rem; color:var(--gray); line-height:1.6; }
-    .cookie-btns { display:flex; gap:8px; flex-wrap:wrap; }
-    .cookie-btn-accept { background:var(--gold); color:var(--navy); font-size:.76rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; padding:9px 18px; border:none; border-radius:2px; cursor:pointer; }
-    .cookie-btn-config { background:transparent; color:var(--cream); font-size:.76rem; letter-spacing:.08em; text-transform:uppercase; padding:9px 18px; border:1px solid rgba(255,255,255,.2); border-radius:2px; cursor:pointer; }
-    .cookie-btn-reject { background:none; border:none; color:rgba(138,154,181,.8); font-size:.74rem; cursor:pointer; padding:9px 10px; text-decoration:underline; }
-    .wa-float { position:fixed; bottom:24px; right:24px; width:54px; height:54px; border-radius:50%; background:#25D366; z-index:9999; display:grid; place-items:center; box-shadow:0 4px 20px rgba(37,211,102,.35); text-decoration:none; transition:transform .2s; }
-    .wa-float:hover { transform:scale(1.08); }
-    .mobile-cta-fixed { display:none; }
-
-    /* DEMO (popup) — identidad propia (violeta/índigo) para distinguirla del sitio */
-    .demo-modal { position:fixed; inset:0; z-index:2000; display:none; align-items:center; justify-content:center; padding:28px; background:radial-gradient(circle at 50% 0%, rgba(109,74,255,.28), transparent 60%), rgba(8,7,22,.82); backdrop-filter:blur(6px); }
-    .demo-modal.is-open { display:flex; animation:demoIn .28s cubic-bezier(.16,1,.3,1); }
-    @keyframes demoIn { from { opacity:0; transform:scale(.98); } }
-    .demo-modal__box { position:relative; width:min(1320px,100%); height:min(860px,100%); border-radius:18px; overflow:hidden; display:flex; flex-direction:column; border:2px solid transparent; background:linear-gradient(#f5f6fb,#f5f6fb) padding-box, linear-gradient(135deg,#8b6dff,#3b82f6 55%,#22d3ee) border-box; box-shadow:0 0 0 6px rgba(109,74,255,.16), 0 30px 90px rgba(0,0,0,.55); }
-    .demo-modal__bar { display:flex; align-items:center; gap:12px; padding:10px 12px 10px 16px; background:#fff; border-bottom:1px solid #e7e9f2; color:#475569; font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif; font-size:.8rem; }
-    .demo-modal__pill { display:inline-flex; align-items:center; gap:7px; background:linear-gradient(135deg,#6d4aff,#3b82f6); color:#fff; font-weight:700; font-size:.68rem; letter-spacing:.1em; text-transform:uppercase; padding:6px 12px; border-radius:999px; white-space:nowrap; }
-    .demo-modal__bar strong { color:#0f172a; font-weight:600; }
-    .demo-modal__close { margin-left:auto; background:#f5f6fb; border:1px solid #e7e9f2; color:#475569; width:34px; height:34px; border-radius:10px; cursor:pointer; font-size:1.2rem; line-height:1; }
-    .demo-modal__close:hover { background:#6d4aff; border-color:#6d4aff; color:#fff; }
-    .demo-modal iframe { flex:1; width:100%; border:0; background:#f5f6fb; }
-
-    /* RESPONSIVE */
-    @media (max-width:1024px) {
-      .chain { grid-template-columns:repeat(2,1fr); }
-      .chain-step::after { display:none; }
-      .chain-step:last-child { grid-column:span 2; }
-      .fronts-grid, .cont-grid, .res-grid { grid-template-columns:1fr 1fr; }
-      .front-card.is-wide { grid-column:span 2; }
-      .route { grid-template-columns:1fr 1fr; }
-      .sectors { grid-template-columns:repeat(3,1fr); }
-    }
-    @media (max-width:960px) {
-      section { padding:72px 0; }
-      .hero-layout, .situ-layout, .plat-layout, .method-layout { grid-template-columns:1fr; gap:44px; }
-      .hero-form-card { max-width:520px; }
-      .aside-box, .screens { position:static; }
-      .company-grid { grid-template-columns:1fr; }
-    }
-    @media (max-width:640px) {
-      .container { padding:0 16px; }
-      .top-bar { padding:8px 16px; font-size:.68rem; gap:6px 10px; }
-      #hero { padding:48px 0 64px; }
-      .chain, .fronts-grid, .cont-grid, .res-grid, .route, .modules { grid-template-columns:1fr; }
-      .chain-step:last-child, .front-card.is-wide { grid-column:auto; }
-      .front-card.is-wide { flex-direction:column; align-items:flex-start; gap:18px; }
-      .sectors { grid-template-columns:1fr 1fr; }
-      .bar-label { min-width:110px; }
-      .cta-box { padding:44px 20px; }
-      .cookie-inner { grid-template-columns:1fr; }
-      #cookie-banner { padding:18px 16px; }
-      .mobile-cta-fixed { display:flex; position:fixed; bottom:0; left:0; right:0; z-index:9998; background:var(--gold); color:var(--navy); font-weight:600; font-size:.86rem; letter-spacing:.06em; text-transform:uppercase; padding:15px 20px; justify-content:center; text-decoration:none; box-shadow:0 -4px 16px rgba(0,0,0,.25); }
-      .wa-float { bottom:70px; right:16px; width:50px; height:50px; }
-      body { padding-bottom:52px; }
-      .demo-modal { padding:0; } .demo-modal__box { border-radius:0; border-width:0; height:100%; box-shadow:none; } .demo-modal__bar span.long { display:none; }
-    }
+    .wa-float { position:fixed; bottom:24px; right:24px; width:52px; height:52px; border-radius:50%; background:#25D366; z-index:800; display:grid; place-items:center; box-shadow:0 4px 18px rgba(37,211,102,.3); }
+    @media (max-width:960px) { #hero .split { grid-template-columns:1fr; } .report { grid-template-columns:1fr; } }
   </style>
 </head>
-<body>
+<body data-page="home">
 
-<!-- Barra de estado regulatorio (Nota de contenido §4.1): cadena exacta, sin variantes, sin contador
-     y sin número de boletín. Se retiró el prefijo "Actualización al [FECHA]" (decisión 16-oct-2026);
-     el texto se revalida con fuente primaria (Dirección Legal) antes de cada publicación. En el nuevo posicionamiento se presenta como
-     "Actualidad regulatoria" con estilo neutro (no rojo, no urgencia). -->
-<div class="top-bar" role="status">
+<!-- Actualidad regulatoria: dato central (tools/regulatorio.json), informativo y sin urgencia (§11). -->
+<div class="top-bar" role="note">
   <b>Actualidad regulatoria</b>
-  <span>Ley 21.719: la Ley 21.855 posterga su entrada en vigencia al 15 de octubre de 2027.</span>
+  <span data-reg="ley21719.estado">Ley 21.719: la Ley 21.855 posterga su entrada en vigencia al 15 de octubre de 2027.</span>
   <a href="/ley-21719-chile.html">Ver Ley 21.719 →</a>
 </div>
 
 <nav class="rt-nav" aria-label="Menú principal">
   <a href="/" class="nav-brand">
-    <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" />
-    <span class="nav-tagline">Gestión de riesgos legales y regulatorios</span>
+    <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" width="140" height="46" />
+    <span class="nav-tagline">Plataforma Compliance 360°</span>
   </a>
   <ul class="rt-menu">
     <li>
+      <button type="button" aria-expanded="false" aria-haspopup="true">Plataforma<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
+      <ul class="rt-sub">
+        <li><a href="/plataforma-compliance-360">Compliance 360°<small>Qué es, capacidades y cómo opera</small></a></li>
+        <li><a href="/demo">Demo interactiva<small>Explora una empresa ficticia, sin registro</small></a></li>
+        <li><a href="/confianza">Confianza y seguridad<small>Información para TI y procurement</small></a></li>
+      </ul>
+    </li>
+    <li>
       <button type="button" aria-expanded="false" aria-haspopup="true">Soluciones<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
       <ul class="rt-sub">
-        <li class="rt-sub-label">Frentes regulatorios</li>
+        <li class="rt-sub-label">Frentes disponibles</li>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos<small>Ley 20.393 · delitos económicos</small></a></li>
         <li><a href="/ley-21719-chile.html">Protección de datos personales<small>Ley 21.719</small></a></li>
-        <li><a href="/modelo-prevencion-delitos-chile.html">Prevención de delitos<small>Ley 20.393 · Modelo de Prevención de Delitos</small></a></li>
-        <li><a href="/prevencion-la-ft-chile.html">Prevención LA/FT<small>Debida diligencia, listas y monitoreo</small></a></li>
-        <li><a href="/iso-37001-37301-chile.html">Antisoborno y sistemas de compliance<small>ISO 37001 · ISO 37301</small></a></li>
-        <li><a href="/compliance-normativo-chile.html">Compliance normativo y GRC<small>Obligaciones, riesgos y controles</small></a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias<small>Flujo por etapas, plazos e identidad reservada</small></a></li>
         <li><hr /></li>
         <li class="rt-sub-label">Servicios continuos</li>
-        <li><a href="/dpo-as-a-service-chile.html">DPO as a Service</a></li>
-        <li><a href="/cco-as-a-service-chile.html">Compliance Officer as a Service</a></li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
       </ul>
     </li>
-    <li><a href="/#plataforma">Plataforma</a></li>
-    <li><a href="/demo/" class="rt-demo-link" data-demo-open>Explora la plataforma</a></li>
-    <li><a href="/#como-trabajamos">Cómo trabajamos</a></li>
-    <li>
-      <button type="button" aria-expanded="false" aria-haspopup="true">Recursos<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
-      <ul class="rt-sub">
-        <li><a href="/ley-21719-chile.html">Ley 21.719: qué exige y cómo implementarla</a></li>
-        <li><a href="/ley-20393-chile.html">Ley 20.393: responsabilidad penal de las personas jurídicas</a></li>
-        <li><a href="/compliance-normativo-chile.html">Compliance normativo en Chile</a></li>
-        <li><a href="/sistema-cumplimiento-empresas.html">Sistema de cumplimiento para empresas</a></li>
-        <li><a href="/compliance-360-microsoft.html">Compliance sobre Microsoft 365 y Power Platform</a></li>
-        <li><a href="/#faq">Preguntas frecuentes</a></li>
-      </ul>
-    </li>
-    <li><a href="/#empresa">Empresa</a></li>
-    <li class="rt-menu-cta"><a href="/#diagnostico">Solicitar diagnóstico sin costo</a></li>
+    <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+    <li><a href="/recursos">Recursos</a></li>
+    <li><a href="/empresa">Empresa</a></li>
+    <li class="rt-menu-cta is-ghost"><a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu_movil">Explorar la plataforma</a></li>
+    <li class="rt-menu-cta"><a href="/cotizar" data-track="quote_click" data-ubicacion="menu_movil">Cotizar mi solución</a></li>
   </ul>
-  <a href="/#diagnostico" class="rt-cta"><span class="rt-cta-long">Solicitar diagnóstico sin costo</span><span class="rt-cta-short">Diagnóstico sin costo</span><svg viewBox="0 0 14 14" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
+  <div class="rt-actions">
+    <a href="/demo" class="rt-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu">Explorar la plataforma</a>
+    <a href="/cotizar" class="rt-cta" data-track="quote_click" data-ubicacion="menu">Cotizar mi solución<svg viewBox="0 0 14 14" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
+  </div>
   <button type="button" class="rt-burger" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
 </nav>
 
 <main>
 
-<!-- HERO — PENDIENTE aprobación de copy: adapta la estructura aprobada (§4.2) al alcance amplio. -->
+<!-- 1. HERO + PRODUCTO -->
 <section id="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-grid"></div>
   <div class="container">
-    <div class="hero-layout">
+    <div class="split">
       <div>
-        <span class="hero-eyebrow">Gestión de riesgos legales y regulatorios</span>
-        <h1 class="hero-title">Convierte tus obligaciones legales y regulatorias en controles, responsables y <em>evidencia que puedes demostrar.</em></h1>
-        <p class="hero-sub">RegulaTec by W-IT identifica las obligaciones que aplican a tu organización, evalúa sus riesgos, implementa los controles y centraliza la evidencia para que el cumplimiento funcione dentro de la operación.</p>
-        <p class="hero-proof">Mapa de obligaciones · Matriz de riesgos y controles · Evidencia trazable · Reporting para gerencias y directorios</p>
-        <div class="hero-actions">
-          <a href="#diagnostico" class="btn-primary">Solicitar diagnóstico sin costo<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
-          <a href="#ruta" class="btn-secondary">Ver qué recibirás</a>
+        <span class="eyebrow">Plataforma Compliance 360°</span>
+        <h1>Tu cumplimiento, operando en <em>un solo sistema.</em></h1>
+        <p class="hero-sub">Gestiona controles, responsables, evidencia, planes, alertas y reporting para distintos frentes regulatorios, con implementación legal y tecnológica especializada.</p>
+        <div class="actions hero-cta">
+          <a href="/demo" class="btn btn-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="hero">Explorar la plataforma<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
+          <a href="/cotizar" class="btn btn-primary" data-track="quote_click" data-ubicacion="hero">Cotizar mi solución</a>
         </div>
-        <div class="hero-fronts">
-          <span>Frentes que gestionamos en un mismo sistema</span>
-          <a class="chip" href="/ley-21719-chile.html">Protección de datos · Ley 21.719</a>
-          <a class="chip" href="/modelo-prevencion-delitos-chile.html">Prevención de delitos · Ley 20.393</a>
-          <a class="chip" href="/prevencion-la-ft-chile.html">Prevención LA/FT</a>
-          <a class="chip" href="/iso-37001-37301-chile.html">ISO 37001 · ISO 37301</a>
-          <a class="chip" href="#frentes">Ética y canal de denuncias</a>
-          <a class="chip" href="#frentes">Normativa sectorial</a>
+        <p class="microcopy">No necesitas tener el alcance definido. Te ayudamos a identificar la configuración adecuada para tu organización.</p>
+        <div class="hero-proof" aria-label="Frentes disponibles">
+          <span>Modelo de Prevención de Delitos</span><span>Protección de datos personales</span><span>Canal de denuncias</span>
         </div>
       </div>
 
-      <div id="diagnostico">
-        <div class="hero-form-card">
-          <h2 class="form-heading">Solicita tu diagnóstico sin costo</h2>
-          <p class="form-sub">Revisamos contigo qué obligaciones aplican, dónde están las brechas y por dónde conviene partir.</p>
-          <div class="form-promises">
-            <div class="form-promise"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Evaluación inicial sin costo</div>
-            <div class="form-promise"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Conversación de aproximadamente 30 minutos</div>
-            <div class="form-promise"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Respuesta en 24–48 horas hábiles</div>
+      <figure>
+        <div class="ui" role="img" aria-label="Panel ejecutivo de la plataforma con datos ilustrativos de una empresa ficticia: cumplimiento global 74%, por ámbito, riesgo residual, próximas actividades y alertas.">
+          <div class="ui-bar"><span class="dots"><i></i><i></i><i></i></span><b>Panel ejecutivo</b> · Cordillera Logística Demo S.A.<span class="ui-badge">Datos ilustrativos</span></div>
+          <div class="ui-body">
+            <div class="ui-row k4">
+              <div class="ui-card"><span class="ui-k">Cumplimiento global</span><span class="ui-v">74%</span><span class="ui-s">obligaciones evaluadas</span></div>
+              <div class="ui-card"><span class="ui-k">Riesgos residuales altos</span><span class="ui-v">3</span><span class="ui-s">de 16 en la matriz</span></div>
+              <div class="ui-card"><span class="ui-k">Controles con atención</span><span class="ui-v">5</span><span class="ui-s">de 16 del MPD</span></div>
+              <div class="ui-card"><span class="ui-k">Alertas sin leer</span><span class="ui-v">7</span><span class="ui-s">2 de prioridad alta</span></div>
+            </div>
+            <div class="ui-row k2">
+              <div class="ui-card"><h4>Cumplimiento por ámbito</h4>
+                <div class="ui-bars">
+                  <div class="ui-bar-row"><span>Prevención de delitos</span><span class="ui-track"><span class="ui-fill" style="display:block;width:81%"></span></span><b>81%</b></div>
+                  <div class="ui-bar-row"><span>Protección de datos</span><span class="ui-track"><span class="ui-fill" style="display:block;width:58%;background:#c98a12"></span></span><b>58%</b></div>
+                  <div class="ui-bar-row"><span>Canal de denuncias</span><span class="ui-track"><span class="ui-fill" style="display:block;width:92%;background:#2f9e5b"></span></span><b>92%</b></div>
+                  <div class="ui-bar-row"><span>Capacitación</span><span class="ui-track"><span class="ui-fill" style="display:block;width:69%"></span></span><b>69%</b></div>
+                </div>
+              </div>
+              <div class="ui-card"><h4>Alertas</h4>
+                <ul class="ui-list">
+                  <li><span>Evidencia faltante · C-PR-04</span><span class="pill warn">Media</span></li>
+                  <li><span>Denuncia nueva · DEN-2026-011</span><span class="pill bad">Alta</span></li>
+                  <li><span>Prueba vencida · C-PR-11</span><span class="pill bad">Alta</span></li>
+                  <li><span>Cambio normativo · Ley 21.719</span><span class="pill info">Info</span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="ui-card"><h4>Próximas actividades de mantención</h4>
+              <ul class="ui-list">
+                <li><span><b>Revisión anual de la matriz de riesgos</b> · V. Riquelme</span><span>en 12 días</span></li>
+                <li><span><b>Prueba de efectividad C-PR-03</b> · P. Cifuentes</span><span>en 19 días</span></li>
+              </ul>
+            </div>
           </div>
-          <form id="leadForm" novalidate>
-            <div class="form-group">
-              <label for="f-name">Nombre *</label>
-              <input type="text" id="f-name" name="nombre" placeholder="Su nombre completo" autocomplete="name" required />
-            </div>
-            <div class="form-group">
-              <label for="f-company">Empresa *</label>
-              <input type="text" id="f-company" name="empresa" placeholder="Nombre de su empresa" autocomplete="organization" required />
-            </div>
-            <div class="form-group">
-              <label for="f-email">Email corporativo *</label>
-              <input type="email" id="f-email" name="email" placeholder="correo@empresa.cl" autocomplete="email" required />
-            </div>
-            <div class="form-group">
-              <label for="f-frente">Frente de interés <small>(opcional)</small></label>
-              <select id="f-frente" name="frente_interes">
-                <option value="">Seleccione…</option>
-                <option>Protección de datos personales (Ley 21.719)</option>
-                <option>Prevención de delitos (Ley 20.393)</option>
-                <option>Prevención LA/FT</option>
-                <option>Antisoborno / ISO 37001 · ISO 37301</option>
-                <option>Ética, denuncias e investigaciones</option>
-                <option>Normativa sectorial</option>
-                <option>Varios frentes / no lo tengo claro</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label for="f-cargo">Cargo <small>(opcional)</small></label>
-              <select id="f-cargo" name="cargo">
-                <option value="">Seleccione…</option>
-                <option>Gerente General / CEO</option>
-                <option>Gerente Legal / Compliance</option>
-                <option>Director / Miembro del Directorio</option>
-                <option>Riesgos / Auditoría interna</option>
-                <option>Área de Tecnología / TI</option>
-                <option>Gerente de RR.HH.</option>
-                <option>Otro</option>
-              </select>
-            </div>
-            <!-- Honeypot anti-spam -->
-            <div aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;">
-              <label for="f-website">No completar este campo</label>
-              <input type="text" id="f-website" name="website" tabindex="-1" autocomplete="off" />
-            </div>
-            <!-- Nota técnica §4.5: dos casillas separadas, ninguna premarcada. Se registra el texto exacto y su versión. -->
-            <div class="consent-row">
-              <input type="checkbox" id="consent" name="consentimiento_respuesta" required data-version="respuesta-v1" />
-              <label for="consent" id="consent-label">Acepto el tratamiento de mis datos personales conforme a la <a href="/politica-privacidad.html" target="_blank">Política de Privacidad</a> de RegulaTec. *</label>
-            </div>
-            <!-- Consentimiento opcional para comunicaciones comerciales: retirado por ahora (decisión 16-oct-2026)
-                 hasta que Dirección Legal entregue el texto. Sin esa casilla no se envían comunicaciones comerciales. -->
-            <button type="submit" class="btn-form" id="btnSubmit">
-              <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-              <span id="btnSubmitText">Solicitar diagnóstico sin costo</span>
-            </button>
-            <div id="form-error-msg" class="form-error" role="alert"></div>
-            <p class="form-privacy">Sin costo ni compromiso. Tus datos no se comparten con terceros.</p>
-            <div class="form-secondary">
-              <a href="mailto:ventas@regulatec.cl">ventas@regulatec.cl</a>
-              <span>·</span>
-              <a href="https://wa.me/56934530393?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20gesti%C3%B3n%20de%20riesgos%20legales%20y%20regulatorios" target="_blank" rel="noopener" data-wa="formulario">WhatsApp +56 9 3453 0393</a>
-            </div>
-          </form>
         </div>
-      </div>
+        <figcaption class="ui-caption">Vista de la demo · empresa ficticia y datos ilustrativos.</figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
-<!-- ENFOQUE — posicionamiento aprobado: REGULACIÓN → DECISIÓN → OPERACIÓN → CONTROL → EVIDENCIA -->
-<section id="enfoque" class="band">
-  <div class="container">
-    <div class="section-head center reveal">
-      <span class="tag">Nuestro enfoque</span>
-      <h2 class="section-title">De la norma a la evidencia,<br/><em>en un solo recorrido</em></h2>
-      <p class="section-sub">Cada obligación, sin importar de qué ley o regulador venga, recorre el mismo camino hasta convertirse en algo que la organización puede demostrar.</p>
-    </div>
-    <div class="chain reveal">
-      <div class="chain-step"><div class="chain-name">Regulación</div><p class="chain-text">Identificamos las leyes, reglamentos, normas sectoriales y estándares que aplican a tu giro y a tu operación.</p></div>
-      <div class="chain-step"><div class="chain-name">Decisión</div><p class="chain-text">Evaluamos el riesgo de cada obligación y priorizamos con criterio legal qué abordar primero y con qué profundidad.</p></div>
-      <div class="chain-step"><div class="chain-name">Operación</div><p class="chain-text">Llevamos la obligación a procesos concretos, con responsables, plazos y flujos de trabajo definidos.</p></div>
-      <div class="chain-step"><div class="chain-name">Control</div><p class="chain-text">Diseñamos controles preventivos y detectivos, con frecuencia, alertas y planes de acción cuando algo falla.</p></div>
-      <div class="chain-step"><div class="chain-name">Evidencia</div><p class="chain-text">Cada control deja registro trazable y exportable, listo para auditorías, directorios y autoridades.</p></div>
-    </div>
-    <p class="chain-quote reveal">El cumplimiento no se trata de tener documentos.<br/><em>Se trata de poder demostrarlo.</em></p>
-  </div>
-</section>
-
-<!-- PARA QUIÉN Y QUÉ RIESGO RESUELVE (sin vender desde el miedo ni multas) -->
-<section id="para-quien">
+<!-- 2. EL CICLO 360° FUNCIONANDO — pasos clicables; el detalle se abre al solicitarlo (progressive disclosure) -->
+<section id="ciclo" class="band">
   <div class="container">
     <div class="section-head reveal">
-      <span class="tag">Para quién es</span>
-      <h2 class="section-title">Para organizaciones que necesitan <em>gobernar</em> su exposición legal y regulatoria</h2>
-      <p class="section-sub">Gerencias legales, de compliance, riesgos y directorios que responden ante varios reguladores a la vez y necesitan visibilidad única, no carpetas por norma.</p>
+      <span class="tag">Qué significa 360°</span>
+      <h2>No basta con cumplir. <em>Hay que poder demostrarlo.</em></h2>
+      <p class="lead">El 360° es el ciclo completo de cumplimiento, no la cantidad de normas: cada obligación recorre el mismo camino hasta llegar, con evidencia, al directorio. Toca un paso para ver cómo funciona.</p>
     </div>
-    <div class="situ-layout">
-      <div class="situ-list reveal">
-        <div class="situ-item"><span class="situ-num">01</span><div><div class="situ-text">Cada norma se gestiona por separado, en planillas y carpetas distintas.</div><div class="situ-sub">Las mismas áreas responden cuestionarios repetidos y nadie tiene la vista completa de las obligaciones.</div></div></div>
-        <div class="situ-item"><span class="situ-num">02</span><div><div class="situ-text">Las políticas existen, pero no está claro quién ejecuta cada control ni cuándo.</div><div class="situ-sub">Sin responsables ni frecuencia, el control depende de la memoria de las personas.</div></div></div>
-        <div class="situ-item"><span class="situ-num">03</span><div><div class="situ-text">Ante una auditoría o requerimiento, juntar la evidencia toma semanas.</div><div class="situ-sub">La evidencia está repartida entre correos, actas y archivos sin trazabilidad.</div></div></div>
-        <div class="situ-item"><span class="situ-num">04</span><div><div class="situ-text">El directorio pide una visión consolidada de los riesgos legales y regulatorios.</div><div class="situ-sub">El reporte se arma a mano y no permite comparar frentes ni ver la evolución.</div></div></div>
-        <div class="situ-item"><span class="situ-num">05</span><div><div class="situ-text">Llega una nueva regulación y no hay un método para incorporarla.</div><div class="situ-sub">Cada cambio normativo se resuelve como un proyecto aislado, partiendo de cero.</div></div></div>
+    <div class="cycle reveal" role="tablist" aria-label="Ciclo de cumplimiento 360°" data-cycle="cicloPanel">
+      <button role="tab" id="p-obligacion" data-paso="obligacion" aria-selected="false">Obligación</button>
+      <button role="tab" id="p-riesgo" data-paso="riesgo" aria-selected="false">Riesgo</button>
+      <button role="tab" id="p-control" data-paso="control" aria-selected="false">Control</button>
+      <button role="tab" id="p-responsable" data-paso="responsable" aria-selected="false">Responsable</button>
+      <button role="tab" id="p-prueba" data-paso="prueba" aria-selected="true">Prueba de efectividad</button>
+      <button role="tab" id="p-evidencia" data-paso="evidencia" aria-selected="false">Evidencia</button>
+      <button role="tab" id="p-plan" data-paso="plan" aria-selected="false">Plan de mantención</button>
+      <button role="tab" id="p-alerta" data-paso="alerta" aria-selected="false">Alerta</button>
+      <button role="tab" id="p-reporte" data-paso="reporte" aria-selected="false">Reporting</button>
+      <button role="tab" id="p-directorio" data-paso="directorio" aria-selected="false">Directorio</button>
+    </div>
+    <div class="cycle-panel" id="cicloPanel" role="tabpanel" aria-live="polite">
+      <!-- Contenido sin JavaScript: el paso "prueba de efectividad" -->
+      <div><h3>Prueba de efectividad</h3><p>Cada control registra quién lo prueba, cuándo, con qué resultado y qué evidencia lo respalda.</p></div>
+    </div>
+
+    <template data-paso="obligacion"><div><h3>Obligación</h3><p>Cada obligación queda registrada con su fuente normativa, el ámbito al que pertenece y su estado de cumplimiento. Es el punto de partida de todo lo demás.</p></div>
+      <div class="ui"><div class="ui-bar"><b>Obligaciones · Protección de datos</b><span class="ui-badge">Datos ilustrativos</span></div><div class="ui-body"><ul class="ui-list">
+        <li><span><b>Registro de actividades de tratamiento</b><br/>Ley 21.719</span><span class="pill ok">Cumple</span></li>
+        <li><span><b>Contratos con encargados del tratamiento</b><br/>Ley 21.719 · Encargado</span><span class="pill warn">Parcial</span></li>
+        <li><span><b>Procedimiento de solicitudes de derechos</b><br/>Ley 21.719 · Derechos</span><span class="pill ok">Cumple</span></li></ul></div></div></template>
+    <template data-paso="riesgo"><div><h3>Riesgo</h3><p>La matriz cruza delitos con los procesos donde podrían cometerse, evalúa el riesgo inherente y, con los controles asociados, el riesgo residual.</p></div>
+      <div class="ui"><div class="ui-bar"><b>Matriz de riesgos MPD</b><span class="ui-badge">Datos ilustrativos</span></div><div class="ui-body"><ul class="ui-list">
+        <li><span><b>Cohecho a funcionario público</b><br/>Permisos y fiscalizaciones</span><span><span class="pill bad">Inherente alto</span> <span class="pill warn">Residual medio</span></span></li>
+        <li><span><b>Apropiación indebida</b><br/>Gestión de bodegas</span><span><span class="pill warn">Inherente medio</span> <span class="pill ok">Residual bajo</span></span></li></ul></div></div></template>
+    <template data-paso="control"><div><h3>Control</h3><p>Los riesgos se vinculan a controles con naturaleza, oportunidad y frecuencia definidas. Así el control deja de depender de la memoria de las personas.</p></div>
+      <div class="ui"><div class="ui-bar"><b>C-PR-03 · Canal de denuncias e investigación</b><span class="ui-badge">Datos ilustrativos</span></div><div class="ui-body"><div class="ui-card"><dl class="ui-dl">
+        <dt>Naturaleza</dt><dd>Detectivo</dd><dt>Oportunidad</dt><dd>Automático</dd><dt>Frecuencia</dt><dd>Permanente</dd><dt>Estado</dt><dd><span class="pill ok">Efectivo</span></dd></dl></div></div></div></template>
+    <template data-paso="responsable"><div><h3>Responsable</h3><p>Cada control, plan y actividad tiene una persona a cargo. Los perfiles por rol —prevención de delitos, datos y gerencia general— ven lo que les corresponde.</p></div>
+      <div class="ui"><div class="ui-bar"><b>Responsables</b><span class="ui-badge">Personas ficticias</span></div><div class="ui-body"><ul class="ui-list">
+        <li><span><b>Valentina Riquelme</b> · Encargada de Prevención de Delitos</span><span>9 controles</span></li>
+        <li><span><b>Camilo Sandoval</b> · Delegado de Protección de Datos</span><span>6 tratamientos</span></li>
+        <li><span><b>Marcela Fuenzalida</b> · Gerenta General</span><span>Vista ejecutiva</span></li></ul></div></div></template>
+    <template data-paso="prueba"><div><h3>Prueba de efectividad</h3><p>Cada control registra quién lo prueba, cuándo, con qué resultado y qué evidencia lo respalda. Al registrar una prueba, la próxima queda programada según la frecuencia del control.</p>
+      <p style="margin-top:14px"><a href="/demo" class="link-arrow" data-demo-open data-demo-ruta="?perfil=vr#/controles/C-PR-03" data-track="demo_open" data-ubicacion="ciclo_prueba">Ver cómo funciona un control<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></p></div>
+      <div class="ui"><div class="ui-bar"><b>Pruebas de efectividad · C-PR-03</b><span class="ui-badge">Datos ilustrativos</span></div><div class="ui-body"><div class="ui-card"><dl class="ui-dl">
+        <dt>Responsable</dt><dd>Valentina Riquelme</dd><dt>Frecuencia</dt><dd>Permanente · prueba semestral</dd><dt>Revisora</dt><dd>Paula Cifuentes, auditora interna</dd><dt>Resultado</dt><dd><span class="pill ok">Efectivo</span></dd>
+        <dt>Observación</dt><dd>Plazos de acuse y admisibilidad cumplidos en todos los casos de la muestra.</dd></dl></div>
+        <div class="ui-file">Reporte_canal_denuncias_semestre.pdf</div></div></div></template>
+    <template data-paso="evidencia"><div><h3>Evidencia</h3><p>La evidencia queda adjunta al control, al plan o al tratamiento que la generó, con fecha y autor. Ante una auditoría no hay que reconstruirla desde correos y carpetas.</p></div>
+      <div class="ui"><div class="ui-bar"><b>Evidencias del período</b><span class="ui-badge">Datos ilustrativos</span></div><div class="ui-body">
+        <div class="ui-file">Recepcion_Codigo_Etica_ingresos_T2.pdf · F. Henríquez</div>
+        <div class="ui-file">Revision_clausulas_proveedores.xlsx · I. Pizarro</div>
+        <div class="ui-file">Asistencia_capacitacion_MPD.xlsx · V. Riquelme</div></div></div></template>
+    <template data-paso="plan"><div><h3>Plan de mantención</h3><p>Un calendario anual con actividades, responsables, plazos y la evidencia esperada de cada una, para que el modelo se mantenga vigente entre auditorías.</p></div>
+      <div class="ui"><div class="ui-bar"><b>Plan anual de mantención del MPD</b><span class="ui-badge">Datos ilustrativos</span></div><div class="ui-body"><ul class="ui-list">
+        <li><span><b>Revisión anual de la matriz</b> · V. Riquelme</span><span class="pill info">En curso</span></li>
+        <li><span><b>Capacitación áreas expuestas</b> · V. Riquelme</span><span class="pill warn">Atrasada</span></li>
+        <li><span><b>Informe semestral al Directorio</b> · V. Riquelme</span><span class="pill ok">Completada</span></li></ul></div></div></template>
+    <template data-paso="alerta"><div><h3>Alerta</h3><p>La plataforma avisa vencimientos, evidencia faltante, denuncias nuevas y cambios normativos, antes de que se conviertan en una brecha.</p></div>
+      <div class="ui"><div class="ui-bar"><b>Alertas</b><span class="ui-badge">Datos ilustrativos</span></div><div class="ui-body"><ul class="ui-list">
+        <li><span>Prueba de efectividad vencida · C-PR-11</span><span class="pill bad">Alta</span></li>
+        <li><span>Evidencia faltante · actividad del plan</span><span class="pill warn">Media</span></li>
+        <li><span>Denuncia nueva recibida por formulario web</span><span class="pill bad">Alta</span></li></ul></div></div></template>
+    <template data-paso="reporte"><div><h3>Reporting</h3><p>Seis reportes, entre ellos el informe al directorio y el paquete de evidencia para auditoría, generados desde la misma información que se gestiona a diario.</p></div>
+      <div class="ui"><div class="ui-bar"><b>Reportes</b><span class="ui-badge">Datos ilustrativos</span></div><div class="ui-body"><ul class="ui-list">
+        <li><span><b>Informe semestral al Directorio</b></span><span>PDF</span></li>
+        <li><span><b>Paquete de evidencia para auditoría</b></span><span>Índice</span></li>
+        <li><span><b>Estado de adecuación Ley 21.719</b></span><span>PDF</span></li></ul></div></div></template>
+    <template data-paso="directorio"><div><h3>Directorio</h3><p>El directorio recibe el estado del modelo, el riesgo residual, las actividades, las alertas y las recomendaciones, con trazabilidad hasta la evidencia.</p>
+      <p style="margin-top:14px"><a href="/demo" class="link-arrow" data-demo-open data-demo-ruta="?perfil=mf#/reportes" data-track="board_report_view" data-ubicacion="ciclo_directorio">Ver reporte demo<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></p></div>
+      <div class="ui"><div class="ui-bar"><b>Vista ejecutiva · Gerencia general</b><span class="ui-badge">Datos ilustrativos</span></div><div class="ui-body"><div class="ui-row k3">
+        <div class="ui-card"><span class="ui-k">Cumplimiento</span><span class="ui-v">74%</span></div><div class="ui-card"><span class="ui-k">Riesgos altos</span><span class="ui-v">3</span></div><div class="ui-card"><span class="ui-k">Denuncias del año</span><span class="ui-v">11</span></div></div></div></div></template>
+  </div>
+</section>
+
+<!-- 3. CÓMO LO DEJAMOS FUNCIONANDO — evitar percepción de SaaS puro; sin plazos -->
+<section id="implementacion">
+  <div class="container">
+    <div class="split top">
+      <div class="reveal">
+        <span class="tag">Cómo lo dejamos funcionando</span>
+        <h2>Implementación <em>con equipo legal, de compliance y de tecnología</em></h2>
+        <p class="lead">Un equipo legal, de compliance y de tecnología configura la plataforma con tu realidad, la pone a prueba con tu equipo y te acompaña en la operación.</p>
+        <div class="actions" style="margin-top:28px"><a href="/como-trabajamos" class="link-arrow">Ver cómo trabajamos<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></div>
+      </div>
+      <div class="grid-2 steps4 reveal">
+        <div class="cell"><span class="num">01</span><h3>Entender</h3><p>Qué frentes aplican, qué procesos y responsables participan, y qué existe hoy.</p></div>
+        <div class="cell"><span class="num">02</span><h3>Configurar</h3><p>Matriz, controles, planes, documentos, perfiles y alertas, con criterio legal.</p></div>
+        <div class="cell"><span class="num">03</span><h3>Implementar y probar</h3><p>Carga de información, pruebas con los responsables y ajustes antes de operar.</p></div>
+        <div class="cell"><span class="num">04</span><h3>Acompañar</h3><p>Operación continua, mantención del modelo y apoyo especializado cuando lo necesitas.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. ¿QUÉ NECESITAS GESTIONAR? — auto-segmentación; solo capacidades confirmadas (§3). Tabs en desktop, acordeón en mobile. -->
+<section id="gestionar" class="band">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="tag">Capacidades</span>
+      <h2>¿Qué necesitas gestionar?</h2>
+      <p class="lead">Elige un tema y mira cómo se ve en la plataforma. Cada vista abre la demo en el punto exacto.</p>
+    </div>
+    <div class="selector reveal" data-selector>
+      <div role="tablist" aria-label="Capacidades de la plataforma" aria-orientation="vertical">
+        <button role="tab" id="t-mpd" aria-controls="m-mpd" aria-selected="true">Prevención de delitos (MPD)</button>
+        <button role="tab" id="t-datos" aria-controls="m-datos" aria-selected="false" tabindex="-1">Protección de datos</button>
+        <button role="tab" id="t-den" aria-controls="m-den" aria-selected="false" tabindex="-1">Canal de denuncias</button>
+        <button role="tab" id="t-ctrl" aria-controls="m-ctrl" aria-selected="false" tabindex="-1">Controles y evidencia</button>
+        <button role="tab" id="t-plan" aria-controls="m-plan" aria-selected="false" tabindex="-1">Planes y alertas</button>
+        <button role="tab" id="t-cap" aria-controls="m-cap" aria-selected="false" tabindex="-1">Capacitación</button>
+        <button role="tab" id="t-doc" aria-controls="m-doc" aria-selected="false" tabindex="-1">Documentos</button>
+        <button role="tab" id="t-rep" aria-controls="m-rep" aria-selected="false" tabindex="-1">Reporting</button>
+      </div>
+
+      <div role="tabpanel" id="m-mpd" aria-labelledby="t-mpd">
+        <button class="acc-toggle" aria-expanded="false" aria-controls="m-mpd">Prevención de delitos (MPD)</button>
+        <div class="acc-body"><p>Matriz de delitos × procesos con riesgo inherente, controles y riesgo residual. Los delitos económicos se gestionan dentro de la misma matriz.</p>
+          <div class="ui"><div class="ui-bar"><b>Mapa de calor · riesgo residual</b><span class="ui-badge">Datos ilustrativos</span></div><div class="ui-body">
+            <div class="heat" aria-hidden="true"><span style="background:#e7f6ed">1</span><span style="background:#e7f6ed">2</span><span style="background:#fdf4e1">2</span><span style="background:#fdf4e1">1</span><span style="background:#fdecec">0</span><span style="background:#e7f6ed">3</span><span style="background:#fdf4e1">2</span><span style="background:#fdf4e1">1</span><span style="background:#fdecec">1</span><span style="background:#fdecec">1</span></div>
+            <p class="ui-s">16 riesgos evaluados · 3 con riesgo residual alto</p></div></div>
+          <p style="margin-top:16px"><a href="/demo" class="link-arrow" data-demo-open data-demo-ruta="?perfil=vr#/riesgos" data-track="demo_open" data-ubicacion="gestionar_mpd">Abrir la matriz en la demo<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></p></div>
+      </div>
+      <div role="tabpanel" id="m-datos" aria-labelledby="t-datos" hidden>
+        <button class="acc-toggle" aria-expanded="false" aria-controls="m-datos">Protección de datos</button>
+        <div class="acc-body"><p>Registro de actividades de tratamiento, solicitudes de derechos, obligaciones de la Ley 21.719, incidentes y brechas.</p>
+          <div class="ui"><div class="ui-bar"><b>Protección de datos personales</b><span class="ui-badge">Datos ilustrativos</span></div><div class="ui-body"><div class="ui-row k3">
+            <div class="ui-card"><span class="ui-k">Tratamientos</span><span class="ui-v">8</span><span class="ui-s">2 con datos sensibles</span></div>
+            <div class="ui-card"><span class="ui-k">Solicitudes</span><span class="ui-v">2</span><span class="ui-s">pendientes</span></div>
+            <div class="ui-card"><span class="ui-k">Incidentes</span><span class="ui-v">1</span><span class="ui-s">en gestión</span></div></div></div></div>
+          <p style="margin-top:16px"><a href="/demo" class="link-arrow" data-demo-open data-demo-ruta="?perfil=cs#/datos" data-track="demo_open" data-ubicacion="gestionar_datos">Abrir protección de datos en la demo<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></p></div>
+      </div>
+      <div role="tabpanel" id="m-den" aria-labelledby="t-den" hidden>
+        <button class="acc-toggle" aria-expanded="false" aria-controls="m-den">Canal de denuncias</button>
+        <div class="acc-body"><p>Flujo por etapas con plazos, bitácora, medidas de resguardo e identidad reservada. Cada denuncia puede vincularse al riesgo de la matriz.</p>
+          <div class="ui"><div class="ui-bar"><b>Canal de denuncias</b><span class="ui-badge">Datos ilustrativos</span></div><div class="ui-body"><ul class="ui-list">
+            <li><span><b>DEN-2026-011</b> · Conflicto de interés · anónima</span><span class="pill info">Recibida</span></li>
+            <li><span><b>DEN-2026-009</b> · Fraude o apropiación indebida</span><span class="pill bad">Plazo vencido</span></li>
+            <li><span><b>DEN-2026-008</b> · Cohecho o soborno</span><span class="pill warn">Descargos</span></li></ul></div></div>
+          <p style="margin-top:16px"><a href="/canal-denuncias" class="link-arrow">Conocer el canal de denuncias<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></p></div>
+      </div>
+      <div role="tabpanel" id="m-ctrl" aria-labelledby="t-ctrl" hidden>
+        <button class="acc-toggle" aria-expanded="false" aria-controls="m-ctrl">Controles y evidencia</button>
+        <div class="acc-body"><p>Responsable, frecuencia, estado, prueba de efectividad, revisor, resultado y evidencias de cada control.</p>
+          <div class="ui"><div class="ui-bar"><b>Controles del Modelo de Prevención</b><span class="ui-badge">Datos ilustrativos</span></div><div class="ui-body"><ul class="ui-list">
+            <li><span><b>C-PR-01</b> · Código de Ética con firma de recepción</span><span class="pill ok">Efectivo</span></li>
+            <li><span><b>C-PR-02</b> · Cláusulas MPD en contratos</span><span class="pill warn">Parcialmente efectivo</span></li>
+            <li><span><b>C-PR-03</b> · Canal de denuncias e investigación</span><span class="pill ok">Efectivo</span></li></ul></div></div>
+          <p style="margin-top:16px"><a href="/demo" class="link-arrow" data-demo-open data-demo-ruta="?perfil=vr#/controles" data-track="demo_open" data-ubicacion="gestionar_controles">Abrir controles en la demo<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></p></div>
+      </div>
+      <div role="tabpanel" id="m-plan" aria-labelledby="t-plan" hidden>
+        <button class="acc-toggle" aria-expanded="false" aria-controls="m-plan">Planes y alertas</button>
+        <div class="acc-body"><p>Planes de mantención con calendario anual, responsable, plazo y evidencia; alertas por vencimientos, evidencia faltante, denuncias nuevas y cambios normativos.</p>
+          <div class="ui"><div class="ui-bar"><b>Planes de mantención</b><span class="ui-badge">Datos ilustrativos</span></div><div class="ui-body"><div class="ui-row k2">
+            <div class="ui-card"><span class="ui-k">Plan anual MPD</span><span class="ui-v">68%</span><span class="ui-s">1 actividad atrasada</span></div>
+            <div class="ui-card"><span class="ui-k">Programa de adecuación datos</span><span class="ui-v">52%</span><span class="ui-s">en curso</span></div></div></div></div>
+          <p style="margin-top:16px"><a href="/demo" class="link-arrow" data-demo-open data-demo-ruta="?perfil=vr#/planes" data-track="demo_open" data-ubicacion="gestionar_planes">Abrir planes en la demo<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></p></div>
+      </div>
+      <div role="tabpanel" id="m-cap" aria-labelledby="t-cap" hidden>
+        <button class="acc-toggle" aria-expanded="false" aria-controls="m-cap">Capacitación</button>
+        <div class="acc-body"><p>Cursos y avance por persona, para demostrar quién fue capacitado y en qué.</p>
+          <div class="ui"><div class="ui-bar"><b>Capacitación y difusión</b><span class="ui-badge">Datos ilustrativos</span></div><div class="ui-body"><div class="ui-bars">
+            <div class="ui-bar-row"><span>Modelo de Prevención</span><span class="ui-track"><span class="ui-fill" style="display:block;width:69%"></span></span><b>69%</b></div>
+            <div class="ui-bar-row"><span>Protección de datos</span><span class="ui-track"><span class="ui-fill" style="display:block;width:84%"></span></span><b>84%</b></div></div></div></div>
+          <p style="margin-top:16px"><a href="/demo" class="link-arrow" data-demo-open data-demo-ruta="?perfil=vr#/capacitacion" data-track="demo_open" data-ubicacion="gestionar_capacitacion">Abrir capacitación en la demo<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></p></div>
+      </div>
+      <div role="tabpanel" id="m-doc" aria-labelledby="t-doc" hidden>
+        <button class="acc-toggle" aria-expanded="false" aria-controls="m-doc">Documentos</button>
+        <div class="acc-body"><p>Políticas y procedimientos con versiones, aprobaciones y fecha de próxima revisión.</p>
+          <div class="ui"><div class="ui-bar"><b>Documentos del sistema de cumplimiento</b><span class="ui-badge">Datos ilustrativos</span></div><div class="ui-body"><ul class="ui-list">
+            <li><span><b>Política de tratamiento de datos personales</b> · v1.0 · aprobada por Directorio</span><span class="pill ok">Vigente</span></li>
+            <li><span><b>Política de regalos e invitaciones</b> · v1.3 · Gerencia General</span><span class="pill warn">Revisión vencida</span></li></ul></div></div>
+          <p style="margin-top:16px"><a href="/demo" class="link-arrow" data-demo-open data-demo-ruta="?perfil=vr#/documentos" data-track="demo_open" data-ubicacion="gestionar_documentos">Abrir documentos en la demo<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></p></div>
+      </div>
+      <div role="tabpanel" id="m-rep" aria-labelledby="t-rep" hidden>
+        <button class="acc-toggle" aria-expanded="false" aria-controls="m-rep">Reporting</button>
+        <div class="acc-body"><p>Seis reportes, incluido el informe al directorio y el paquete de evidencia para auditoría.</p>
+          <div class="ui"><div class="ui-bar"><b>Reportes</b><span class="ui-badge">Datos ilustrativos</span></div><div class="ui-body"><ul class="ui-list">
+            <li><span>Informe semestral al Directorio</span><span>PDF</span></li><li><span>Resumen ejecutivo de cumplimiento</span><span>PDF</span></li>
+            <li><span>Estado de adecuación Ley 21.719</span><span>PDF</span></li><li><span>Reporte del canal de denuncias</span><span>PDF</span></li>
+            <li><span>Matriz de riesgos y controles</span><span>Excel</span></li><li><span>Paquete de evidencia para auditoría</span><span>Índice</span></li></ul></div></div>
+          <p style="margin-top:16px"><a href="/demo" class="link-arrow" data-demo-open data-demo-ruta="?perfil=mf#/reportes" data-track="board_report_view" data-ubicacion="gestionar_reporting">Abrir reportes en la demo<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. UNA PLATAFORMA, DISTINTOS FRENTES — sin inflar cobertura (§3: LA/FT, terceros, ISO no se listan como disponibles) -->
+<section id="frentes">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="tag">Frentes</span>
+      <h2>Una misma plataforma. <em>Distintos frentes de cumplimiento.</em></h2>
+      <p class="lead">360° es el ciclo completo, no la cantidad de normas. Hoy la plataforma opera estos frentes:</p>
+    </div>
+    <div class="grid-4 fronts reveal">
+      <div class="cell"><span class="status ok">Disponible</span><h3>Modelo de Prevención de Delitos</h3><p>Ley 20.393: matriz de riesgos, controles, planes de mantención y reporte al directorio. Incluye delitos económicos dentro de la matriz.</p><a class="link-arrow" href="/modelo-prevencion-delitos-chile.html">Ver solución<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></div>
+      <div class="cell"><span class="status ok">Disponible</span><h3>Protección de datos personales</h3><p>Ley 21.719: registro de tratamientos, derechos de los titulares, obligaciones, incidentes y brechas.</p><a class="link-arrow" href="/ley-21719-chile.html">Ver solución<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></div>
+      <div class="cell"><span class="status ok">Disponible</span><h3>Canal de denuncias</h3><p>Flujo por etapas, plazos, bitácora, medidas de resguardo e identidad reservada.</p><a class="link-arrow" href="/canal-denuncias">Ver solución<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></div>
+      <div class="cell"><span class="status partial">Capacidades específicas</span><h3>Ley Karin</h3><p>Se apoya en capacidades de la plataforma: canal de denuncias, gestión documental y capacitación.</p><a class="link-arrow" href="/canal-denuncias">Ver canal de denuncias<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></div>
+    </div>
+    <div class="note reveal"><strong>¿No está tu frente?</strong> Indícanos qué necesitas gestionar y revisamos si la plataforma o nuestro equipo pueden abordarlo. <a href="/cotizar?origen=otro_frente" data-track="quote_click" data-ubicacion="frentes_otro">Indicar otro frente</a>.</div>
+  </div>
+</section>
+
+<!-- 6. DE LA OPERACIÓN AL DIRECTORIO — reporte de demo, datos rotulados como ilustrativos -->
+<section id="directorio" class="band">
+  <div class="container">
+    <div class="split wide-right">
+      <div class="reveal">
+        <span class="tag">De la operación al directorio</span>
+        <h2>Informe al directorio <em>desde la misma información.</em></h2>
+        <p class="lead">El informe al directorio sale de la información que se gestiona a diario: estado del modelo, riesgo residual, actividades, alertas, controles y recomendaciones, con trazabilidad hasta la evidencia.</p>
+        <div class="actions" style="margin-top:28px">
+          <a href="/demo" class="btn btn-secondary" data-demo-open data-demo-ruta="?perfil=mf#/reportes" data-track="board_report_view" data-ubicacion="home_directorio">Ver reporte demo</a>
+        </div>
+      </div>
+      <figure class="reveal">
+        <div class="ui" role="img" aria-label="Vista previa del informe semestral al directorio con datos ilustrativos de una empresa ficticia.">
+          <div class="ui-bar"><b>Informe semestral al Directorio</b> · Cordillera Logística Demo S.A.<span class="ui-badge">Datos ilustrativos</span></div>
+          <div class="ui-body">
+            <div class="ui-row k4">
+              <div class="ui-card"><span class="ui-k">Estado del modelo</span><span class="ui-v">81%</span><span class="ui-s">controles efectivos</span></div>
+              <div class="ui-card"><span class="ui-k">Riesgo residual alto</span><span class="ui-v">3</span><span class="ui-s">riesgos</span></div>
+              <div class="ui-card"><span class="ui-k">Plan anual</span><span class="ui-v">68%</span><span class="ui-s">avance</span></div>
+              <div class="ui-card"><span class="ui-k">Denuncias</span><span class="ui-v">11</span><span class="ui-s">cierre prom. 24 días</span></div>
+            </div>
+            <div class="ui-card report">
+              <div><h5>Controles con observaciones</h5><ol><li>C-PR-02 · Cláusulas MPD en contratos</li><li>C-PR-04 · Capacitación anual</li><li>C-PR-11 · Bitácora con autoridades</li></ol></div>
+              <div><h5>Recomendaciones</h5><ol><li>Rediseñar el control C-PR-11 e incorporarlo al flujo de agenda.</li><li>Cerrar la brecha de capacitación en turnos de bodega.</li><li>Regularizar cláusulas MPD en contratos de proveedores.</li></ol></div>
+            </div>
+          </div>
+        </div>
+        <figcaption class="ui-caption">Reporte de la demo · empresa ficticia y datos ilustrativos.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 7. EMPIEZA CON EL ALCANCE QUE NECESITAS — sin pricing; no prometer reutilización de controles (§3) -->
+<section id="alcance">
+  <div class="container narrow" style="text-align:center">
+    <div class="reveal">
+      <span class="tag">Alcance</span>
+      <h2>Empieza con el alcance <em>que necesitas.</em></h2>
+      <p class="lead" style="margin:0 auto">Puedes comenzar por MPD, protección de datos u otro frente disponible y ampliar después dentro de la misma plataforma. Al crecer, se mantienen:</p>
+      <div class="keep" style="justify-content:center"><span>Usuarios</span><span>Responsables</span><span>Panel</span><span>Alertas</span><span>Documentos</span><span>Capacitación</span><span>Reporting</span></div>
+      <div class="actions" style="justify-content:center;margin-top:32px"><a href="/cotizar" class="btn btn-primary" data-track="quote_click" data-ubicacion="home_alcance">Cotizar mi solución</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. TECNOLOGÍA, SEGURIDAD Y CONFIANZA — sin credenciales Microsoft ni arquitectura no validada (§9).
+     PENDIENTE W-IT: credenciales verificadas de W-IT (vigencia y atribución) para mostrar aquí. -->
+<section id="confianza" class="band">
+  <div class="container">
+    <div class="split top">
+      <div class="reveal">
+        <span class="tag">Tecnología, seguridad y confianza</span>
+        <h2>Información técnica <em>para TI y procurement</em></h2>
+        <p class="lead">Compliance 360° es una aplicación web propia de RegulaTec by W-IT, multi-cliente, implementada y operada por el equipo de W-IT. La información técnica para evaluarla se publica en nuestro centro de confianza a medida que se valida.</p>
+        <div class="actions" style="margin-top:28px"><a href="/confianza" class="btn btn-secondary">Ver confianza y seguridad</a></div>
       </div>
       <div class="reveal">
-        <div class="aside-box">
-          <h3>Un solo sistema para todos tus frentes regulatorios</h3>
-          <p>Partimos por el frente de mayor prioridad para tu organización y sumamos los demás sobre la misma base de obligaciones, riesgos, controles y evidencia.</p>
-          <div class="aside-list">
-            <div><svg class="check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Un inventario único de obligaciones y su origen normativo</div>
-            <div><svg class="check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Controles reutilizables entre normas que exigen lo mismo</div>
-            <div><svg class="check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Responsables, alertas y planes de acción en la operación</div>
-            <div><svg class="check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Reporting consolidado para gerencias y directorio</div>
-          </div>
-          <a href="#diagnostico" class="btn-primary">Solicitar diagnóstico sin costo<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
-        </div>
+        <ul class="checklist">
+          <li>Plataforma propia, desarrollada e implementada por W-IT.</li>
+          <li>Perfiles por rol: prevención de delitos, protección de datos y gerencia general.</li>
+          <li>Demo pública con empresa, personas y datos ficticios.</li>
+          <li>Centro de confianza con hosting, seguridad, accesos, continuidad y término del servicio.</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- FRENTES REGULATORIOS — texto descriptivo; el detalle jurídico vive en cada página propia (revisión Dirección Legal). -->
-<section id="frentes" class="band">
+<!-- PREGUNTAS FRECUENTES — solo respuestas confirmadas por Producto o con dato central -->
+<section id="faq">
   <div class="container">
-    <div class="section-head reveal">
-      <span class="tag">Soluciones</span>
-      <h2 class="section-title">Frentes regulatorios que gestionamos</h2>
-      <p class="section-sub">Cada frente tiene su propia normativa, pero todos se apoyan en la misma metodología y el mismo sistema de control y evidencia.</p>
-    </div>
-    <div class="fronts-grid reveal">
-      <article class="front-card">
-        <div class="front-norm">Ley 21.719</div>
-        <h3 class="front-title">Protección de datos personales</h3>
-        <p class="front-text">Registro de actividades de tratamiento, bases de licitud, procedimiento de derechos de los titulares, gestión de incidentes, relación con encargados y evidencia de cada decisión.</p>
-        <div class="front-tags"><span>Registro de tratamientos</span><span>Derechos</span><span>Incidentes</span><span>DPO</span></div>
-        <a class="link-arrow" href="/ley-21719-chile.html">Ver frente<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
-      </article>
-      <article class="front-card">
-        <div class="front-norm">Ley 20.393</div>
-        <h3 class="front-title">Prevención de delitos</h3>
-        <p class="front-text">Modelo de Prevención de Delitos operativo: matriz de riesgos penales y controles, canal de denuncias, investigaciones internas, capacitación y reporte periódico al directorio.</p>
-        <div class="front-tags"><span>MPD</span><span>Matriz de riesgos</span><span>Denuncias</span><span>Capacitación</span></div>
-        <a class="link-arrow" href="/modelo-prevencion-delitos-chile.html">Ver frente<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
-      </article>
-      <article class="front-card">
-        <div class="front-norm">LA/FT</div>
-        <h3 class="front-title">Prevención de lavado de activos y financiamiento del terrorismo</h3>
-        <p class="front-text">Para organizaciones con giro financiero o que manejan fondos de terceros: debida diligencia y perfil de riesgo de clientes, verificación contra listas PEP y restringidas, monitoreo de operaciones y registro de alertas.</p>
-        <div class="front-tags"><span>KYC</span><span>Listas PEP</span><span>Monitoreo</span></div>
-        <a class="link-arrow" href="/prevencion-la-ft-chile.html">Ver frente<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
-      </article>
-      <article class="front-card">
-        <div class="front-norm">ISO 37001 · ISO 37301</div>
-        <h3 class="front-title">Antisoborno y sistemas de gestión de compliance</h3>
-        <p class="front-text">Diseño e implementación del sistema de gestión, auditoría interna y preparación para la certificación que otorga un organismo certificador independiente.</p>
-        <div class="front-tags"><span>Antisoborno</span><span>Sistema de gestión</span><span>Auditoría interna</span></div>
-        <a class="link-arrow" href="/iso-37001-37301-chile.html">Ver frente<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
-      </article>
-      <article class="front-card">
-        <div class="front-norm">Ética e integridad</div>
-        <h3 class="front-title">Ética, denuncias y relación con terceros</h3>
-        <p class="front-text">Canal de denuncias con investigación trazable, conflictos de interés, regalos e invitaciones, interacción con funcionarios públicos y debida diligencia de proveedores y socios.</p>
-        <div class="front-tags"><span>Canal de denuncias</span><span>Conflictos de interés</span><span>Terceros</span></div>
-        <a class="link-arrow" href="#plataforma">Ver capacidades<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
-      </article>
-      <article class="front-card">
-        <div class="front-norm">Gobierno corporativo</div>
-        <h3 class="front-title">Compliance normativo y GRC</h3>
-        <p class="front-text">Gobierno, riesgo y cumplimiento integrados: políticas con control de versiones, comités y actas, indicadores y reporte consolidado de riesgos legales y regulatorios al directorio.</p>
-        <div class="front-tags"><span>GRC</span><span>Comités</span><span>Reporting</span></div>
-        <a class="link-arrow" href="/compliance-normativo-chile.html">Ver frente<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
-      </article>
-      <article class="front-card is-wide">
-        <div>
-          <div class="front-norm">Normativa sectorial y nuevas obligaciones</div>
-          <h3 class="front-title">¿Tu industria tiene un regulador propio?</h3>
-          <p class="front-text">Levantamos las obligaciones específicas de tu sector y las incorporamos al mismo inventario de obligaciones, riesgos y controles. Cuando aparece una regulación nueva, se suma al sistema existente en vez de partir de cero.</p>
-        </div>
-        <a class="btn-secondary" href="#diagnostico">Conversemos tu caso</a>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- PLATAFORMA — "Qué queda funcionando" (§4.3 aprobado) + capacidades.
-     PENDIENTE W-IT (bloqueo "Titularidad de los componentes"): no se usa "plataforma propia". -->
-<section id="plataforma">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="tag">Qué queda funcionando</span>
-      <h2 class="section-title">Un sistema de trabajo,<br/><em>no una carpeta de políticas</em></h2>
-      <p class="section-sub">No nos quedamos en las políticas. Convertimos las obligaciones en un sistema de trabajo con responsables, controles, alertas, planes de acción, evidencia y reporting que puede auditarse.</p>
-    </div>
-    <div class="plat-layout">
-      <div class="reveal">
-        <div class="modules">
-          <div class="module"><div class="module-icon"><svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div><div class="module-title">Inventario de obligaciones</div><div class="module-desc">Cada obligación con su fuente normativa, área responsable y controles asociados.</div></div>
-          <div class="module"><div class="module-icon"><svg viewBox="0 0 24 24"><path d="M18 20V10M12 20V4M6 20v-6"/></svg></div><div class="module-title">Matriz de riesgos y controles</div><div class="module-desc">Probabilidad, impacto, controles preventivos y detectivos, responsables y revisión periódica.</div></div>
-          <div class="module"><div class="module-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="module-title">Denuncias e investigaciones</div><div class="module-desc">Canal con opción de anonimato, expediente por caso y plazos por etapa.</div></div>
-          <div class="module"><div class="module-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><div class="module-title">Terceros y conflictos de interés</div><div class="module-desc">Debida diligencia, declaraciones periódicas, regalos e interacción con funcionarios públicos.</div></div>
-          <div class="module"><div class="module-icon"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div><div class="module-title">Gestión documental y normativa</div><div class="module-desc">Políticas y procedimientos con versión, vigencia y aprobador.</div></div>
-          <div class="module"><div class="module-icon"><svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div><div class="module-title">Capacitación y difusión</div><div class="module-desc">Plan anual por audiencia, asistencia, evaluación y alertas de pendientes.</div></div>
-          <div class="module"><div class="module-icon"><svg viewBox="0 0 24 24"><path d="M22 17H2a3 3 0 0 0 3-3V9a7 7 0 0 1 14 0v5a3 3 0 0 0 3 3zm-8.27 4a2 2 0 0 1-3.46 0"/></svg></div><div class="module-title">Alertas y planes de acción</div><div class="module-desc">Controles vencidos, plazos por cumplir y acciones con responsable y fecha.</div></div>
-          <div class="module"><div class="module-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div><div class="module-title">Comités y reporting</div><div class="module-desc">Actas, acuerdos y tableros consolidados para gerencias y directorio.</div></div>
-        </div>
-        <p class="plat-note">RegulaTec by W-IT integra criterio legal, procesos y tecnología para implementar el cumplimiento sobre la infraestructura que la organización ya utiliza. Cuando corresponde, se integra con Microsoft 365 y Power Platform.</p>
-      </div>
-      <div class="screens reveal">
-        <div class="screen-box">
-          <div class="screen-label"><span>Panel de riesgos legales y regulatorios</span><span class="demo-badge">Vista demo · datos ilustrativos</span></div>
-          <div class="screen-content">
-            <div class="screen-stat"><div class="screen-stat-val green">81%</div><div class="screen-stat-label">Controles efectivos</div></div>
-            <div class="screen-stat"><div class="screen-stat-val amber">4</div><div class="screen-stat-label">Riesgos altos</div></div>
-            <div class="screen-stat"><div class="screen-stat-val">17</div><div class="screen-stat-label">Acciones abiertas</div></div>
-          </div>
-          <div class="screen-bars">
-            <div class="bar-item"><span class="bar-label">Protección de datos</span><div class="bar-track"><div class="bar-fill" style="width:64%;background:#fbbf24"></div></div><span class="bar-pct">64%</span></div>
-            <div class="bar-item"><span class="bar-label">Prevención de delitos</span><div class="bar-track"><div class="bar-fill" style="width:88%;background:#4ade80"></div></div><span class="bar-pct">88%</span></div>
-            <div class="bar-item"><span class="bar-label">LA/FT</span><div class="bar-track"><div class="bar-fill" style="width:76%;background:#4ade80"></div></div><span class="bar-pct">76%</span></div>
-            <div class="bar-item"><span class="bar-label">Antisoborno</span><div class="bar-track"><div class="bar-fill" style="width:41%;background:#f87171"></div></div><span class="bar-pct">41%</span></div>
-          </div>
-        </div>
-        <div class="screen-box">
-          <div class="screen-label"><span>Evidencia por control</span><span class="demo-badge">Vista demo · datos ilustrativos</span></div>
-          <div class="screen-content">
-            <div class="screen-stat"><div class="screen-stat-val">126</div><div class="screen-stat-label">Obligaciones</div></div>
-            <div class="screen-stat"><div class="screen-stat-val">58</div><div class="screen-stat-label">Controles</div></div>
-            <div class="screen-stat"><div class="screen-stat-val green">312</div><div class="screen-stat-label">Evidencias</div></div>
-          </div>
-          <div class="screen-bars">
-            <div class="bar-item"><span class="bar-label">Controles al día</span><div class="bar-track"><div class="bar-fill" style="width:82%;background:#4ade80"></div></div><span class="bar-pct">82%</span></div>
-            <div class="bar-item"><span class="bar-label">Capacitación anual</span><div class="bar-track"><div class="bar-fill" style="width:69%;background:#fbbf24"></div></div><span class="bar-pct">69%</span></div>
-            <div class="bar-item"><span class="bar-label">Acciones cerradas</span><div class="bar-track"><div class="bar-fill" style="width:73%;background:#b89a5a"></div></div><span class="bar-pct">46/63</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="demo-cta reveal" id="demo">
-      <p><b>Explora la plataforma por dentro.</b> Navega como un usuario por una empresa ficticia: matriz de riesgos, controles, alertas, canal de denuncias, protección de datos y reportes. Sin registro.</p>
-      <a href="/demo/" class="btn-primary" data-demo-open>Abrir demo interactiva<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<!-- RUTA COMERCIAL (§5). PENDIENTE W-IT: ficha del Diagnóstico (quién califica, alcance, número máximo
-     de áreas, insumos, plazos, entregables, vigencia). Con el nuevo alcance, la ficha debe definir
-     además cuántos frentes regulatorios cubre. Mientras tanto no se usa la palabra "completo". -->
-<section id="ruta" class="band">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="tag">Qué contratas primero y qué recibes</span>
-      <h2 class="section-title">Una ruta clara, en cuatro etapas</h2>
-      <p class="section-sub">Partes sin costo, decides con información y solo cotizas lo que vas a implementar.</p>
-    </div>
-    <div class="route reveal">
-      <div class="route-step">
-        <div class="route-num">01</div>
-        <h3 class="route-title">Evaluación inicial</h3>
-        <span class="route-price">Sin costo</span>
-        <p class="route-text">Conversación de aproximadamente 30 minutos para verificar encaje y recopilar antecedentes.</p>
-      </div>
-      <div class="route-step is-key">
-        <div class="route-num">02</div>
-        <h3 class="route-title">Diagnóstico</h3>
-        <span class="route-price">Sin costo para organizaciones calificadas</span>
-        <p class="route-text">Levantamiento, análisis de brechas, priorización e informe ejecutivo.</p>
-      </div>
-      <div class="route-step">
-        <div class="route-num">03</div>
-        <h3 class="route-title">Implementación</h3>
-        <span class="route-price">Cotizada</span>
-        <p class="route-text">Controles, responsables, flujos, evidencia, integraciones y reporting.</p>
-      </div>
-      <div class="route-step">
-        <div class="route-num">04</div>
-        <h3 class="route-title">Operación continua</h3>
-        <span class="route-price">Cotizada</span>
-        <p class="route-text">Seguimiento, actualización y apoyo especializado.</p>
-      </div>
-    </div>
-    <div class="route-foot reveal">
-      <p>El Diagnóstico no constituye auditoría legal ni implementación, y no incluye revisión contractual.</p>
-      <a href="#diagnostico" class="btn-primary">Solicitar diagnóstico sin costo<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<!-- METODOLOGÍA DE CINCO PASOS — activo protegido (nota técnica §3): se conserva tal cual y gana protagonismo. -->
-<section id="como-trabajamos">
-  <div class="container">
-    <div class="method-layout">
-      <div class="reveal">
-        <span class="tag">Metodología</span>
-        <h2 class="section-title">Cómo trabajamos,<br/><em>en cinco pasos</em></h2>
-        <div class="divider"></div>
-        <p class="section-sub">La misma metodología para cualquier frente regulatorio. Se adapta al tamaño, la industria y el nivel de avance de cada organización, y deja un sistema defendible frente a auditorías, directorios y terceros.</p>
-        <div style="margin-top:28px;"><a href="#diagnostico" class="btn-primary">Empezar por el diagnóstico<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a></div>
-      </div>
-      <div class="method-steps reveal">
-        <div class="method-step"><span class="method-idx">01</span><div><div class="method-name">Levantamiento</div><div class="method-text">Levantamiento y diagnóstico de brechas regulatorias y de madurez tecnológica.</div></div></div>
-        <div class="method-step"><span class="method-idx">02</span><div><div class="method-name">Plan y priorización</div><div class="method-text">Plan de trabajo, priorización de riesgos y diseño del sistema de cumplimiento.</div></div></div>
-        <div class="method-step"><span class="method-idx">03</span><div><div class="method-name">Implementación y formalización</div><div class="method-text">Implementación de controles, capacitación y formalización con trazabilidad.</div></div></div>
-        <div class="method-step"><span class="method-idx">04</span><div><div class="method-name">Auditoría interna y verificación</div><div class="method-text">Auditoría interna, verificación de evidencias y mejora continua del sistema.</div></div></div>
-        <div class="method-step"><span class="method-idx">05</span><div><div class="method-name">Preparación para certificación</div><div class="method-text">Preparación para certificación, revisión externa o fortalecimiento del programa.</div></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SERVICIOS CONTINUOS — PENDIENTE revisión jurídica de cuándo es obligatorio designar un DPO (FAQ 6): no se afirma aquí. -->
-<section id="continuidad" class="band">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="tag">Operación continua</span>
-      <h2 class="section-title">Funciones especializadas, sin armar la estructura interna</h2>
-      <p class="section-sub">Para organizaciones que necesitan sostener el sistema en el tiempo con apoyo experto.</p>
-    </div>
-    <div class="cont-grid reveal">
-      <div class="cont-card">
-        <h3>DPO as a Service</h3>
-        <p>Delegado de protección de datos externo que gestiona de forma continua las obligaciones de privacidad, los derechos de los titulares y la relación con las áreas que tratan datos.</p>
-        <a class="link-arrow" href="/dpo-as-a-service-chile.html">Conocer el servicio<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
-      </div>
-      <div class="cont-card">
-        <h3>Compliance Officer as a Service</h3>
-        <p>Oficial de cumplimiento externo, con dedicación parcial o completa, para organizaciones que necesitan la función sin una estructura interna dedicada.</p>
-        <a class="link-arrow" href="/cco-as-a-service-chile.html">Conocer el servicio<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
-      </div>
-      <div class="cont-card">
-        <h3>Monitoreo y actualización</h3>
-        <p>Seguimiento de indicadores, revisión periódica de la matriz de riesgos, incorporación de cambios normativos y apoyo en auditorías internas.</p>
-        <a class="link-arrow" href="#diagnostico">Consultar<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- EMPRESA Y DIRECCIÓN LEGAL (§4.4 y §4.6 — copy aprobado). Atribución institucional, sin personas identificables.
-     PENDIENTE W-IT: franja de partner Microsoft, certificaciones vigentes y su titular. -->
-<section id="empresa">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="tag">Empresa</span>
-      <h2 class="section-title">RegulaTec by W-IT</h2>
-      <div class="divider"></div>
-    </div>
-    <div class="company-grid reveal">
-      <div>
-        <div class="company-label">Respaldo empresarial y tecnología</div>
-        <p>RegulaTec by W-IT integra criterio legal, procesos y tecnología para implementar el cumplimiento sobre la infraestructura que la organización ya utiliza. Cuando corresponde, se integra con Microsoft 365 y Power Platform.</p>
-        <p>RegulaTec lidera la propuesta de compliance y GRC. W-IT aporta el respaldo empresarial: desarrollo, implementación, transformación digital, ciberseguridad y experiencia Microsoft.</p>
-      </div>
-      <div>
-        <div class="company-label">Dirección Legal y de Compliance</div>
-        <p>El criterio jurídico de cada implementación y de cada contenido regulatorio publicado es revisado por la Dirección Legal y de Compliance de RegulaTec by W-IT.</p>
-        <div class="company-label" style="margin-top:24px;">Capacidad tecnológica</div>
-        <p style="color:var(--gray);font-size:.84rem;">W-IT aporta el equipo de implementación: desarrollo, integración, ciberseguridad e infraestructura Microsoft.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SECTORES — descriptivo (exigencia regulatoria por industria); no declara clientes. -->
-<section id="sectores" class="band" style="padding:80px 0;">
-  <div class="container">
-    <div class="section-head center reveal">
-      <span class="tag">Industrias</span>
-      <h2 class="section-title" style="font-size:clamp(1.7rem,3vw,2.4rem)">Industrias con alta exigencia regulatoria</h2>
-    </div>
-    <div class="sectors reveal">
-      <div class="sector"><div class="sector-icon"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 4v5M15 4v5"/></svg></div><span class="sector-name">Banca y finanzas</span><span class="sector-frentes">LA/FT · Datos · Delitos</span></div>
-      <div class="sector"><div class="sector-icon"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01M8 6h8M8 10h8M8 14h5"/></svg></div><span class="sector-name">Fintech y pagos</span><span class="sector-frentes">LA/FT · Datos · Terceros</span></div>
-      <div class="sector"><div class="sector-icon"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></div><span class="sector-name">Retail y consumo</span><span class="sector-frentes">Datos · Delitos · Terceros</span></div>
-      <div class="sector"><div class="sector-icon"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><span class="sector-name">Salud</span><span class="sector-frentes">Datos sensibles · Sectorial</span></div>
-      <div class="sector"><div class="sector-icon"><svg viewBox="0 0 24 24"><path d="M2 20h20M4 20V10l8-6 8 6v10"/><path d="M9 20v-6h6v6"/></svg></div><span class="sector-name">Infraestructura e industria</span><span class="sector-frentes">Delitos · Antisoborno · Terceros</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- RECURSOS Y ACTUALIDAD -->
-<section id="recursos">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="tag">Recursos</span>
-      <h2 class="section-title">Guías para entender cada frente</h2>
-      <p class="section-sub">Contenido regulatorio con fuentes citadas y revisión de la Dirección Legal y de Compliance.</p>
-    </div>
-    <div class="res-grid reveal">
-      <a class="res-card" href="/ley-21719-chile.html"><span class="res-kind">Guía · Protección de datos</span><span class="res-title">Ley 21.719: qué exige y cómo implementarla</span><span class="res-text">Obligaciones, evidencia y estado regulatorio actualizado.</span></a>
-      <a class="res-card" href="/ley-20393-chile.html"><span class="res-kind">Guía · Prevención de delitos</span><span class="res-title">Ley 20.393: responsabilidad penal de las personas jurídicas</span><span class="res-text">Qué establece la ley y el rol del Modelo de Prevención de Delitos.</span></a>
-      <a class="res-card" href="/compliance-normativo-chile.html"><span class="res-kind">Guía · GRC</span><span class="res-title">Compliance normativo en Chile</span><span class="res-text">Qué es y cómo llevarlo a la operación de la empresa.</span></a>
-      <a class="res-card" href="/iso-37001-37301-chile.html"><span class="res-kind">Guía · Estándares</span><span class="res-title">ISO 37001 e ISO 37301</span><span class="res-text">Sistemas de gestión antisoborno y de compliance.</span></a>
-      <a class="res-card" href="/sistema-cumplimiento-empresas.html"><span class="res-kind">Guía · Implementación</span><span class="res-title">Sistema de cumplimiento para empresas</span><span class="res-text">Diferencia entre un sistema operativo y una carpeta de políticas.</span></a>
-      <a class="res-card" href="/compliance-360-microsoft.html"><span class="res-kind">Guía · Tecnología</span><span class="res-title">Compliance sobre Microsoft 365 y Power Platform</span><span class="res-text">Cómo se apoya el cumplimiento en la infraestructura existente.</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ — solo respuestas PUBLICABLES (§6). Pendientes no publicadas: plazos por etapa (#3), obligatoriedad del
-     Modelo de Prevención de Infracciones (#5), DPO (#6), datos y licencias (#7), quién factura (#8). -->
-<section id="faq" class="band">
-  <div class="container">
-    <div class="section-head center reveal">
-      <span class="tag">FAQ</span>
-      <h2 class="section-title" style="font-size:clamp(1.7rem,3vw,2.4rem)">Preguntas frecuentes</h2>
-    </div>
+    <div class="section-head center reveal"><span class="tag">FAQ</span><h2>Preguntas frecuentes</h2></div>
     <div class="faq reveal">
-      <details>
-        <summary>¿Qué contrato primero y qué recibo?</summary>
-        <div class="faq-a"><p>Partes con una evaluación inicial sin costo, una conversación de aproximadamente 30 minutos para verificar encaje y recopilar antecedentes. Luego viene el Diagnóstico, sin costo para organizaciones calificadas, con levantamiento, análisis de brechas, priorización e informe ejecutivo. La implementación y la operación continua se cotizan.</p></div>
-      </details>
-      <details>
-        <summary>¿Qué parte es consultoría, qué parte implementación y qué parte tecnología?</summary>
-        <div class="faq-a"><p>La consultoría aporta el criterio legal: qué obligaciones aplican, cómo se evalúa su riesgo y qué controles corresponden, con revisión de la Dirección Legal y de Compliance. La implementación lleva eso a la operación: procesos, responsables, flujos y formalización. La tecnología es el sistema donde viven los controles, las alertas, la evidencia y el reporting, sobre la infraestructura que la organización ya utiliza.</p></div>
-      </details>
-      <details>
-        <summary>¿Qué frentes regulatorios abordan?</summary>
-        <div class="faq-a"><p>Protección de datos personales (Ley 21.719), prevención de delitos (Ley 20.393), prevención de lavado de activos y financiamiento del terrorismo, antisoborno y sistemas de gestión de compliance (ISO 37001 e ISO 37301), ética y canal de denuncias, y la normativa sectorial que aplique a tu industria.</p><p>Partimos por el frente de mayor prioridad y sumamos los demás sobre el mismo sistema de obligaciones, riesgos, controles y evidencia.</p></div>
-      </details>
-      <details>
-        <summary>¿Cuándo entra en vigencia la Ley 21.719?</summary>
-        <div class="faq-a"><p>El 15 de octubre de 2027. La Ley 21.855, publicada en el Diario Oficial el 23 de noviembre de 2026, postergó la fecha original del 1 de diciembre de 2026 y amplió el Consejo Directivo de la Agencia de Protección de Datos Personales de tres a cinco integrantes. Las obligaciones de la Ley 21.719 no cambian.</p><p>Los entregables —registro de actividades de tratamiento, controles, evidencia, procedimiento de derechos— tienen valor operativo con independencia de la fecha.</p></div>
-      </details>
-      <details>
-        <summary>¿En qué se diferencia de una asesoría que entrega documentos?</summary>
-        <div class="faq-a"><p>No nos quedamos en las políticas. Convertimos las obligaciones en un sistema de trabajo con responsables, controles, alertas, planes de acción, evidencia y reporting que puede auditarse.</p></div>
-      </details>
+      <details><summary>¿Qué es Compliance 360°?</summary><div class="faq-a"><p>Es la plataforma de RegulaTec by W-IT para gestionar controles, responsables, evidencia, planes de mantención, alertas y reporting de cumplimiento, con implementación legal y tecnológica especializada. Hoy opera el Modelo de Prevención de Delitos, la protección de datos personales y el canal de denuncias.</p></div></details>
+      <details><summary>¿Qué significa “360°”?</summary><div class="faq-a"><p>El ciclo completo de cumplimiento: obligación, riesgo, control, responsable, prueba de efectividad, evidencia, plan de mantención, alerta, reporting y directorio. Describe profundidad operacional, no la cantidad de normas.</p></div></details>
+      <details><summary>¿Puedo empezar por un solo frente?</summary><div class="faq-a"><p>Sí. Puedes partir por el frente más prioritario y ampliar después dentro de la misma plataforma, manteniendo usuarios, responsables, panel, alertas, documentos, capacitación y reporting.</p></div></details>
+      <details><summary>¿Es solo software?</summary><div class="faq-a"><p>No. Un equipo legal, de compliance y de tecnología entiende tu contexto, configura la plataforma, la prueba con tus responsables y te acompaña en la operación.</p></div></details>
+      <details><summary>¿Cuándo entra en vigencia la Ley 21.719?</summary><div class="faq-a"><p>El <span data-reg="ley21719.vigencia">15 de octubre de 2027</span>. La <span data-reg="ley21719.ley_postergacion">Ley 21.855</span>, publicada el <span data-reg="ley21719.publicacion_postergacion">23 de noviembre de 2026</span>, postergó la fecha original del <span data-reg="ley21719.vigencia_original">1 de diciembre de 2026</span>.</p><p>Ver <a href="/ley-21719-chile.html">Ley 21.719: qué exige y cómo gestionarla</a>.</p></div></details>
+      <details><summary>¿La demo usa datos reales?</summary><div class="faq-a"><p>No. La empresa, las personas y los datos de la demo son ficticios. No ingreses información real en ella.</p></div></details>
     </div>
   </div>
 </section>
 
-<!-- CTA FINAL -->
+<!-- 9. DEMO + CONVERSIÓN -->
 <section id="contacto">
   <div class="container">
     <div class="cta-box reveal">
-      <p class="cta-eyebrow">El cumplimiento no se trata de tener documentos.</p>
-      <h2 class="cta-title">Se trata de poder demostrarlo.</h2>
-      <p class="cta-sub">Solicita un diagnóstico y conoce qué obligaciones aplican a tu organización, dónde están las brechas y por dónde conviene partir.</p>
-      <div class="cta-actions">
-        <a href="#diagnostico" class="btn-primary">Solicitar diagnóstico sin costo<svg viewBox="0 0 14 14"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
-        <a href="https://wa.me/56934530393?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20gesti%C3%B3n%20de%20riesgos%20legales%20y%20regulatorios" class="btn-secondary" target="_blank" rel="noopener" data-wa="cta_final">Escribir por WhatsApp</a>
+      <span class="eyebrow">Siguiente paso</span>
+      <h2>Explorar la demo <em>o solicitar una cotización</em></h2>
+      <p class="lead">Explora una empresa ficticia sin registro, o pide una cotización para tu organización.</p>
+      <div class="actions">
+        <a href="/demo" class="btn btn-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="home_cta_final">Explorar la plataforma</a>
+        <a href="/cotizar" class="btn btn-primary" data-track="quote_click" data-ubicacion="home_cta_final">Cotizar mi solución</a>
       </div>
-      <div class="contact-chips">
-        <a href="mailto:ventas@regulatec.cl">ventas@regulatec.cl</a>
-        <a href="tel:+56934530393">+56 9 3453 0393</a>
-      </div>
+      <p class="microcopy" style="margin:16px auto 0">No necesitas tener el alcance definido. Te ayudamos a identificar la configuración adecuada para tu organización.</p>
     </div>
   </div>
 </section>
@@ -898,30 +506,29 @@
 <footer class="rt-footer">
   <div class="rt-footer-grid">
     <div class="rt-footer-brand">
-      <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" />
-      <p>Gestión de riesgos legales y regulatorios: convertimos obligaciones en controles, responsables y evidencia que se puede demostrar.</p>
+      <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" width="92" height="30" loading="lazy" />
+      <p>Plataforma Compliance 360°: controles, responsables, evidencia, planes, alertas y reporting, con implementación legal y tecnológica especializada.</p>
+    </div>
+    <div>
+      <h4>Plataforma</h4>
+      <ul>
+        <li><a href="/plataforma-compliance-360">Compliance 360°</a></li>
+        <li><a href="/demo">Demo interactiva</a></li>
+        <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+        <li><a href="/confianza">Confianza y seguridad</a></li>
+        <li><a href="/cotizar">Cotizar mi solución</a></li>
+      </ul>
     </div>
     <div>
       <h4>Soluciones</h4>
       <ul>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos</a></li>
         <li><a href="/ley-21719-chile.html">Protección de datos personales</a></li>
-        <li><a href="/modelo-prevencion-delitos-chile.html">Prevención de delitos</a></li>
-        <li><a href="/prevencion-la-ft-chile.html">Prevención LA/FT</a></li>
-        <li><a href="/iso-37001-37301-chile.html">ISO 37001 · ISO 37301</a></li>
-        <li><a href="/compliance-normativo-chile.html">Compliance normativo y GRC</a></li>
-        <li><a href="/dpo-as-a-service-chile.html">DPO as a Service</a></li>
-        <li><a href="/cco-as-a-service-chile.html">Compliance Officer as a Service</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>RegulaTec</h4>
-      <ul>
-        <li><a href="/#plataforma">Plataforma</a></li>
-        <li><a href="/#demo">Explora la plataforma</a></li>
-        <li><a href="/#como-trabajamos">Cómo trabajamos</a></li>
-        <li><a href="/#empresa">Empresa</a></li>
-        <li><a href="/#faq">Preguntas frecuentes</a></li>
-        <li><a href="/#diagnostico">Solicitar diagnóstico</a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias</a></li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
+        <li><a href="/recursos">Recursos</a></li>
+        <li><a href="/empresa">Empresa</a></li>
       </ul>
     </div>
     <div>
@@ -940,172 +547,39 @@
     <span>© 2026 RegulaTec by W-IT. RegulaTec by W-IT es una marca operada por W-IT Products SpA.</span>
     <span>Santiago, Chile</span>
   </div>
+  <div class="mobile-cta" aria-label="Acciones principales">
+    <a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="barra_movil">Explorar</a>
+    <a href="/cotizar" data-track="quote_click" data-ubicacion="barra_movil">Cotizar mi solución</a>
+  </div>
 </footer>
 
-<!-- COOKIE BANNER -->
-<div id="cookie-banner">
+<div id="cookie-banner" role="region" aria-label="Preferencias de cookies">
   <div class="cookie-inner">
-    <div class="cookie-text">
-      <h4>Usamos cookies para operar el sitio y medir su uso</h4>
-      <p>Las cookies opcionales solo se activan si las aceptas. Puedes aceptar todas, rechazar las opcionales o configurar tus preferencias. <a href="/politica-cookies.html" style="color:var(--gold);">Política de cookies</a>.</p>
-    </div>
+    <div><h4>Usamos cookies para operar el sitio y medir su uso</h4>
+      <p>Las cookies opcionales solo se activan si las aceptas. <a href="/politica-cookies.html">Política de cookies</a>.</p></div>
     <div class="cookie-btns">
-      <button class="cookie-btn-accept" onclick="setCookieConsent('all')">Aceptar todas</button>
-      <button class="cookie-btn-config" onclick="setCookieConsent('config')">Configurar</button>
-      <button class="cookie-btn-reject" onclick="setCookieConsent('essential')">Rechazar opcionales</button>
+      <button type="button" data-consent="all">Aceptar todas</button>
+      <button type="button" data-consent="config">Configurar</button>
+      <button type="button" data-consent="essential">Rechazar opcionales</button>
     </div>
   </div>
 </div>
 
-<a href="#diagnostico" class="mobile-cta-fixed">Solicitar diagnóstico sin costo</a>
-
-<a href="https://wa.me/56934530393?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20gesti%C3%B3n%20de%20riesgos%20legales%20y%20regulatorios" class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp con RegulaTec" data-wa="flotante">
-  <svg viewBox="0 0 24 24" width="27" height="27" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.112.554 4.1 1.523 5.824L.057 23.776a.5.5 0 00.609.676l6.337-1.662A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+<a href="https://wa.me/56934530393?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20plataforma%20Compliance%20360%C2%B0" class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp a RegulaTec">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.112.554 4.1 1.523 5.824L.057 23.776a.5.5 0 00.609.676l6.337-1.662A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
 </a>
 
-<!-- DEMO NAVEGABLE (popup). Datos 100% ficticios; se carga en iframe solo al abrirla. -->
-<div class="demo-modal" id="demoModal" role="dialog" aria-modal="true" aria-label="Demo de la plataforma RegulaTec" hidden>
+<!-- Demo en modal: iframe cargado solo al abrir. En mobile, "Explorar" abre /demo como página completa. -->
+<div class="demo-modal" id="demoModal" role="dialog" aria-modal="true" aria-label="Demo de la plataforma Compliance 360°" hidden>
   <div class="demo-modal__box">
-    <div class="demo-modal__bar"><span class="demo-modal__pill">Demo interactiva</span><span><strong>Vista demo · datos ilustrativos</strong><span class="long"> · empresa y personas ficticias, no ingreses información real</span></span>
+    <div class="demo-modal__bar"><span><strong>Vista demo · datos ilustrativos</strong> · empresa y personas ficticias; no ingreses información real</span>
+      <a href="/cotizar?origen=demo" data-track="quote_click" data-ubicacion="demo_modal">Cotizar mi solución →</a>
       <button type="button" class="demo-modal__close" data-demo-close aria-label="Cerrar demo">&times;</button></div>
-    <iframe title="Demo de la plataforma RegulaTec" data-src="/demo/" loading="lazy"></iframe>
+    <iframe title="Demo de la plataforma Compliance 360°" loading="lazy"></iframe>
   </div>
 </div>
 
-<script>
-  // Aparición progresiva de secciones
-  (function () {
-    if (!('IntersectionObserver' in window)) { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('visible'); }); return; }
-    var obs = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
-    }, { threshold: 0.08 });
-    document.querySelectorAll('.reveal').forEach(function (el) { obs.observe(el); });
-  })();
-
-  // Clics a WhatsApp (whatsapp_click — nota técnica §4.6)
-  document.querySelectorAll('[data-wa]').forEach(function (a) {
-    a.addEventListener('click', function () { if (window.rtTrack) rtTrack('whatsapp_click', { ubicacion: a.getAttribute('data-wa') }); });
-  });
-
-  // Formulario principal — envío server-side a /api/lead (nota técnica §4.4). Nunca mailto:.
-  (function () {
-    var form = document.getElementById('leadForm');
-    if (!form) return;
-    var btn = document.getElementById('btnSubmit');
-    var btnText = document.getElementById('btnSubmitText');
-    var errorBox = document.getElementById('form-error-msg');
-    var inicio = Date.now();
-    var iniciado = false;
-
-    form.addEventListener('focusin', function () {
-      if (iniciado) return;
-      iniciado = true;
-      if (window.rtTrack) rtTrack('form_start', { formulario: 'diagnostico_home' });
-    });
-
-    function textoDe(id) {
-      var el = document.getElementById(id);
-      return el ? el.textContent.replace(/\s+/g, ' ').trim() : '';
-    }
-
-    function mostrarError(msg) {
-      errorBox.innerHTML = msg + ' <button type="submit" style="background:none;border:none;text-decoration:underline;cursor:pointer;font:inherit;">Reintentar</button> o escríbanos a <a href="mailto:ventas@regulatec.cl">ventas@regulatec.cl</a>.';
-      errorBox.style.display = 'block';
-    }
-
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      errorBox.style.display = 'none';
-      if (!form.checkValidity()) { form.reportValidity(); return; }
-
-      var atrib = window.rtAtribucion ? rtAtribucion() : {};
-      var datos = {
-        contacto: document.getElementById('f-name').value.trim(),
-        organizacion: document.getElementById('f-company').value.trim(),
-        email: document.getElementById('f-email').value.trim(),
-        cargo: document.getElementById('f-cargo').value || '',
-        frente_interes: document.getElementById('f-frente').value || '',
-        telefono: '',
-        consentimiento_respuesta: document.getElementById('consent').checked,
-        consentimiento_marketing: false,
-        version_texto_consentimiento: document.getElementById('consent').dataset.version,
-        texto_consentimiento_respuesta: textoDe('consent-label'),
-        texto_consentimiento_marketing: '',
-        fuente: 'web',
-        canal: 'formulario_diagnostico_home',
-        pagina_origen: location.pathname,
-        utm_source: atrib.utm_source || '', utm_medium: atrib.utm_medium || '',
-        utm_campaign: atrib.utm_campaign || '', utm_content: atrib.utm_content || '',
-        utm_term: atrib.utm_term || '', referrer: atrib.referrer || '',
-        pagina_entrada: atrib.pagina_entrada || '',
-        website: document.getElementById('f-website').value,
-        ms_en_formulario: Date.now() - inicio
-      };
-
-      btn.disabled = true;
-      btnText.textContent = 'Enviando…';
-
-      fetch('/api/lead', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(datos)
-      }).then(function (r) {
-        return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, status: r.status, j: j }; });
-      }).then(function (res) {
-        if (!res.ok || !res.j.ok) throw res;
-        if (window.rtTrack) rtTrack('form_submit_success', { formulario: 'diagnostico_home' });
-        try { sessionStorage.setItem('rtLeadEnviado', '1'); } catch (x) {}
-        window.location.href = '/gracias.html';
-      }).catch(function (res) {
-        if (window.rtTrack) rtTrack('form_submit_error', { formulario: 'diagnostico_home', estado: (res && res.status) || 'red' });
-        btn.disabled = false;
-        btnText.textContent = 'Solicitar diagnóstico sin costo';
-        mostrarError(res && res.status === 429
-          ? 'Recibimos varias solicitudes seguidas. Espere unos minutos.'
-          : 'No pudimos enviar su solicitud.');
-      });
-    });
-  })();
-
-  // Banner de cookies
-  function setCookieConsent(type) {
-    if (window.rtConsent) rtConsent.set(type);
-    document.getElementById('cookie-banner').classList.remove('visible');
-  }
-  (function () {
-    var consent = null;
-    try { consent = localStorage.getItem('cookieConsent'); } catch (e) {}
-    if (!consent) setTimeout(function () { document.getElementById('cookie-banner').classList.add('visible'); }, 800);
-  })();
-
-  // Demo navegable (popup)
-  (function () {
-    var modal = document.getElementById('demoModal');
-    if (!modal) return;
-    var frame = modal.querySelector('iframe'), lastFocus = null;
-    function abrir(e) {
-      if (e) e.preventDefault();
-      lastFocus = document.activeElement;
-      if (!frame.getAttribute('src')) frame.setAttribute('src', frame.getAttribute('data-src'));
-      modal.hidden = false; modal.classList.add('is-open');
-      document.body.style.overflow = 'hidden';
-      modal.querySelector('[data-demo-close]').focus();
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({ event: 'demo_plataforma_abierta' });
-    }
-    function cerrar() {
-      modal.classList.remove('is-open'); modal.hidden = true;
-      document.body.style.overflow = '';
-      if (lastFocus) lastFocus.focus();
-    }
-    document.querySelectorAll('[data-demo-open]').forEach(function (a) { a.addEventListener('click', abrir); });
-    modal.querySelector('[data-demo-close]').addEventListener('click', cerrar);
-    modal.addEventListener('click', function (e) { if (e.target === modal) cerrar(); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && modal.classList.contains('is-open')) cerrar(); });
-    if (location.hash === '#demo') abrir();
-    window.addEventListener('hashchange', function () { if (location.hash === '#demo') abrir(); });
-  })();
-</script>
+<script src="/js/paginas.js" defer></script>
 <script src="/js/sitio.js" defer></script>
 </body>
 </html>

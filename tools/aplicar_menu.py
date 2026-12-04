@@ -15,7 +15,11 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 
 PAGINAS = [
     "index.html",
-    "assessment-tecnolegal.html", "cco-as-a-service-chile.html", "compliance-360-microsoft.html",
+    # Fase 1 — nuevas
+    "plataforma-compliance-360.html", "demo/index.html", "canal-denuncias.html", "cotizar.html",
+    "como-trabajamos.html", "confianza.html", "recursos.html", "empresa.html",
+    # Existentes
+    "assessment-tecnolegal.html", "cco-as-a-service-chile.html",
     "compliance-normativo-chile.html", "diagnostico-ley-21719.html", "dpo-as-a-service-chile.html",
     "iso-37001-37301-chile.html", "ley-20393-chile.html", "ley-21719-chile.html",
     "modelo-prevencion-delitos-chile.html", "multas-ley-21719-chile.html",
@@ -26,76 +30,78 @@ PAGINAS = [
 ]
 
 LOGO = "https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png"
+FLECHA = '<svg viewBox="0 0 14 14" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg>'
+CHEVRON = '<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg>'
 
+# Arquitectura de información objetivo (Brief Maestro §5). Menú corto:
+# Plataforma / Soluciones / Cómo trabajamos / Recursos / Empresa + "Explorar la plataforma" + "Cotizar mi solución".
+# Soluciones: solo frentes confirmados (MPD, Protección de datos, Canal de denuncias) + servicios continuos.
 NAV = f"""<nav class="rt-nav" aria-label="Menú principal">
   <a href="/" class="nav-brand">
-    <img src="{LOGO}" alt="RegulaTec by W-IT" />
-    <span class="nav-tagline">Gestión de riesgos legales y regulatorios</span>
+    <img src="{LOGO}" alt="RegulaTec by W-IT" width="140" height="46" />
+    <span class="nav-tagline">Plataforma Compliance 360°</span>
   </a>
   <ul class="rt-menu">
     <li>
-      <button type="button" aria-expanded="false" aria-haspopup="true">Soluciones<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
+      <button type="button" aria-expanded="false" aria-haspopup="true">Plataforma{CHEVRON}</button>
       <ul class="rt-sub">
-        <li class="rt-sub-label">Frentes regulatorios</li>
+        <li><a href="/plataforma-compliance-360">Compliance 360°<small>Qué es, capacidades y cómo opera</small></a></li>
+        <li><a href="/demo">Demo interactiva<small>Explora una empresa ficticia, sin registro</small></a></li>
+        <li><a href="/confianza">Confianza y seguridad<small>Información para TI y procurement</small></a></li>
+      </ul>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-haspopup="true">Soluciones{CHEVRON}</button>
+      <ul class="rt-sub">
+        <li class="rt-sub-label">Frentes disponibles</li>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos<small>Ley 20.393 · delitos económicos</small></a></li>
         <li><a href="/ley-21719-chile.html">Protección de datos personales<small>Ley 21.719</small></a></li>
-        <li><a href="/modelo-prevencion-delitos-chile.html">Prevención de delitos<small>Ley 20.393 · Modelo de Prevención de Delitos</small></a></li>
-        <li><a href="/prevencion-la-ft-chile.html">Prevención LA/FT<small>Debida diligencia, listas y monitoreo</small></a></li>
-        <li><a href="/iso-37001-37301-chile.html">Antisoborno y sistemas de compliance<small>ISO 37001 · ISO 37301</small></a></li>
-        <li><a href="/compliance-normativo-chile.html">Compliance normativo y GRC<small>Obligaciones, riesgos y controles</small></a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias<small>Flujo por etapas, plazos e identidad reservada</small></a></li>
         <li><hr /></li>
         <li class="rt-sub-label">Servicios continuos</li>
-        <li><a href="/dpo-as-a-service-chile.html">DPO as a Service</a></li>
-        <li><a href="/cco-as-a-service-chile.html">Compliance Officer as a Service</a></li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
       </ul>
     </li>
-    <li><a href="/#plataforma">Plataforma</a></li>
-    <li><a href="/demo/" class="rt-demo-link" data-demo-open>Explora la plataforma</a></li>
-    <li><a href="/#como-trabajamos">Cómo trabajamos</a></li>
-    <li>
-      <button type="button" aria-expanded="false" aria-haspopup="true">Recursos<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
-      <ul class="rt-sub">
-        <li><a href="/ley-21719-chile.html">Ley 21.719: qué exige y cómo implementarla</a></li>
-        <li><a href="/ley-20393-chile.html">Ley 20.393: responsabilidad penal de las personas jurídicas</a></li>
-        <li><a href="/compliance-normativo-chile.html">Compliance normativo en Chile</a></li>
-        <li><a href="/sistema-cumplimiento-empresas.html">Sistema de cumplimiento para empresas</a></li>
-        <li><a href="/compliance-360-microsoft.html">Compliance sobre Microsoft 365 y Power Platform</a></li>
-        <li><a href="/#faq">Preguntas frecuentes</a></li>
-      </ul>
-    </li>
-    <li><a href="/#empresa">Empresa</a></li>
-    <li class="rt-menu-cta"><a href="/#diagnostico">Solicitar diagnóstico sin costo</a></li>
+    <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+    <li><a href="/recursos">Recursos</a></li>
+    <li><a href="/empresa">Empresa</a></li>
+    <li class="rt-menu-cta is-ghost"><a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu_movil">Explorar la plataforma</a></li>
+    <li class="rt-menu-cta"><a href="/cotizar" data-track="quote_click" data-ubicacion="menu_movil">Cotizar mi solución</a></li>
   </ul>
-  <a href="/#diagnostico" class="rt-cta"><span class="rt-cta-long">Solicitar diagnóstico sin costo</span><span class="rt-cta-short">Diagnóstico sin costo</span><svg viewBox="0 0 14 14" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
+  <div class="rt-actions">
+    <a href="/demo" class="rt-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu">Explorar la plataforma</a>
+    <a href="/cotizar" class="rt-cta" data-track="quote_click" data-ubicacion="menu">Cotizar mi solución{FLECHA}</a>
+  </div>
   <button type="button" class="rt-burger" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
 </nav>"""
 
 FOOTER = f"""<footer class="rt-footer">
   <div class="rt-footer-grid">
     <div class="rt-footer-brand">
-      <img src="{LOGO}" alt="RegulaTec by W-IT" />
-      <p>Gestión de riesgos legales y regulatorios: convertimos obligaciones en controles, responsables y evidencia que se puede demostrar.</p>
+      <img src="{LOGO}" alt="RegulaTec by W-IT" width="92" height="30" loading="lazy" />
+      <p>Plataforma Compliance 360°: controles, responsables, evidencia, planes, alertas y reporting, con implementación legal y tecnológica especializada.</p>
+    </div>
+    <div>
+      <h4>Plataforma</h4>
+      <ul>
+        <li><a href="/plataforma-compliance-360">Compliance 360°</a></li>
+        <li><a href="/demo">Demo interactiva</a></li>
+        <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+        <li><a href="/confianza">Confianza y seguridad</a></li>
+        <li><a href="/cotizar">Cotizar mi solución</a></li>
+      </ul>
     </div>
     <div>
       <h4>Soluciones</h4>
       <ul>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos</a></li>
         <li><a href="/ley-21719-chile.html">Protección de datos personales</a></li>
-        <li><a href="/modelo-prevencion-delitos-chile.html">Prevención de delitos</a></li>
-        <li><a href="/prevencion-la-ft-chile.html">Prevención LA/FT</a></li>
-        <li><a href="/iso-37001-37301-chile.html">ISO 37001 · ISO 37301</a></li>
-        <li><a href="/compliance-normativo-chile.html">Compliance normativo y GRC</a></li>
-        <li><a href="/dpo-as-a-service-chile.html">DPO as a Service</a></li>
-        <li><a href="/cco-as-a-service-chile.html">Compliance Officer as a Service</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>RegulaTec</h4>
-      <ul>
-        <li><a href="/#plataforma">Plataforma</a></li>
-        <li><a href="/#demo">Explora la plataforma</a></li>
-        <li><a href="/#como-trabajamos">Cómo trabajamos</a></li>
-        <li><a href="/#empresa">Empresa</a></li>
-        <li><a href="/#faq">Preguntas frecuentes</a></li>
-        <li><a href="/#diagnostico">Solicitar diagnóstico</a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias</a></li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
+        <li><a href="/recursos">Recursos</a></li>
+        <li><a href="/empresa">Empresa</a></li>
       </ul>
     </div>
     <div>
@@ -113,6 +119,10 @@ FOOTER = f"""<footer class="rt-footer">
   <div class="rt-footer-legal">
     <span>© 2026 RegulaTec by W-IT. RegulaTec by W-IT es una marca operada por W-IT Products SpA.</span>
     <span>Santiago, Chile</span>
+  </div>
+  <div class="mobile-cta" aria-label="Acciones principales">
+    <a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="barra_movil">Explorar</a>
+    <a href="/cotizar" data-track="quote_click" data-ubicacion="barra_movil">Cotizar mi solución</a>
   </div>
 </footer>"""
 

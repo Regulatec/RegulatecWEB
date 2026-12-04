@@ -1,29 +1,234 @@
 <!DOCTYPE html>
-<html lang="es-CL">
+<html lang="es-CL" class="no-js">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="robots" content="noindex, nofollow" />
-<title>RegulaTec — Demo de la plataforma</title>
-<meta name="description" content="Demo navegable de la plataforma RegulaTec Compliance 360° con datos ficticios." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="demo.css" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%236d4aff'/%3E%3Cpath d='M28 52l14 14 30-30' stroke='%23ffffff' stroke-width='11' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Landing INDEXABLE de la demo (Brief Maestro §8, §11). La app interactiva vive en /demo/app.html (noindex).
+       Sin formulario ni registro. Empresa, personas y datos ficticios; no ingresar información real.
+       Narrativa: control → alerta → responsable → prueba → evidencia → reporte.
+       Esta página NO incluye el modal de demo: los enlaces abren /demo/app.html como página completa.
+       Está en subcarpeta: todas las rutas son absolutas. -->
+  <title>Demo de la plataforma Compliance 360° | RegulaTec by W-IT</title>
+  <meta name="description" content="Explora Compliance 360° sin registro, con una empresa ficticia: panel ejecutivo, matriz MPD, controles, alertas, denuncias, datos personales y reportes." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.regulatec.cl/demo" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RegulaTec by W-IT" />
+  <meta property="og:title" content="Demo de la plataforma Compliance 360° | RegulaTec by W-IT" />
+  <meta property="og:description" content="Explora Compliance 360° sin registro, con una empresa ficticia: panel ejecutivo, matriz MPD, controles, alertas, denuncias, datos personales y reportes." />
+  <meta property="og:url" content="https://www.regulatec.cl/demo" />
+  <meta property="og:locale" content="es_CL" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Inicio","item":"https://www.regulatec.cl/"},
+    {"@type":"ListItem","position":2,"name":"Demo","item":"https://www.regulatec.cl/demo"}]}
+  </script>
+  <script src="/js/medicion.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/paginas.css" />
+  <link rel="stylesheet" href="/css/sitio.css" />
+  <style>
+    .recorrido { list-style:none; }
+    a.cell.acceso { text-decoration:none; display:flex; flex-direction:column; gap:6px; transition:background .2s; }
+    a.cell.acceso:hover { background:var(--navy2); }
+    a.cell.acceso .link-arrow { margin-top:auto; padding-top:10px; }
+    .perfil { font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--gold); font-weight:600; }
+  </style>
 </head>
-<body>
-<!--
-  Demo navegable de RegulaTec Compliance 360°.
-  - Todos los datos son FICTICIOS (empresa, personas, RUT, casos). No hay backend ni se envía información.
-  - El "login" es simulado: no se piden ni almacenan credenciales reales.
-  - Los cambios que haga el visitante (marcar alertas, avanzar tareas) viven solo en memoria de la pestaña.
--->
-<div id="root"></div>
-<div class="overlay" id="overlay"></div>
-<div class="modal" id="modal" role="dialog" aria-modal="true"></div>
-<div class="toast" id="toast" role="status"></div>
-<script src="data.js"></script>
-<script src="app.js"></script>
+<body data-page="demo">
+<nav class="rt-nav" aria-label="Menú principal">
+  <a href="/" class="nav-brand">
+    <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" width="140" height="46" />
+    <span class="nav-tagline">Plataforma Compliance 360°</span>
+  </a>
+  <ul class="rt-menu">
+    <li>
+      <button type="button" aria-expanded="false" aria-haspopup="true">Plataforma<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
+      <ul class="rt-sub">
+        <li><a href="/plataforma-compliance-360">Compliance 360°<small>Qué es, capacidades y cómo opera</small></a></li>
+        <li><a href="/demo">Demo interactiva<small>Explora una empresa ficticia, sin registro</small></a></li>
+        <li><a href="/confianza">Confianza y seguridad<small>Información para TI y procurement</small></a></li>
+      </ul>
+    </li>
+    <li>
+      <button type="button" aria-expanded="false" aria-haspopup="true">Soluciones<svg viewBox="0 0 10 10"><path d="M1 3l4 4 4-4"/></svg></button>
+      <ul class="rt-sub">
+        <li class="rt-sub-label">Frentes disponibles</li>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos<small>Ley 20.393 · delitos económicos</small></a></li>
+        <li><a href="/ley-21719-chile.html">Protección de datos personales<small>Ley 21.719</small></a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias<small>Flujo por etapas, plazos e identidad reservada</small></a></li>
+        <li><hr /></li>
+        <li class="rt-sub-label">Servicios continuos</li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
+      </ul>
+    </li>
+    <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+    <li><a href="/recursos">Recursos</a></li>
+    <li><a href="/empresa">Empresa</a></li>
+    <li class="rt-menu-cta is-ghost"><a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu_movil">Explorar la plataforma</a></li>
+    <li class="rt-menu-cta"><a href="/cotizar" data-track="quote_click" data-ubicacion="menu_movil">Cotizar mi solución</a></li>
+  </ul>
+  <div class="rt-actions">
+    <a href="/demo" class="rt-explore" data-demo-open data-track="hero_explore_platform" data-ubicacion="menu">Explorar la plataforma</a>
+    <a href="/cotizar" class="rt-cta" data-track="quote_click" data-ubicacion="menu">Cotizar mi solución<svg viewBox="0 0 14 14" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 7h10M8 3l4 4-4 4"/></svg></a>
+  </div>
+  <button type="button" class="rt-burger" aria-label="Abrir menú" aria-expanded="false"><span></span></button>
+</nav>
+
+<main>
+  <header class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Ruta de navegación"><a href="/">Inicio</a> · <span aria-current="page">Demo</span></nav>
+      <span class="eyebrow">Demo · Plataforma Compliance 360°</span>
+      <h1>Explora Compliance 360° <em>con una empresa ficticia.</em></h1>
+      <p class="lead" style="margin-top:20px">Recorre la plataforma como lo haría tu equipo de cumplimiento, con los datos ilustrativos de Cordillera Logística Demo S.A. Sin formulario y sin registro.</p>
+      <div class="actions" style="margin-top:28px">
+        <a href="/demo/app.html" class="btn btn-explore" data-track="demo_open" data-ubicacion="demo_hero">Abrir la demo</a>
+        <a href="/cotizar?origen=demo" class="btn btn-primary" data-track="quote_click" data-ubicacion="demo_hero">Cotizar mi solución</a>
+      </div>
+      <p class="note" style="max-width:640px"><strong>Empresa, personas y datos son ficticios.</strong> La demo es un entorno de exploración: no ingreses datos personales ni información real de tu organización.</p>
+    </div>
+  </header>
+
+  <!-- Recorrido sugerido -->
+  <section>
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Recorrido sugerido</span>
+        <h2>Recorrido sugerido: <em>de un control al reporte</em></h2>
+        <p class="lead">La forma más rápida de entender la plataforma es seguir un control: desde la alerta hasta el reporte que llega al directorio.</p>
+      </div>
+      <ol class="grid-3 recorrido reveal">
+        <li class="cell"><span class="num" aria-hidden="true">01</span><h3>Control</h3><p>Abre un control del Modelo de Prevención de Delitos y revisa qué riesgo cubre, su frecuencia y su estado.</p></li>
+        <li class="cell"><span class="num" aria-hidden="true">02</span><h3>Alerta</h3><p>En el panel, mira las alertas de vencimientos, evidencia faltante, denuncias nuevas y cambios normativos.</p></li>
+        <li class="cell"><span class="num" aria-hidden="true">03</span><h3>Responsable</h3><p>Cada control y cada actividad tiene una persona a cargo, con su plazo.</p></li>
+        <li class="cell"><span class="num" aria-hidden="true">04</span><h3>Prueba</h3><p>Revisa la prueba de efectividad: quién la revisó y con qué resultado.</p></li>
+        <li class="cell"><span class="num" aria-hidden="true">05</span><h3>Evidencia</h3><p>Los archivos de respaldo quedan asociados al control y al período.</p></li>
+        <li class="cell"><span class="num" aria-hidden="true">06</span><h3>Reporte</h3><p>Todo llega al informe al directorio y al paquete de evidencia para auditoría.</p></li>
+      </ol>
+      <div class="actions reveal" style="margin-top:28px">
+        <a href="/demo/app.html?perfil=vr#/controles/C-PR-03" class="link-arrow" data-track="demo_open" data-ubicacion="demo_recorrido">Empezar por un control <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Accesos directos -->
+  <section class="band">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="tag">Accesos directos</span>
+        <h2>Accesos directos por módulo</h2>
+        <p class="lead">Cada acceso abre la demo con un perfil ficticio y en la sección indicada.</p>
+      </div>
+      <div class="grid-3 reveal">
+        <a class="cell acceso" href="/demo/app.html?perfil=vr#/inicio" data-track="demo_open" data-ubicacion="demo_acceso_panel"><span class="perfil">Encargada de Prevención de Delitos</span><h3>Panel ejecutivo</h3><p>Cumplimiento global y por ámbito, riesgo residual, actividades próximas y alertas.</p><span class="link-arrow">Abrir</span></a>
+        <a class="cell acceso" href="/demo/app.html?perfil=vr#/controles/C-PR-03" data-track="demo_open" data-ubicacion="demo_acceso_control"><span class="perfil">Encargada de Prevención de Delitos</span><h3>Un control con su prueba</h3><p>Responsable, frecuencia, prueba de efectividad, revisor, resultado y evidencias.</p><span class="link-arrow">Abrir</span></a>
+        <a class="cell acceso" href="/demo/app.html?perfil=vr#/riesgos" data-track="demo_open" data-ubicacion="demo_acceso_matriz"><span class="perfil">Encargada de Prevención de Delitos</span><h3>Matriz de riesgos MPD</h3><p>Delitos por proceso, riesgo inherente, controles y riesgo residual.</p><span class="link-arrow">Abrir</span></a>
+        <a class="cell acceso" href="/demo/app.html?perfil=vr#/denuncias" data-track="demo_open" data-ubicacion="demo_acceso_denuncias"><span class="perfil">Encargada de Prevención de Delitos</span><h3>Canal de denuncias</h3><p>Flujo por etapas, plazos, bitácora, medidas de resguardo e identidad reservada.</p><span class="link-arrow">Abrir</span></a>
+        <a class="cell acceso" href="/demo/app.html?perfil=cs#/datos" data-track="demo_open" data-ubicacion="demo_acceso_datos"><span class="perfil">Delegado de Protección de Datos</span><h3>Protección de datos</h3><p>Registro de tratamientos, solicitudes de derechos, obligaciones, incidentes y brechas.</p><span class="link-arrow">Abrir</span></a>
+        <a class="cell acceso" href="/demo/app.html?perfil=mf#/reportes" data-track="demo_open" data-ubicacion="demo_acceso_reportes"><span class="perfil">Gerenta General · vista ejecutiva</span><h3>Reportes</h3><p>Seis reportes, incluidos el informe al directorio y el paquete de evidencia para auditoría.</p><span class="link-arrow">Abrir</span></a>
+      </div>
+      <p class="ui-caption reveal">Perfiles, nombres y cargos son ficticios y solo sirven para mostrar las vistas por rol.</p>
+    </div>
+  </section>
+
+  <!-- Qué puedes explorar -->
+  <section>
+    <div class="container">
+      <div class="split top">
+        <div class="reveal">
+          <span class="tag">Qué puedes explorar</span>
+          <h2>Qué incluye la demo</h2>
+          <p class="lead">360° es el ciclo completo de cumplimiento, no la cantidad de normas: obligación, riesgo, control, responsable, prueba, evidencia, plan, alerta, reporte y directorio.</p>
+        </div>
+        <div class="reveal">
+          <ul class="checklist">
+            <li>Panel ejecutivo de cumplimiento y riesgo</li>
+            <li>Matriz de riesgos del Modelo de Prevención de Delitos</li>
+            <li>Controles con prueba de efectividad, revisor y evidencias</li>
+            <li>Planes de mantención con calendario anual</li>
+            <li>Alertas de vencimientos, evidencia faltante, denuncias nuevas y cambios normativos</li>
+            <li>Canal de denuncias</li>
+            <li>Protección de datos personales</li>
+            <li>Capacitación y avance por persona</li>
+            <li>Gestión documental: políticas, versiones, aprobaciones y próxima revisión</li>
+            <li>Seis reportes, incluidos el informe al directorio y el paquete de evidencia para auditoría</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta-box reveal">
+        <h2>Cotizar para tu organización</h2>
+        <p class="lead">Indica qué necesitas gestionar y revisamos la configuración adecuada.</p>
+        <div class="actions">
+          <a href="/demo/app.html" class="btn btn-explore" data-track="demo_open" data-ubicacion="demo_cta">Abrir la demo</a>
+          <a href="/cotizar?origen=demo" class="btn btn-primary" data-track="quote_click" data-ubicacion="demo_cta">Cotizar mi solución</a>
+        </div>
+        <p class="microcopy" style="margin:16px auto 0">No necesitas tener el alcance definido. Te ayudamos a identificar la configuración adecuada para tu organización.</p>
+        <p class="small muted" style="margin-top:18px"><a href="/plataforma-compliance-360">Conoce la plataforma Compliance 360°</a> · <a href="/como-trabajamos">Cómo trabajamos</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="rt-footer">
+  <div class="rt-footer-grid">
+    <div class="rt-footer-brand">
+      <img src="https://witpublicimages.blob.core.windows.net/public/FOTOSREGULATEC/regulatecLogo.png" alt="RegulaTec by W-IT" width="92" height="30" loading="lazy" />
+      <p>Plataforma Compliance 360°: controles, responsables, evidencia, planes, alertas y reporting, con implementación legal y tecnológica especializada.</p>
+    </div>
+    <div>
+      <h4>Plataforma</h4>
+      <ul>
+        <li><a href="/plataforma-compliance-360">Compliance 360°</a></li>
+        <li><a href="/demo">Demo interactiva</a></li>
+        <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+        <li><a href="/confianza">Confianza y seguridad</a></li>
+        <li><a href="/cotizar">Cotizar mi solución</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Soluciones</h4>
+      <ul>
+        <li><a href="/modelo-prevencion-delitos-chile.html">Modelo de Prevención de Delitos</a></li>
+        <li><a href="/ley-21719-chile.html">Protección de datos personales</a></li>
+        <li><a href="/canal-denuncias">Canal de denuncias</a></li>
+        <li><a href="/dpo-as-a-service-chile">DPO as a Service</a></li>
+        <li><a href="/cco-as-a-service-chile">CCO as a Service</a></li>
+        <li><a href="/recursos">Recursos</a></li>
+        <li><a href="/empresa">Empresa</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto y legal</h4>
+      <ul>
+        <li><a href="mailto:ventas@regulatec.cl">ventas@regulatec.cl</a></li>
+        <li><a href="tel:+56934530393">+56 9 3453 0393</a></li>
+        <li><a href="/politica-privacidad.html">Política de privacidad</a></li>
+        <li><a href="/politica-cookies.html">Política de cookies</a></li>
+        <li><a href="/aviso-legal.html">Aviso legal</a></li>
+        <li><a href="#" data-cookies-config>Gestionar cookies</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="rt-footer-legal">
+    <span>© 2026 RegulaTec by W-IT. RegulaTec by W-IT es una marca operada por W-IT Products SpA.</span>
+    <span>Santiago, Chile</span>
+  </div>
+  <div class="mobile-cta" aria-label="Acciones principales">
+    <a href="/demo" data-demo-open data-track="hero_explore_platform" data-ubicacion="barra_movil">Explorar</a>
+    <a href="/cotizar" data-track="quote_click" data-ubicacion="barra_movil">Cotizar mi solución</a>
+  </div>
+</footer>
+
+<script src="/js/paginas.js" defer></script>
+<script src="/js/sitio.js" defer></script>
 </body>
 </html>

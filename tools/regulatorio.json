@@ -1,0 +1,16 @@
+{
+  "_descripcion": "Fuente única de datos regulatorios críticos (Brief Maestro §11, regla técnica obligatoria). Cambiar aquí y ejecutar: python tools/datos_regulatorios.py --sincronizar. Cada cambio material requiere dueño (Legal/Compliance), fecha de revisión y fuente.",
+  "_dueno": "Dirección Legal y de Compliance — RegulaTec by W-IT",
+  "_revisado": "2026-12-03",
+  "valores": {
+    "ley21719.vigencia": "15 de octubre de 2027",
+    "ley21719.vigencia_corta": "15/10/2027",
+    "ley21719.vigencia_iso": "2027-10-15",
+    "ley21719.ley_postergacion": "Ley 21.855",
+    "ley21719.publicacion_postergacion": "23 de noviembre de 2026",
+    "ley21719.vigencia_original": "1 de diciembre de 2026",
+    "ley21719.estado": "Ley 21.719: la Ley 21.855 posterga su entrada en vigencia al 15 de octubre de 2027.",
+    "ley21719.fuente": "Diario Oficial, Ley 21.855 publicada el 23 de noviembre de 2026",
+    "sitio.revision_regulatoria": "3 de diciembre de 2026"
+  }
+}
